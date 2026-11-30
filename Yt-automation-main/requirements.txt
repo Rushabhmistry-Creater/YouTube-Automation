@@ -1,0 +1,10 @@
+requests
+edge-tts
+Pillow
+numpy
+beautifulsoup4
+yfinance
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
