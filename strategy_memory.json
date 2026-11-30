@@ -90,12 +90,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-01T01:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-01T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 17,
+    "total_recorded": 18,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
@@ -322,10 +327,20 @@
         "uploaded_utc": "2026-11-30T19:56:49Z",
         "views": 0,
         "ctr_proxy": null
+      },
+      "CWxlU5EQ7VA": {
+        "font": "Anton",
+        "layout": "minimal_big_stat",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Market Bubble Alert",
+        "is_shorts": true,
+        "uploaded_utc": "2026-11-30T22:45:43Z",
+        "views": 0,
+        "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-11-30T19:45:05Z",
+  "last_updated_utc": "2026-11-30T22:43:43Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
