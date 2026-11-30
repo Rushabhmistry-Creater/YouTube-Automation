@@ -64,165 +64,38 @@
     }
   },
   "last_branding_sync_utc": "2026-11-27T13:40:56Z",
-  "golden_hour_shorts_et": 19,
-  "golden_hour_long_et": 10,
+  "golden_hour_shorts_et": 20,
+  "golden_hour_long_et": 20,
   "top_hours_shorts_et": [
+    20,
+    17,
+    21,
+    12,
     19,
-    23,
-    0,
-    18,
-    22,
-    16
+    8
   ],
   "top_hours_long_et": [
-    10,
+    20,
     19,
-    12,
-    13
+    21,
+    14
   ],
   "hourly_stats": {
-    "shorts": {
-      "21": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "19": {
-        "count": 6,
-        "avg_views": 544.2,
-        "avg_reach": 722.52
-      },
-      "13": {
-        "count": 1,
-        "avg_views": 13.0,
-        "avg_reach": 83.27
-      },
-      "11": {
-        "count": 2,
-        "avg_views": 18.5,
-        "avg_reach": 47.56
-      },
-      "23": {
-        "count": 4,
-        "avg_views": 182.8,
-        "avg_reach": 291.91
-      },
-      "10": {
-        "count": 2,
-        "avg_views": 33.0,
-        "avg_reach": 49.15
-      },
-      "20": {
-        "count": 1,
-        "avg_views": 51.0,
-        "avg_reach": 75.9
-      },
-      "12": {
-        "count": 2,
-        "avg_views": 10.0,
-        "avg_reach": 19.17
-      },
-      "8": {
-        "count": 2,
-        "avg_views": 73.0,
-        "avg_reach": 89.86
-      },
-      "17": {
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_reach": 4.35
-      },
-      "9": {
-        "count": 2,
-        "avg_views": 56.0,
-        "avg_reach": 69.07
-      },
-      "0": {
-        "count": 1,
-        "avg_views": 336.0,
-        "avg_reach": 399.85
-      },
-      "15": {
-        "count": 1,
-        "avg_views": 7.0,
-        "avg_reach": 12.37
-      },
-      "14": {
-        "count": 1,
-        "avg_views": 5.0,
-        "avg_reach": 8.82
-      }
-    },
-    "long": {
-      "20": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "10": {
-        "count": 2,
-        "avg_views": 18.5,
-        "avg_reach": 37.94
-      },
-      "21": {
-        "count": 4,
-        "avg_views": 6.0,
-        "avg_reach": 15.48
-      },
-      "4": {
-        "count": 3,
-        "avg_views": 16.7,
-        "avg_reach": 29.01
-      },
-      "22": {
-        "count": 1,
-        "avg_views": 4.0,
-        "avg_reach": 8.13
-      },
-      "6": {
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_reach": 2.09
-      },
-      "17": {
-        "count": 2,
-        "avg_views": 3.5,
-        "avg_reach": 6.21
-      }
-    }
+    "shorts": {},
+    "long": {}
   },
   "scheduled_slots": {
-    "2026-11-29": [
-      {
-        "hour_et": 11,
-        "format": "shorts",
-        "publish_at_utc": "2026-11-29T16:15:00Z"
-      },
-      {
-        "hour_et": 19,
-        "format": "shorts",
-        "publish_at_utc": "2026-11-30T00:15:00Z"
-      },
-      {
-        "hour_et": 21,
-        "format": "shorts",
-        "publish_at_utc": "2026-11-30T02:15:00Z"
-      },
+    "2026-11-30": [
       {
         "hour_et": 20,
         "format": "long",
-        "publish_at_utc": "2026-11-30T01:45:00Z"
-      },
-      {
-        "hour_et": 23,
-        "format": "shorts",
-        "publish_at_utc": "2026-11-30T04:15:00Z"
+        "publish_at_utc": "2026-12-01T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 16,
+    "total_recorded": 17,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
@@ -439,10 +312,20 @@
         "uploaded_utc": "2026-11-30T02:59:31Z",
         "views": 0,
         "ctr_proxy": null
+      },
+      "0VzJUmeigMQ": {
+        "font": "Lilita One",
+        "layout": "upper_left_hero",
+        "accent": "red",
+        "topic": "Nvidia AI Ban & Stock Market Today: Nasdaq Moves Higher, Anthropic Saf",
+        "is_shorts": false,
+        "uploaded_utc": "2026-11-30T19:56:49Z",
+        "views": 0,
+        "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-11-30T02:56:21Z",
+  "last_updated_utc": "2026-11-30T19:45:05Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
