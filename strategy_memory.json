@@ -1,33 +1,28 @@
 {
-  "shorts_score": 177.44,
-  "long_score": 8.86,
+  "shorts_score": 0.0,
+  "long_score": 0.0,
   "winning_topics": [
-    "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
-    "California Sues OpenAI Over Safety",
-    "GTA 6 Jason Inspiration Revealed: Steve McQueen & Real Veterans",
-    "How GTA 6 Uses Real Drivers for Perfect Handling",
-    "Boston GTA Just Dropped and It's Wild \ud83c\udfae"
+    "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Co",
+    "Nvidia's AI Ban & Market Bubble Alert: What It Means For GTA Rele"
   ],
   "avoid_patterns": [
     "generic filler intros",
     "repetitive stock loops"
   ],
   "winning_title_patterns": [
-    "curiosity_question",
-    "direct_statement",
     "urgent_breaking"
   ],
   "winning_keywords": [
-    "tech trends",
     "california lawsuit",
-    "gta 6 jason",
-    "gta vi",
-    "grand theft auto 6",
     "gpu prices",
-    "china trade",
-    "techtrends",
-    "openai",
-    "market news"
+    "grand theft auto 6",
+    "gta 6 jason",
+    "stock market",
+    "stock market analysis",
+    "stock market crash",
+    "stock market explained",
+    "stock market live",
+    "stock market news"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -50,18 +45,14 @@
     "rkJDper6Tv0",
     "EtZKD_iKxKs"
   ],
-  "best_long_video_id": "dYRXflwqBKs",
+  "best_long_video_id": "0VzJUmeigMQ",
   "endscreen_picks": {
     "top": {
-      "id": "dYRXflwqBKs",
-      "title": "Why GTA 6 Just Broke the Entire Global Economy",
-      "views": 41
-    },
-    "boost": {
-      "id": "vrJjqMOFDDg",
-      "title": "Black Friday Chaos Hides A $3 Trillion AI Market Trap",
+      "id": "0VzJUmeigMQ",
+      "title": "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Controls",
       "views": 0
-    }
+    },
+    "boost": null
   },
   "last_branding_sync_utc": "2026-11-27T13:40:56Z",
   "golden_hour_shorts_et": 20,
@@ -81,8 +72,20 @@
     14
   ],
   "hourly_stats": {
-    "shorts": {},
-    "long": {}
+    "shorts": {
+      "20": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      }
+    },
+    "long": {
+      "20": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      }
+    }
   },
   "scheduled_slots": {
     "2026-11-30": [
@@ -95,14 +98,19 @@
         "hour_et": 20,
         "format": "shorts",
         "publish_at_utc": "2026-12-01T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "long",
+        "publish_at_utc": "2026-12-01T03:40:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 18,
+    "total_recorded": 19,
     "winning_font": "Bangers",
-    "winning_layout": "minimal_big_stat",
+    "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
         "count": 3,
@@ -125,26 +133,26 @@
         "avg_views": 140.0
       },
       "Anton": {
-        "count": 2,
-        "avg_ctr_proxy": 0.155,
-        "avg_views": 29.5
+        "count": 3,
+        "avg_ctr_proxy": 0.103,
+        "avg_views": 19.7
       },
       "Lilita One": {
-        "count": 2,
-        "avg_ctr_proxy": 0.465,
-        "avg_views": 19.5
+        "count": 3,
+        "avg_ctr_proxy": 0.31,
+        "avg_views": 13.0
       }
     },
     "layout_stats": {
       "upper_left_hero": {
-        "count": 2,
-        "avg_ctr_proxy": 0.186,
-        "avg_views": 33.5
+        "count": 3,
+        "avg_ctr_proxy": 0.124,
+        "avg_views": 22.3
       },
       "minimal_big_stat": {
-        "count": 2,
-        "avg_ctr_proxy": 0.438,
-        "avg_views": 15.5
+        "count": 3,
+        "avg_ctr_proxy": 0.292,
+        "avg_views": 10.3
       },
       "split_vs_drama": {
         "count": 3,
@@ -326,7 +334,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T19:56:49Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       },
       "CWxlU5EQ7VA": {
         "font": "Anton",
@@ -336,11 +344,21 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "CZXVTAWw9_8": {
+        "font": "Anton",
+        "layout": "upper_left_hero",
+        "accent": "green",
+        "topic": "The Best AI Stocks to Buy Now: Semiconductor Shift & Wall Street Earni",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-01T03:02:41Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-11-30T22:43:43Z",
+  "last_updated_utc": "2026-12-01T02:50:20Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
