@@ -1,8 +1,9 @@
 {
-  "shorts_score": 1.0,
+  "shorts_score": 0.5,
   "long_score": 0.0,
   "winning_topics": [
     "Nvidia's AI Ban & Market Bubble Alert: What It Means For GTA Rele",
+    "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earni",
     "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earni",
     "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Co"
   ],
@@ -15,14 +16,14 @@
     "direct_statement"
   ],
   "winning_keywords": [
+    "gta release date 6",
+    "gta release day",
+    "gta release trailer",
     "cboe volatility index",
     "china trade",
     "gta news",
     "gta release",
     "gta release date",
-    "gta release date 6",
-    "gta release day",
-    "gta release trailer",
     "california lawsuit",
     "gpu prices"
   ],
@@ -30,22 +31,24 @@
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
   ],
   "healed_video_ids": [
-    "uQ4coYqSoLs",
-    "vz_JK9KKjfU",
-    "cGp92koOp_A",
+    "ZTMtdvXJP5E",
+    "rb0izYGOOko",
     "vrOdU9BBemg",
+    "EtZKD_iKxKs",
+    "dYRXflwqBKs",
+    "5GIkCYSyTP0",
+    "bJp6KeMsY4A",
+    "CZXVTAWw9_8",
+    "uQ4coYqSoLs",
+    "cGp92koOp_A",
+    "TLrg75kzbOA",
+    "VEzs8BkS5_0",
+    "rkJDper6Tv0",
+    "6sg1g72WpBI",
     "ysi9Vb_ieE8",
     "4iMi3mW0qy8",
-    "6sg1g72WpBI",
-    "dYRXflwqBKs",
-    "rb0izYGOOko",
-    "xUrIq5bk_4A",
-    "VEzs8BkS5_0",
-    "bJp6KeMsY4A",
-    "5GIkCYSyTP0",
-    "ZTMtdvXJP5E",
-    "rkJDper6Tv0",
-    "EtZKD_iKxKs"
+    "vz_JK9KKjfU",
+    "xUrIq5bk_4A"
   ],
   "best_long_video_id": "CZXVTAWw9_8",
   "endscreen_picks": {
@@ -79,10 +82,15 @@
   ],
   "hourly_stats": {
     "shorts": {
+      "1": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "20": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 5.05
+        "avg_reach": 2.75
       }
     },
     "long": {
@@ -104,19 +112,24 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-01T06:25:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-01T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 20,
+    "total_recorded": 21,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
       "Bangers": {
-        "count": 3,
-        "avg_ctr_proxy": 1.449,
-        "avg_views": 319.7
+        "count": 4,
+        "avg_ctr_proxy": 1.087,
+        "avg_views": 239.8
       },
       "Poppins Black": {
         "count": 3,
@@ -135,7 +148,7 @@
       },
       "Anton": {
         "count": 4,
-        "avg_ctr_proxy": 0.127,
+        "avg_ctr_proxy": 0.108,
         "avg_views": 15.0
       },
       "Lilita One": {
@@ -152,13 +165,13 @@
       },
       "minimal_big_stat": {
         "count": 3,
-        "avg_ctr_proxy": 0.357,
+        "avg_ctr_proxy": 0.333,
         "avg_views": 10.7
       },
       "split_vs_drama": {
-        "count": 3,
-        "avg_ctr_proxy": 0.34,
-        "avg_views": 3.0
+        "count": 4,
+        "avg_ctr_proxy": 0.255,
+        "avg_views": 2.2
       },
       "mrbeast_top_boom": {
         "count": 3,
@@ -345,7 +358,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 1,
-        "ctr_proxy": 0.196
+        "ctr_proxy": 0.124
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -365,11 +378,21 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "NGOCB10tyFI": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Nvidia Chip Ban & AI Stock Market Reality",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T14:53:35Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-01T05:46:32Z",
+  "last_updated_utc": "2026-12-01T14:50:34Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
