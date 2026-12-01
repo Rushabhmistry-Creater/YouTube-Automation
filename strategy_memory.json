@@ -1,10 +1,10 @@
 {
-  "shorts_score": 0.5,
+  "shorts_score": 2.5,
   "long_score": 0.0,
   "winning_topics": [
     "Nvidia's AI Ban & Market Bubble Alert: What It Means For GTA Rele",
-    "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earni",
-    "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earni",
+    "URGENT: Best AI Stocks to Buy Now Before Wall Street Reacts!",
+    "URGENT: The Best AI Stocks to Buy Now (Wall Street Chip Earnings ",
     "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Co"
   ],
   "avoid_patterns": [
@@ -16,45 +16,47 @@
     "direct_statement"
   ],
   "winning_keywords": [
-    "gta release date 6",
-    "gta release day",
-    "gta release trailer",
     "cboe volatility index",
     "china trade",
     "gta news",
     "gta release",
     "gta release date",
-    "california lawsuit",
-    "gpu prices"
+    "gta release date 6",
+    "gta release day",
+    "gta release trailer",
+    "ai stocks",
+    "nvidia"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
   ],
   "healed_video_ids": [
+    "cGp92koOp_A",
+    "uQ4coYqSoLs",
+    "bJp6KeMsY4A",
+    "dYRXflwqBKs",
+    "rkJDper6Tv0",
+    "vz_JK9KKjfU",
+    "4iMi3mW0qy8",
+    "ysi9Vb_ieE8",
     "ZTMtdvXJP5E",
+    "xUrIq5bk_4A",
     "rb0izYGOOko",
     "vrOdU9BBemg",
-    "EtZKD_iKxKs",
-    "dYRXflwqBKs",
-    "5GIkCYSyTP0",
-    "bJp6KeMsY4A",
-    "CZXVTAWw9_8",
-    "uQ4coYqSoLs",
-    "cGp92koOp_A",
     "TLrg75kzbOA",
+    "EtZKD_iKxKs",
+    "CZXVTAWw9_8",
+    "0VzJUmeigMQ",
+    "5GIkCYSyTP0",
     "VEzs8BkS5_0",
-    "rkJDper6Tv0",
-    "6sg1g72WpBI",
-    "ysi9Vb_ieE8",
-    "4iMi3mW0qy8",
-    "vz_JK9KKjfU",
-    "xUrIq5bk_4A"
+    "CWxlU5EQ7VA",
+    "6sg1g72WpBI"
   ],
   "best_long_video_id": "CZXVTAWw9_8",
   "endscreen_picks": {
     "top": {
       "id": "CZXVTAWw9_8",
-      "title": "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earnings",
+      "title": "URGENT: The Best AI Stocks to Buy Now (Wall Street Chip Earnings Shock)",
       "views": 0
     },
     "boost": {
@@ -70,8 +72,8 @@
     17,
     21,
     12,
-    19,
     20,
+    19,
     8
   ],
   "top_hours_long_et": [
@@ -84,13 +86,13 @@
     "shorts": {
       "1": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 3.0,
+        "avg_reach": 9.24
       },
       "20": {
         "count": 1,
-        "avg_views": 1.0,
-        "avg_reach": 2.75
+        "avg_views": 2.0,
+        "avg_reach": 10.51
       }
     },
     "long": {
@@ -117,19 +119,24 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-01T22:15:00Z"
+      },
+      {
+        "hour_et": 16,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-01T21:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 21,
+    "total_recorded": 22,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
       "Bangers": {
         "count": 4,
-        "avg_ctr_proxy": 1.087,
-        "avg_views": 239.8
+        "avg_ctr_proxy": 1.187,
+        "avg_views": 240.5
       },
       "Poppins Black": {
         "count": 3,
@@ -148,8 +155,8 @@
       },
       "Anton": {
         "count": 4,
-        "avg_ctr_proxy": 0.108,
-        "avg_views": 15.0
+        "avg_ctr_proxy": 0.151,
+        "avg_views": 15.2
       },
       "Lilita One": {
         "count": 3,
@@ -165,13 +172,13 @@
       },
       "minimal_big_stat": {
         "count": 3,
-        "avg_ctr_proxy": 0.333,
-        "avg_views": 10.7
+        "avg_ctr_proxy": 0.39,
+        "avg_views": 11.0
       },
       "split_vs_drama": {
         "count": 4,
-        "avg_ctr_proxy": 0.255,
-        "avg_views": 2.2
+        "avg_ctr_proxy": 0.355,
+        "avg_views": 3.0
       },
       "mrbeast_top_boom": {
         "count": 3,
@@ -357,8 +364,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
-        "views": 1,
-        "ctr_proxy": 0.124
+        "views": 2,
+        "ctr_proxy": 0.295
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -377,8 +384,8 @@
         "topic": "Nvidia Chip Controls and Wall Street AI Earnings Trade",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 3,
+        "ctr_proxy": 0.402
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -389,10 +396,20 @@
         "uploaded_utc": "2026-12-01T14:53:35Z",
         "views": 0,
         "ctr_proxy": null
+      },
+      "2hxglQhb7x4": {
+        "font": "Lilita One",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "Jason and Lucia in GTA VI & AI Chip Market Clash",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T17:26:32Z",
+        "views": 0,
+        "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-01T14:50:34Z",
+  "last_updated_utc": "2026-12-01T17:22:42Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
