@@ -1,28 +1,30 @@
 {
-  "shorts_score": 0.0,
+  "shorts_score": 1.0,
   "long_score": 0.0,
   "winning_topics": [
-    "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Co",
-    "Nvidia's AI Ban & Market Bubble Alert: What It Means For GTA Rele"
+    "Nvidia's AI Ban & Market Bubble Alert: What It Means For GTA Rele",
+    "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earni",
+    "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Co"
   ],
   "avoid_patterns": [
     "generic filler intros",
     "repetitive stock loops"
   ],
   "winning_title_patterns": [
-    "urgent_breaking"
+    "urgent_breaking",
+    "direct_statement"
   ],
   "winning_keywords": [
+    "cboe volatility index",
+    "china trade",
+    "gta news",
+    "gta release",
+    "gta release date",
+    "gta release date 6",
+    "gta release day",
+    "gta release trailer",
     "california lawsuit",
-    "gpu prices",
-    "grand theft auto 6",
-    "gta 6 jason",
-    "stock market",
-    "stock market analysis",
-    "stock market crash",
-    "stock market explained",
-    "stock market live",
-    "stock market news"
+    "gpu prices"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -45,24 +47,28 @@
     "rkJDper6Tv0",
     "EtZKD_iKxKs"
   ],
-  "best_long_video_id": "0VzJUmeigMQ",
+  "best_long_video_id": "CZXVTAWw9_8",
   "endscreen_picks": {
     "top": {
+      "id": "CZXVTAWw9_8",
+      "title": "The Best AI Stocks to Buy Now As Wall Street Reacts To Chip Earnings",
+      "views": 0
+    },
+    "boost": {
       "id": "0VzJUmeigMQ",
       "title": "Stock Market Today: Nasdaq Recovers As Nvidia Battles New Chip Controls",
       "views": 0
-    },
-    "boost": null
+    }
   },
   "last_branding_sync_utc": "2026-11-27T13:40:56Z",
-  "golden_hour_shorts_et": 20,
+  "golden_hour_shorts_et": 17,
   "golden_hour_long_et": 20,
   "top_hours_shorts_et": [
-    20,
     17,
     21,
     12,
     19,
+    20,
     8
   ],
   "top_hours_long_et": [
@@ -75,11 +81,16 @@
     "shorts": {
       "20": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 1.0,
+        "avg_reach": 5.05
       }
     },
     "long": {
+      "22": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "20": {
         "count": 1,
         "avg_views": 0.0,
@@ -88,29 +99,19 @@
     }
   },
   "scheduled_slots": {
-    "2026-11-30": [
+    "2026-12-01": [
       {
-        "hour_et": 20,
-        "format": "long",
-        "publish_at_utc": "2026-12-01T01:15:00Z"
-      },
-      {
-        "hour_et": 20,
+        "hour_et": 1,
         "format": "shorts",
-        "publish_at_utc": "2026-12-01T01:15:00Z"
-      },
-      {
-        "hour_et": 22,
-        "format": "long",
-        "publish_at_utc": "2026-12-01T03:40:00Z"
+        "publish_at_utc": "2026-12-01T06:25:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 19,
+    "total_recorded": 20,
     "winning_font": "Bangers",
-    "winning_layout": "split_vs_drama",
+    "winning_layout": "minimal_big_stat",
     "font_stats": {
       "Bangers": {
         "count": 3,
@@ -133,9 +134,9 @@
         "avg_views": 140.0
       },
       "Anton": {
-        "count": 3,
-        "avg_ctr_proxy": 0.103,
-        "avg_views": 19.7
+        "count": 4,
+        "avg_ctr_proxy": 0.127,
+        "avg_views": 15.0
       },
       "Lilita One": {
         "count": 3,
@@ -145,14 +146,14 @@
     },
     "layout_stats": {
       "upper_left_hero": {
-        "count": 3,
-        "avg_ctr_proxy": 0.124,
-        "avg_views": 22.3
+        "count": 4,
+        "avg_ctr_proxy": 0.093,
+        "avg_views": 16.8
       },
       "minimal_big_stat": {
         "count": 3,
-        "avg_ctr_proxy": 0.292,
-        "avg_views": 10.3
+        "avg_ctr_proxy": 0.357,
+        "avg_views": 10.7
       },
       "split_vs_drama": {
         "count": 3,
@@ -343,8 +344,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 1,
+        "ctr_proxy": 0.196
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -354,11 +355,21 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-01T03:02:41Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "TLrg75kzbOA": {
+        "font": "Bangers",
+        "layout": "split_vs_drama",
+        "accent": "green",
+        "topic": "Nvidia Chip Controls and Wall Street AI Earnings Trade",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T05:50:16Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-01T02:50:20Z",
+  "last_updated_utc": "2026-12-01T05:46:32Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
