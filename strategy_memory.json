@@ -1,11 +1,11 @@
 {
-  "shorts_score": 3.67,
+  "shorts_score": 3.29,
   "long_score": 0.0,
   "winning_topics": [
-    "Nvidia's New Chip Collision: The Future Of AI Markets Revealed",
+    "Nvidia's New Chip Changes Everything",
     "URGENT: Nvidia Ban Just Threatening GTA Release?",
     "URGENT: Best AI Stocks to Buy Now Before Wall Street Reacts!",
-    "Broadcom vs Nvidia: Why Wall Street Just Swapped AI Kings | broad",
+    "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
     "GTA 6 Leaks Reveal Older Jason & Lucia?! \ud83c\udfae\ud83d\udd25"
   ],
   "avoid_patterns": [
@@ -15,54 +15,56 @@
   "winning_title_patterns": [
     "direct_statement",
     "curiosity_question",
-    "curiosity_contrast"
+    "specific_number"
   ],
   "winning_keywords": [
-    "gaming news",
-    "best friendslop 2026",
-    "best friendslop games",
-    "best friendslop games on roblox",
-    "best friendslop steam",
-    "best gam3",
-    "best game without ad",
-    "best games per console",
-    "best news bloopers",
-    "tech market"
+    "ai ban",
+    "gta release",
+    "nvidia ban",
+    "tech market",
+    "shorts",
+    "nvidia news today",
+    "ai news",
+    "tech news",
+    "nvidia breaking news",
+    "nvidia new chip"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
   ],
   "healed_video_ids": [
-    "CWxlU5EQ7VA",
-    "TLrg75kzbOA",
-    "2hxglQhb7x4",
-    "PB4JjT6NVtc",
     "vz_JK9KKjfU",
-    "VEzs8BkS5_0",
-    "ysi9Vb_ieE8",
-    "5GIkCYSyTP0",
-    "6sg1g72WpBI",
-    "0VzJUmeigMQ",
+    "bJp6KeMsY4A",
+    "qGfdIIyIkyM",
     "vrOdU9BBemg",
-    "dYRXflwqBKs",
-    "xUrIq5bk_4A",
     "rkJDper6Tv0",
     "uQ4coYqSoLs",
-    "4iMi3mW0qy8",
-    "bJp6KeMsY4A",
-    "cGp92koOp_A",
+    "CWxlU5EQ7VA",
     "CZXVTAWw9_8",
-    "rb0izYGOOko",
-    "LmLsMbSna-8",
-    "ZTMtdvXJP5E",
+    "TLrg75kzbOA",
+    "ysi9Vb_ieE8",
+    "EtZKD_iKxKs",
+    "VEzs8BkS5_0",
+    "PB4JjT6NVtc",
+    "5GIkCYSyTP0",
+    "2hxglQhb7x4",
+    "0VzJUmeigMQ",
     "NGOCB10tyFI",
-    "EtZKD_iKxKs"
+    "4iMi3mW0qy8",
+    "cGp92koOp_A",
+    "ZTMtdvXJP5E",
+    "6sg1g72WpBI",
+    "dYRXflwqBKs",
+    "rb0izYGOOko",
+    "zAa7eppzkm8",
+    "xUrIq5bk_4A",
+    "LmLsMbSna-8"
   ],
   "best_long_video_id": "LmLsMbSna-8",
   "endscreen_picks": {
     "top": {
       "id": "LmLsMbSna-8",
-      "title": "Stock Market Crash Warning: Why Nvidia's New Battle Just Triggered Wall Street",
+      "title": "Nvidia Just Lost Its #1 Spot? Wall Street's New AI Bet Revealed",
       "views": 0
     },
     "boost": {
@@ -76,11 +78,11 @@
   "golden_hour_long_et": 20,
   "top_hours_shorts_et": [
     21,
-    12,
     20,
     19,
     8,
-    18
+    18,
+    22
   ],
   "top_hours_long_et": [
     20,
@@ -90,15 +92,20 @@
   ],
   "hourly_stats": {
     "shorts": {
+      "12": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "1": {
         "count": 2,
-        "avg_views": 5.5,
-        "avg_reach": 12.48
+        "avg_views": 6.0,
+        "avg_reach": 12.05
       },
       "21": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 29.97
+        "avg_reach": 24.41
       },
       "17": {
         "count": 1,
@@ -108,12 +115,12 @@
       "16": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 2.4
+        "avg_reach": 2.09
       },
       "20": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 16.88
+        "avg_reach": 15.75
       }
     },
     "long": {
@@ -140,19 +147,24 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-02T17:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-03T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 27,
+    "total_recorded": 28,
     "winning_font": "Bangers",
     "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
-        "count": 6,
-        "avg_ctr_proxy": 0.924,
-        "avg_views": 161.7
+        "count": 7,
+        "avg_ctr_proxy": 0.793,
+        "avg_views": 138.7
       },
       "Poppins Black": {
         "count": 4,
@@ -166,35 +178,35 @@
       },
       "Bebas Neue": {
         "count": 4,
-        "avg_ctr_proxy": 0.697,
+        "avg_ctr_proxy": 0.667,
         "avg_views": 106.2
       },
       "Anton": {
         "count": 4,
-        "avg_ctr_proxy": 0.213,
+        "avg_ctr_proxy": 0.207,
         "avg_views": 16.0
       },
       "Lilita One": {
         "count": 4,
-        "avg_ctr_proxy": 0.261,
+        "avg_ctr_proxy": 0.258,
         "avg_views": 10.0
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 6,
-        "avg_ctr_proxy": 0.136,
-        "avg_views": 11.7
+        "avg_ctr_proxy": 0.143,
+        "avg_views": 11.8
       },
       "minimal_big_stat": {
         "count": 4,
-        "avg_ctr_proxy": 0.383,
+        "avg_ctr_proxy": 0.374,
         "avg_views": 9.2
       },
       "split_vs_drama": {
-        "count": 5,
-        "avg_ctr_proxy": 0.517,
-        "avg_views": 4.4
+        "count": 6,
+        "avg_ctr_proxy": 0.406,
+        "avg_views": 3.7
       },
       "mrbeast_top_boom": {
         "count": 5,
@@ -381,7 +393,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 5,
-        "ctr_proxy": 0.541
+        "ctr_proxy": 0.517
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -401,7 +413,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 8,
-        "ctr_proxy": 0.752
+        "ctr_proxy": 0.721
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -421,7 +433,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T17:26:32Z",
         "views": 1,
-        "ctr_proxy": 0.113
+        "ctr_proxy": 0.103
       },
       "zAa7eppzkm8": {
         "font": "Oswald",
@@ -441,7 +453,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T23:22:08Z",
         "views": 5,
-        "ctr_proxy": 0.814
+        "ctr_proxy": 0.698
       },
       "LmLsMbSna-8": {
         "font": "Poppins Black",
@@ -460,8 +472,8 @@
         "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T05:50:31Z",
-        "views": 3,
-        "ctr_proxy": 0.444
+        "views": 4,
+        "ctr_proxy": 0.486
       },
       "0E7K1zDNlI8": {
         "font": "Bangers",
@@ -471,11 +483,21 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T15:01:45Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "b16HcZRUJWw": {
+        "font": "Anton",
+        "layout": "mrbeast_top_boom",
+        "accent": "green",
+        "topic": "Nvidia's New Chip Changes Everything & Stock Market Today Down Why",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-02T20:57:02Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-02T14:58:10Z",
+  "last_updated_utc": "2026-12-02T20:43:03Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
