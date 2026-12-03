@@ -1,5 +1,5 @@
 {
-  "shorts_score": 3.86,
+  "shorts_score": 4.0,
   "long_score": 0.0,
   "winning_topics": [
     "NVIDIA's New Chip Changes Everything... But At What Cost?",
@@ -15,19 +15,19 @@
   "winning_title_patterns": [
     "curiosity_question",
     "direct_statement",
-    "specific_number"
+    "curiosity_contrast"
   ],
   "winning_keywords": [
     "nvidia new ai chip",
     "nvidia new computer",
     "nvidia new pc",
     "nvidia new update",
-    "broadcom",
-    "broadcom cnbc",
-    "broadcom latest news",
-    "broadcom news",
+    "nvidia new chip",
+    "nvidia new gpu",
+    "nvidia news",
     "broadcom news today",
-    "broadcom nvidia"
+    "broadcom nvidia",
+    "broadcom results"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -61,11 +61,11 @@
     "2hxglQhb7x4",
     "LmLsMbSna-8"
   ],
-  "best_long_video_id": "LmLsMbSna-8",
+  "best_long_video_id": "b16HcZRUJWw",
   "endscreen_picks": {
     "top": {
-      "id": "LmLsMbSna-8",
-      "title": "Nvidia Just Lost Its #1 Spot? Wall Street's New AI Bet Revealed",
+      "id": "b16HcZRUJWw",
+      "title": "Nvidia's New Chip Changes Everything | Stock Market Today Down Why",
       "views": 0
     },
     "boost": {
@@ -93,6 +93,11 @@
   ],
   "hourly_stats": {
     "shorts": {
+      "21": {
+        "count": 2,
+        "avg_views": 6.5,
+        "avg_reach": 27.01
+      },
       "12": {
         "count": 1,
         "avg_views": 0.0,
@@ -101,12 +106,7 @@
       "1": {
         "count": 2,
         "avg_views": 6.5,
-        "avg_reach": 19.23
-      },
-      "21": {
-        "count": 1,
-        "avg_views": 8.0,
-        "avg_reach": 36.24
+        "avg_reach": 17.69
       },
       "17": {
         "count": 1,
@@ -116,21 +116,21 @@
       "16": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 1.99
+        "avg_reach": 1.86
       },
       "20": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 15.3
+        "avg_reach": 14.74
       }
     },
     "long": {
-      "22": {
-        "count": 2,
+      "20": {
+        "count": 3,
         "avg_views": 0.0,
         "avg_reach": 0.0
       },
-      "20": {
+      "22": {
         "count": 2,
         "avg_views": 0.0,
         "avg_reach": 0.0
@@ -158,18 +158,23 @@
         "hour_et": 21,
         "format": "shorts",
         "publish_at_utc": "2026-12-03T02:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-03T04:05:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 29,
-    "winning_font": "Bangers",
+    "total_recorded": 30,
+    "winning_font": "Bebas Neue",
     "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
         "count": 7,
-        "avg_ctr_proxy": 0.825,
+        "avg_ctr_proxy": 0.815,
         "avg_views": 138.9
       },
       "Poppins Black": {
@@ -184,40 +189,40 @@
       },
       "Bebas Neue": {
         "count": 4,
-        "avg_ctr_proxy": 0.757,
-        "avg_views": 107.0
+        "avg_ctr_proxy": 0.897,
+        "avg_views": 108.2
       },
       "Anton": {
-        "count": 4,
-        "avg_ctr_proxy": 0.205,
-        "avg_views": 16.0
+        "count": 5,
+        "avg_ctr_proxy": 0.161,
+        "avg_views": 12.8
       },
       "Lilita One": {
-        "count": 4,
-        "avg_ctr_proxy": 0.258,
-        "avg_views": 10.0
+        "count": 5,
+        "avg_ctr_proxy": 0.205,
+        "avg_views": 8.0
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 6,
-        "avg_ctr_proxy": 0.182,
+        "avg_ctr_proxy": 0.173,
         "avg_views": 12.0
       },
       "minimal_big_stat": {
         "count": 4,
-        "avg_ctr_proxy": 0.371,
+        "avg_ctr_proxy": 0.367,
         "avg_views": 9.2
       },
       "split_vs_drama": {
-        "count": 6,
-        "avg_ctr_proxy": 0.464,
-        "avg_views": 4.2
+        "count": 7,
+        "avg_ctr_proxy": 0.476,
+        "avg_views": 4.3
       },
       "mrbeast_top_boom": {
-        "count": 5,
-        "avg_ctr_proxy": 0.05,
-        "avg_views": 7.0
+        "count": 6,
+        "avg_ctr_proxy": 0.042,
+        "avg_views": 5.8
       }
     },
     "records": {
@@ -399,7 +404,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 5,
-        "ctr_proxy": 0.508
+        "ctr_proxy": 0.496
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -419,7 +424,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 8,
-        "ctr_proxy": 0.708
+        "ctr_proxy": 0.693
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -439,7 +444,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T17:26:32Z",
         "views": 1,
-        "ctr_proxy": 0.1
+        "ctr_proxy": 0.096
       },
       "zAa7eppzkm8": {
         "font": "Oswald",
@@ -458,8 +463,8 @@
         "topic": "URGENT: Nvidia Ban Just Threatening GTA Release?",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T23:22:08Z",
-        "views": 8,
-        "ctr_proxy": 1.057
+        "views": 13,
+        "ctr_proxy": 1.617
       },
       "LmLsMbSna-8": {
         "font": "Poppins Black",
@@ -479,7 +484,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T05:50:31Z",
         "views": 5,
-        "ctr_proxy": 0.72
+        "ctr_proxy": 0.666
       },
       "0E7K1zDNlI8": {
         "font": "Bangers",
@@ -499,7 +504,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-02T20:57:02Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       },
       "Q-00wPBtNqw": {
         "font": "Lilita One",
@@ -509,11 +514,21 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T23:32:02Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "NnZqyn9scCc": {
+        "font": "Oswald",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-03T03:29:02Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-02T23:29:18Z",
+  "last_updated_utc": "2026-12-03T03:16:13Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
