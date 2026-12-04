@@ -1,12 +1,12 @@
 {
-  "shorts_score": 4.75,
+  "shorts_score": 6.42,
   "long_score": 0.0,
   "winning_topics": [
+    "Nvidia Just Lost Its Crown? \ud83d\udea8 One in a Krillion Chip Shock",
     "NVIDIA's New Chip Changes Everything... But At What Cost?",
     "Nvidia Just Lost Its Crown? \ud83d\udea8",
     "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
-    "Nvidia Just Hit a Wall? Do Not Ignore These Signs!",
-    "URGENT: Nvidia Ban Just Threatening GTA Release?"
+    "Nvidia Just Hit a Wall? The Truth Wall Street Hides"
   ],
   "avoid_patterns": [
     "generic filler intros",
@@ -18,16 +18,16 @@
     "curiosity_contrast"
   ],
   "winning_keywords": [
-    "nvidia breakthrough",
-    "nvidia vs broadcom",
-    "broadcom cnbc",
-    "broadcom latest news",
-    "broadcom news",
-    "broadcom news today",
-    "broadcom results",
-    "broadcom stock news",
+    "ai cryptography",
+    "ai market trend",
+    "bitcoin crash",
+    "crypto news",
+    "one in a krillion meme",
     "nvidia new computer",
-    "nvidia new update"
+    "nvidia new update",
+    "krillion one in a krillion",
+    "one in a krillion",
+    "broadcom nvidia"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -66,11 +66,11 @@
     "NnZqyn9scCc",
     "rb0izYGOOko"
   ],
-  "best_long_video_id": "2x6C6LPPhBA",
+  "best_long_video_id": "kfDJB4-BM5g",
   "endscreen_picks": {
     "top": {
-      "id": "2x6C6LPPhBA",
-      "title": "Nvidia CEO Grilled in Senate As AI Encryption Warning Shakes Wall Street",
+      "id": "kfDJB4-BM5g",
+      "title": "Nvidia Just Hit a Wall? Do Not Ignore These Signs! (The Best Stocks to Buy Right Now)",
       "views": 0
     },
     "boost": {
@@ -80,15 +80,15 @@
     }
   },
   "last_branding_sync_utc": "2026-11-27T13:40:56Z",
-  "golden_hour_shorts_et": 21,
+  "golden_hour_shorts_et": 19,
   "golden_hour_long_et": 20,
   "top_hours_shorts_et": [
-    21,
-    20,
+    19,
     8,
     18,
     22,
-    13
+    11,
+    9
   ],
   "top_hours_long_et": [
     20,
@@ -101,22 +101,22 @@
       "21": {
         "count": 3,
         "avg_views": 6.7,
-        "avg_reach": 19.59
+        "avg_reach": 19.22
       },
       "19": {
         "count": 1,
-        "avg_views": 1.0,
-        "avg_reach": 6.9
+        "avg_views": 19.0,
+        "avg_reach": 94.76
       },
       "13": {
         "count": 1,
-        "avg_views": 4.0,
-        "avg_reach": 14.0
+        "avg_views": 5.0,
+        "avg_reach": 15.67
       },
       "1": {
         "count": 3,
-        "avg_views": 8.7,
-        "avg_reach": 18.45
+        "avg_views": 9.0,
+        "avg_reach": 18.63
       },
       "12": {
         "count": 1,
@@ -131,15 +131,20 @@
       "16": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 1.45
+        "avg_reach": 1.43
       },
       "20": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 12.38
+        "avg_reach": 12.24
       }
     },
     "long": {
+      "22": {
+        "count": 3,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "20": {
         "count": 4,
         "avg_views": 0.0,
@@ -147,11 +152,6 @@
       },
       "23": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "22": {
-        "count": 2,
         "avg_views": 0.0,
         "avg_reach": 0.0
       }
@@ -189,17 +189,24 @@
         "format": "long",
         "publish_at_utc": "2026-12-04T03:40:00Z"
       }
+    ],
+    "2026-12-04": [
+      {
+        "hour_et": 0,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-04T05:30:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 36,
-    "winning_font": "Bebas Neue",
-    "winning_layout": "minimal_big_stat",
+    "total_recorded": 37,
+    "winning_font": "Oswald",
+    "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
         "count": 7,
-        "avg_ctr_proxy": 0.811,
+        "avg_ctr_proxy": 0.809,
         "avg_views": 139.1
       },
       "Poppins Black": {
@@ -209,13 +216,13 @@
       },
       "Oswald": {
         "count": 5,
-        "avg_ctr_proxy": 0.259,
-        "avg_views": 7.0
+        "avg_ctr_proxy": 0.945,
+        "avg_views": 10.6
       },
       "Bebas Neue": {
-        "count": 6,
-        "avg_ctr_proxy": 0.942,
-        "avg_views": 75.7
+        "count": 7,
+        "avg_ctr_proxy": 0.827,
+        "avg_views": 65.1
       },
       "Anton": {
         "count": 5,
@@ -224,25 +231,25 @@
       },
       "Lilita One": {
         "count": 6,
-        "avg_ctr_proxy": 0.186,
+        "avg_ctr_proxy": 0.185,
         "avg_views": 6.8
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 6,
-        "avg_ctr_proxy": 0.165,
+        "avg_ctr_proxy": 0.163,
         "avg_views": 12.2
       },
       "minimal_big_stat": {
-        "count": 5,
-        "avg_ctr_proxy": 0.519,
-        "avg_views": 9.6
+        "count": 6,
+        "avg_ctr_proxy": 0.444,
+        "avg_views": 8.2
       },
       "split_vs_drama": {
         "count": 12,
-        "avg_ctr_proxy": 0.381,
-        "avg_views": 3.6
+        "avg_ctr_proxy": 0.672,
+        "avg_views": 5.2
       },
       "mrbeast_top_boom": {
         "count": 6,
@@ -429,7 +436,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 5,
-        "ctr_proxy": 0.447
+        "ctr_proxy": 0.444
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -449,7 +456,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 9,
-        "ctr_proxy": 0.711
+        "ctr_proxy": 0.707
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -489,7 +496,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T23:22:08Z",
         "views": 19,
-        "ctr_proxy": 1.9
+        "ctr_proxy": 1.879
       },
       "LmLsMbSna-8": {
         "font": "Poppins Black",
@@ -509,7 +516,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T05:50:31Z",
         "views": 6,
-        "ctr_proxy": 0.616
+        "ctr_proxy": 0.608
       },
       "0E7K1zDNlI8": {
         "font": "Bangers",
@@ -539,7 +546,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T23:32:02Z",
         "views": 1,
-        "ctr_proxy": 0.102
+        "ctr_proxy": 0.099
       },
       "NnZqyn9scCc": {
         "font": "Oswald",
@@ -558,8 +565,8 @@
         "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T05:58:31Z",
-        "views": 11,
-        "ctr_proxy": 1.19
+        "views": 12,
+        "ctr_proxy": 1.261
       },
       "zz9INYYRrRg": {
         "font": "Bebas Neue",
@@ -568,8 +575,8 @@
         "topic": "Nvidia Senate Hearing & AI Cryptography Fears",
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T15:10:23Z",
-        "views": 4,
-        "ctr_proxy": 0.589
+        "views": 5,
+        "ctr_proxy": 0.679
       },
       "FZKmFAPQ3IE": {
         "font": "Poppins Black",
@@ -598,8 +605,8 @@
         "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move & Supply Chain ",
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T23:22:55Z",
-        "views": 1,
-        "ctr_proxy": 0.253
+        "views": 19,
+        "ctr_proxy": 3.68
       },
       "kfDJB4-BM5g": {
         "font": "Bebas Neue",
@@ -609,11 +616,21 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-04T03:05:24Z",
         "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "_-SsnGYAguE": {
+        "font": "Poppins Black",
+        "layout": "upper_left_hero",
+        "accent": "green",
+        "topic": "The Best AI Stocks to Buy Now: Wall Street & Chip Supply Analysis",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-04T04:55:08Z",
+        "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-04T02:54:54Z",
+  "last_updated_utc": "2026-12-04T04:52:24Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
