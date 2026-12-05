@@ -183,11 +183,11 @@ def sync_channel_branding(youtube, winning_keywords=None, trailer_video_id=None)
         ch_id = ch["id"]
         current_title = (
             ch.get("brandingSettings", {}).get("channel", {}).get("title")
-            or ch.get("snippet", {}).get("title", "Quick Shift Creative")
+            or ch.get("snippet", {}).get("title", "RM Spotlight 360")
         )
 
         base_kws = [
-            "Quick Shift Creative", "US Tech News", "AI News", "Gaming News",
+            "RM Spotlight 360", "US Tech News", "AI News", "Gaming News",
             "Stock Market News", "Nvidia", "Semiconductors", "Tech Explainers",
             "Business Strategy", "Wall Street", "Viral Tech", "YouTube Shorts",
         ]
@@ -196,7 +196,7 @@ def sync_channel_branding(youtube, winning_keywords=None, trailer_video_id=None)
         kw_string = " ".join(f'"{k}"' if " " in k else k for k in all_kws)[:480]
 
         seo_description = (
-            "Welcome to Quick Shift Creative — your daily edge on Technology, AI, Gaming, and US Markets.\n\n"
+            "Welcome to RM Spotlight 360 — your daily edge on Technology, AI, Gaming, and US Markets.\n\n"
             "Every single day, we break down the biggest shifts shaping Silicon Valley, chip manufacturing, "
             "Wall Street movers, and gaming culture — fast, visual, and straight to the point.\n\n"
             "What you get here:\n"

@@ -1,4 +1,4 @@
-name: My automation YT - Quick Shift Creative (2 Long + 4 Shorts Pro)
+name: My automation YT - RM Spotlight 360 (2 Long + 4 Shorts Pro)
 
 on:
   schedule:
@@ -153,7 +153,7 @@ jobs:
             echo "CUSTOM_TOPIC=${IN_TOPIC}" >> $GITHUB_ENV
           fi
 
-      - name: Run My automation YT (Quick Shift Creative - Pro)
+      - name: Run My automation YT (RM Spotlight 360 - Pro)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -170,6 +170,6 @@ jobs:
         if: success()
         run: |
           git config --local user.email "action@github.com"
-          git config --local user.name "Quick Shift Creative Bot"
+          git config --local user.name "RM Spotlight 360 Bot"
           git add -f history.json strategy_memory.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "chore: update video history & self-learning memory" && git pull --rebase && git push)

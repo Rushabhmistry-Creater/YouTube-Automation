@@ -11,7 +11,7 @@ except ImportError:
     pass
 
 PROJECT_NAME = "My automation YT"
-CHANNEL_NAME = "Quick Shift Creative"
+CHANNEL_NAME = "RM Spotlight 360"
 TARGET_REGION = "US"
 
 # API Keys & Credentials (Loaded from GitHub Secrets or local config.env)

@@ -226,7 +226,7 @@ def _fetch_recent_viewer_comments(youtube_service, video_ids):
                 top = item.get("snippet", {}).get("topLevelComment", {}).get("snippet", {})
                 author = str(top.get("authorDisplayName", "")).strip()
                 txt = re.sub(r"\s+", " ", str(top.get("textDisplay", ""))).strip()
-                if len(txt) >= 12 and "quick shift creative" not in author.lower():
+                if len(txt) >= 12 and "RM Spotlight 360" not in author.lower():
                     comments_out.append(f"{author}: {txt[:120]}")
                 if len(comments_out) >= 3:
                     return comments_out
