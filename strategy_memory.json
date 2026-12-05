@@ -1,12 +1,12 @@
 {
-  "shorts_score": 10.81,
-  "long_score": 0.0,
+  "shorts_score": 11.18,
+  "long_score": 0.1,
   "winning_topics": [
     "Nvidia Just Lost Its Crown? \ud83d\udea8 The $1B AI Chip Shock",
+    "Nvidia Just Lost Its Crown? \ud83d\udea8 One in a Krillion Chip Shock over m",
     "NVIDIA's New Chip Changes Everything... But At What Cost?",
     "Why THIS is the  AI Stock to Buy in 2026 \ud83d\udea8",
-    "Nvidia Just Hit a Wall? The Truth Wall Street Hides",
-    "Nvidia Just Lost Its Crown? \ud83d\udea8 One in a Krillion Chip Shock over m"
+    "Nvidia Just Hit a Wall? The Truth Wall Street Hides"
   ],
   "avoid_patterns": [
     "generic filler intros",
@@ -18,66 +18,68 @@
     "direct_statement"
   ],
   "winning_keywords": [
-    "artificial intelligence",
-    "RM Spotlight 360",
-    "jensen huang",
-    "ai chips",
-    "broadcom ai",
-    "nvidia",
     "bill ackman portfolio concentrated holdings",
     "one in a krillion meme",
     "ova news",
-    "over 1 million"
+    "over 1 million",
+    "over million times",
+    "artificial intelligence",
+    "jensen huang",
+    "ai chips",
+    "broadcom ai",
+    "quick shift creative"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
   ],
   "healed_video_ids": [
-    "PB4JjT6NVtc",
-    "b16HcZRUJWw",
-    "kfDJB4-BM5g",
-    "LmLsMbSna-8",
-    "NGOCB10tyFI",
     "0VzJUmeigMQ",
-    "xUrIq5bk_4A",
-    "q9w2q-ZJRTg",
     "qGfdIIyIkyM",
-    "Q-00wPBtNqw",
-    "zz9INYYRrRg",
-    "_-SsnGYAguE",
-    "rkJDper6Tv0",
-    "dYRXflwqBKs",
-    "ZTMtdvXJP5E",
-    "vrOdU9BBemg",
-    "EtZKD_iKxKs",
-    "rb0izYGOOko",
-    "2x6C6LPPhBA",
-    "CWxlU5EQ7VA",
-    "VEzs8BkS5_0",
-    "zAa7eppzkm8",
-    "CZXVTAWw9_8",
-    "N0nYPUI8HHg",
-    "uQ4coYqSoLs",
-    "TLrg75kzbOA",
+    "q9w2q-ZJRTg",
     "FZKmFAPQ3IE",
-    "bJp6KeMsY4A",
+    "vDyRnx-jdGI",
     "6sg1g72WpBI",
+    "2x6C6LPPhBA",
+    "b16HcZRUJWw",
+    "rkJDper6Tv0",
+    "CZXVTAWw9_8",
+    "rb0izYGOOko",
+    "dYRXflwqBKs",
+    "Q-00wPBtNqw",
+    "ysi9Vb_ieE8",
+    "TLrg75kzbOA",
+    "NGOCB10tyFI",
+    "zAa7eppzkm8",
+    "vz_JK9KKjfU",
+    "0E7K1zDNlI8",
     "AV_KlJKGB3A",
     "4iMi3mW0qy8",
-    "ysi9Vb_ieE8",
-    "cGp92koOp_A",
-    "0E7K1zDNlI8",
     "NnZqyn9scCc",
+    "xUrIq5bk_4A",
+    "N0nYPUI8HHg",
+    "2hxglQhb7x4",
+    "ZTMtdvXJP5E",
+    "PB4JjT6NVtc",
+    "kfDJB4-BM5g",
     "5GIkCYSyTP0",
-    "vz_JK9KKjfU",
-    "2hxglQhb7x4"
+    "cGp92koOp_A",
+    "VEzs8BkS5_0",
+    "bJp6KeMsY4A",
+    "_-SsnGYAguE",
+    "CWxlU5EQ7VA",
+    "LmLsMbSna-8",
+    "uQ4coYqSoLs",
+    "EtZKD_iKxKs",
+    "zz9INYYRrRg",
+    "bm3W3buCwck",
+    "vrOdU9BBemg"
   ],
-  "best_long_video_id": "VBkZFZb-3to",
+  "best_long_video_id": "b16HcZRUJWw",
   "endscreen_picks": {
     "top": {
-      "id": "VBkZFZb-3to",
-      "title": "The Best AI Stocks to Buy Now \ud83d\udea8 Nvidia\u2019s $1B Chip Shock & Wall Street's Next Move",
-      "views": 0
+      "id": "b16HcZRUJWw",
+      "title": "Nvidia's New Chip Changes Everything: Why the Stock Market Is Dropping",
+      "views": 1
     },
     "boost": {
       "id": "0VzJUmeigMQ",
@@ -87,27 +89,32 @@
   },
   "last_branding_sync_utc": "2026-12-04T13:54:33Z",
   "golden_hour_shorts_et": 19,
-  "golden_hour_long_et": 20,
+  "golden_hour_long_et": 19,
   "top_hours_shorts_et": [
     19,
-    8,
     13,
+    10,
     22,
     9,
     20
   ],
   "top_hours_long_et": [
-    20,
     19,
-    21,
-    14
+    12,
+    13,
+    18
   ],
   "hourly_stats": {
     "shorts": {
+      "0": {
+        "count": 2,
+        "avg_views": 14.0,
+        "avg_reach": 34.82
+      },
       "19": {
         "count": 2,
-        "avg_views": 31.5,
-        "avg_reach": 70.06
+        "avg_views": 36.5,
+        "avg_reach": 75.74
       },
       "18": {
         "count": 1,
@@ -119,25 +126,20 @@
         "avg_views": 0.0,
         "avg_reach": 0.0
       },
-      "0": {
-        "count": 1,
-        "avg_views": 22.0,
-        "avg_reach": 46.4
-      },
       "21": {
         "count": 3,
         "avg_views": 11.0,
-        "avg_reach": 24.86
+        "avg_reach": 23.7
       },
       "13": {
         "count": 1,
         "avg_views": 13.0,
-        "avg_reach": 39.92
+        "avg_reach": 37.34
       },
       "1": {
         "count": 3,
-        "avg_views": 12.0,
-        "avg_reach": 20.4
+        "avg_views": 12.3,
+        "avg_reach": 20.21
       },
       "12": {
         "count": 1,
@@ -152,12 +154,12 @@
       "16": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 1.25
+        "avg_reach": 1.22
       },
       "20": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 10.92
+        "avg_reach": 10.7
       }
     },
     "long": {
@@ -168,8 +170,8 @@
       },
       "20": {
         "count": 5,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 0.2,
+        "avg_reach": 0.28
       },
       "22": {
         "count": 3,
@@ -184,103 +186,76 @@
     }
   },
   "scheduled_slots": {
-    "2026-12-04": [
-      {
-        "hour_et": 0,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-04T05:30:00Z"
-      },
-      {
-        "hour_et": 11,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-04T16:15:00Z"
-      },
-      {
-        "hour_et": 19,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-05T00:15:00Z"
-      },
-      {
-        "hour_et": 20,
-        "format": "long",
-        "publish_at_utc": "2026-12-05T01:15:00Z"
-      },
-      {
-        "hour_et": 18,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-04T23:15:00Z"
-      },
-      {
-        "hour_et": 21,
-        "format": "long",
-        "publish_at_utc": "2026-12-05T02:55:00Z"
-      }
-    ],
     "2026-12-05": [
       {
         "hour_et": 0,
         "format": "shorts",
         "publish_at_utc": "2026-12-05T05:15:00Z"
+      },
+      {
+        "hour_et": 10,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-05T15:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 43,
+    "total_recorded": 44,
     "winning_font": "Oswald",
     "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
         "count": 7,
-        "avg_ctr_proxy": 0.817,
+        "avg_ctr_proxy": 0.808,
         "avg_views": 139.6
       },
       "Poppins Black": {
         "count": 7,
-        "avg_ctr_proxy": 0.665,
-        "avg_views": 13.7
+        "avg_ctr_proxy": 0.636,
+        "avg_views": 13.9
       },
       "Oswald": {
         "count": 7,
-        "avg_ctr_proxy": 1.043,
-        "avg_views": 13.9
+        "avg_ctr_proxy": 1.107,
+        "avg_views": 15.3
       },
       "Bebas Neue": {
         "count": 7,
-        "avg_ctr_proxy": 0.895,
-        "avg_views": 67.1
+        "avg_ctr_proxy": 0.869,
+        "avg_views": 67.3
       },
       "Anton": {
         "count": 7,
-        "avg_ctr_proxy": 0.099,
-        "avg_views": 9.1
+        "avg_ctr_proxy": 0.117,
+        "avg_views": 9.3
       },
       "Lilita One": {
-        "count": 6,
-        "avg_ctr_proxy": 0.167,
-        "avg_views": 6.7
+        "count": 7,
+        "avg_ctr_proxy": 0.269,
+        "avg_views": 6.4
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 8,
-        "avg_ctr_proxy": 0.405,
-        "avg_views": 12.2
+        "avg_ctr_proxy": 0.388,
+        "avg_views": 12.4
       },
       "minimal_big_stat": {
-        "count": 6,
-        "avg_ctr_proxy": 0.461,
-        "avg_views": 9.2
+        "count": 7,
+        "avg_ctr_proxy": 0.518,
+        "avg_views": 8.7
       },
       "split_vs_drama": {
         "count": 15,
-        "avg_ctr_proxy": 0.729,
-        "avg_views": 8.1
+        "avg_ctr_proxy": 0.694,
+        "avg_views": 8.2
       },
       "mrbeast_top_boom": {
         "count": 7,
-        "avg_ctr_proxy": 0.194,
-        "avg_views": 5.9
+        "avg_ctr_proxy": 0.31,
+        "avg_views": 7.1
       }
     },
     "records": {
@@ -462,7 +437,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 5,
-        "ctr_proxy": 0.385
+        "ctr_proxy": 0.369
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -482,7 +457,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 9,
-        "ctr_proxy": 0.621
+        "ctr_proxy": 0.595
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -502,7 +477,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T17:26:32Z",
         "views": 1,
-        "ctr_proxy": 0.071
+        "ctr_proxy": 0.068
       },
       "zAa7eppzkm8": {
         "font": "Oswald",
@@ -522,7 +497,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T23:22:08Z",
         "views": 19,
-        "ctr_proxy": 1.567
+        "ctr_proxy": 1.491
       },
       "LmLsMbSna-8": {
         "font": "Poppins Black",
@@ -542,7 +517,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T05:50:31Z",
         "views": 9,
-        "ctr_proxy": 0.753
+        "ctr_proxy": 0.716
       },
       "0E7K1zDNlI8": {
         "font": "Bangers",
@@ -561,8 +536,8 @@
         "topic": "Nvidia's New Chip Changes Everything & Stock Market Today Down Why",
         "is_shorts": false,
         "uploaded_utc": "2026-12-02T20:57:02Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 1,
+        "ctr_proxy": 0.143
       },
       "Q-00wPBtNqw": {
         "font": "Lilita One",
@@ -591,8 +566,8 @@
         "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T05:58:31Z",
-        "views": 18,
-        "ctr_proxy": 1.435
+        "views": 19,
+        "ctr_proxy": 1.43
       },
       "zz9INYYRrRg": {
         "font": "Bebas Neue",
@@ -602,7 +577,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T15:10:23Z",
         "views": 13,
-        "ctr_proxy": 1.288
+        "ctr_proxy": 1.193
       },
       "FZKmFAPQ3IE": {
         "font": "Poppins Black",
@@ -612,7 +587,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T17:46:15Z",
         "views": 14,
-        "ctr_proxy": 1.292
+        "ctr_proxy": 1.188
       },
       "2x6C6LPPhBA": {
         "font": "Lilita One",
@@ -631,8 +606,8 @@
         "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move & Supply Chain ",
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T23:22:55Z",
-        "views": 57,
-        "ctr_proxy": 5.149
+        "views": 59,
+        "ctr_proxy": 4.924
       },
       "kfDJB4-BM5g": {
         "font": "Bebas Neue",
@@ -651,8 +626,8 @@
         "topic": "The Best AI Stocks to Buy Now: Wall Street & Chip Supply Analysis",
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T04:55:08Z",
-        "views": 22,
-        "ctr_proxy": 2.111
+        "views": 23,
+        "ctr_proxy": 2.012
       },
       "q9w2q-ZJRTg": {
         "font": "Anton",
@@ -671,8 +646,8 @@
         "topic": "Nvidia Just Lost Its Crown? \ud83d\udea8 One in a Krillion Chip Shock",
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T16:37:23Z",
-        "views": 6,
-        "ctr_proxy": 1.106
+        "views": 14,
+        "ctr_proxy": 1.78
       },
       "bm3W3buCwck": {
         "font": "Anton",
@@ -711,12 +686,22 @@
         "topic": "The Best AI Stocks to Buy Now: Nvidia & TSMC Capex Shock",
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T04:39:46Z",
+        "views": 5,
+        "ctr_proxy": 0.882
+      },
+      "pl8QmmD9IAU": {
+        "font": "Oswald",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-05T09:47:06Z",
         "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-05T04:36:24Z",
+  "last_updated_utc": "2026-12-05T09:42:05Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for RM Spotlight 360."
