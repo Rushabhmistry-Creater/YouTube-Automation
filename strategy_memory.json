@@ -1,12 +1,12 @@
 {
-  "shorts_score": 8.74,
+  "shorts_score": 8.5,
   "long_score": 0.08,
   "winning_topics": [
     "Nvidia Just Lost Its Crown? \ud83d\udea8 The $1B AI Chip Shock",
     "NVIDIA's New Chip Changes Everything... But At What Cost?",
     "Why THIS is the  AI Stock to Buy in 2026 \ud83d\udea8",
-    "Did Nvidia Just Lose Its AI Crown? \ud83d\udea8",
-    "Nvidia Just Hit a Wall? The Truth Wall Street Hides"
+    "Nvidia Just Hit a Wall? The Truth Wall Street Hides",
+    "Did Nvidia Just Lose Its AI Crown? \ud83d\udea8"
   ],
   "avoid_patterns": [
     "generic filler intros",
@@ -23,11 +23,11 @@
     "nvidia new update",
     "the best cheap stocks to buy now",
     "nvidia market shift",
-    "nvidia breakthrough",
+    "broadcom ai",
     "nvidia vs broadcom",
+    "artificial intelligence",
     "the best stocks to buy",
-    "broadcom cnbc",
-    "broadcom latest news"
+    "quick shift creative"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -104,19 +104,24 @@
   "top_hours_shorts_et": [
     19,
     21,
-    20,
     13,
-    10,
-    1
+    20,
+    1,
+    10
   ],
   "top_hours_long_et": [
     12,
     13,
-    18,
-    11
+    11,
+    14
   ],
   "hourly_stats": {
     "shorts": {
+      "19": {
+        "count": 4,
+        "avg_views": 19.5,
+        "avg_reach": 26.16
+      },
       "9": {
         "count": 1,
         "avg_views": 0.0,
@@ -125,27 +130,22 @@
       "0": {
         "count": 3,
         "avg_views": 10.7,
-        "avg_reach": 15.09
+        "avg_reach": 14.72
       },
       "22": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "19": {
-        "count": 3,
-        "avg_views": 26.0,
-        "avg_reach": 35.69
+        "avg_views": 2.0,
+        "avg_reach": 4.25
       },
       "13": {
         "count": 2,
         "avg_views": 6.5,
-        "avg_reach": 13.9
+        "avg_reach": 13.63
       },
       "10": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 3.67
+        "avg_reach": 3.49
       },
       "18": {
         "count": 1,
@@ -159,13 +159,13 @@
       },
       "21": {
         "count": 3,
-        "avg_views": 11.0,
-        "avg_reach": 19.17
+        "avg_views": 11.3,
+        "avg_reach": 19.28
       },
       "1": {
         "count": 3,
         "avg_views": 12.3,
-        "avg_reach": 17.01
+        "avg_reach": 16.8
       },
       "12": {
         "count": 1,
@@ -180,15 +180,20 @@
       "16": {
         "count": 1,
         "avg_views": 1.0,
-        "avg_reach": 1.08
+        "avg_reach": 1.07
       },
       "20": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 9.53
+        "avg_reach": 9.44
       }
     },
     "long": {
+      "18": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "21": {
         "count": 2,
         "avg_views": 0.0,
@@ -202,7 +207,7 @@
       "20": {
         "count": 5,
         "avg_views": 0.2,
-        "avg_reach": 0.24
+        "avg_reach": 0.23
       },
       "22": {
         "count": 3,
@@ -242,65 +247,70 @@
         "hour_et": 21,
         "format": "shorts",
         "publish_at_utc": "2026-12-07T02:15:00Z"
+      },
+      {
+        "hour_et": 21,
+        "format": "long",
+        "publish_at_utc": "2026-12-07T02:50:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 54,
-    "winning_font": "Oswald",
+    "total_recorded": 55,
+    "winning_font": "Bangers",
     "winning_layout": "split_vs_drama",
     "font_stats": {
       "Bangers": {
         "count": 8,
-        "avg_ctr_proxy": 0.714,
+        "avg_ctr_proxy": 0.713,
         "avg_views": 122.1
       },
       "Poppins Black": {
         "count": 8,
-        "avg_ctr_proxy": 0.547,
+        "avg_ctr_proxy": 0.543,
         "avg_views": 12.4
       },
       "Oswald": {
-        "count": 10,
-        "avg_ctr_proxy": 0.742,
-        "avg_views": 11.3
+        "count": 12,
+        "avg_ctr_proxy": 0.63,
+        "avg_views": 9.6
       },
       "Bebas Neue": {
         "count": 9,
-        "avg_ctr_proxy": 0.673,
+        "avg_ctr_proxy": 0.669,
         "avg_views": 52.3
       },
       "Anton": {
         "count": 7,
-        "avg_ctr_proxy": 0.119,
+        "avg_ctr_proxy": 0.118,
         "avg_views": 9.3
       },
       "Lilita One": {
         "count": 8,
-        "avg_ctr_proxy": 0.214,
-        "avg_views": 6.0
+        "avg_ctr_proxy": 0.221,
+        "avg_views": 6.1
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 9,
-        "avg_ctr_proxy": 0.336,
+        "avg_ctr_proxy": 0.333,
         "avg_views": 11.1
       },
       "minimal_big_stat": {
         "count": 8,
-        "avg_ctr_proxy": 0.435,
+        "avg_ctr_proxy": 0.431,
         "avg_views": 8.0
       },
       "split_vs_drama": {
-        "count": 19,
-        "avg_ctr_proxy": 0.535,
-        "avg_views": 6.5
+        "count": 21,
+        "avg_ctr_proxy": 0.493,
+        "avg_views": 6.0
       },
       "mrbeast_top_boom": {
         "count": 9,
-        "avg_ctr_proxy": 0.236,
+        "avg_ctr_proxy": 0.232,
         "avg_views": 6.2
       }
     },
@@ -483,7 +493,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T22:45:43Z",
         "views": 5,
-        "ctr_proxy": 0.388
+        "ctr_proxy": 0.386
       },
       "CZXVTAWw9_8": {
         "font": "Anton",
@@ -503,7 +513,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T05:50:16Z",
         "views": 9,
-        "ctr_proxy": 0.634
+        "ctr_proxy": 0.631
       },
       "NGOCB10tyFI": {
         "font": "Bangers",
@@ -523,7 +533,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T17:26:32Z",
         "views": 1,
-        "ctr_proxy": 0.072
+        "ctr_proxy": 0.071
       },
       "zAa7eppzkm8": {
         "font": "Oswald",
@@ -543,7 +553,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T23:22:08Z",
         "views": 19,
-        "ctr_proxy": 1.531
+        "ctr_proxy": 1.521
       },
       "LmLsMbSna-8": {
         "font": "Poppins Black",
@@ -563,7 +573,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T05:50:31Z",
         "views": 9,
-        "ctr_proxy": 0.731
+        "ctr_proxy": 0.726
       },
       "0E7K1zDNlI8": {
         "font": "Bangers",
@@ -583,7 +593,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-02T20:57:02Z",
         "views": 1,
-        "ctr_proxy": 0.134
+        "ctr_proxy": 0.133
       },
       "Q-00wPBtNqw": {
         "font": "Lilita One",
@@ -592,8 +602,8 @@
         "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T23:32:02Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 1,
+        "ctr_proxy": 0.074
       },
       "NnZqyn9scCc": {
         "font": "Oswald",
@@ -613,7 +623,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T05:58:31Z",
         "views": 19,
-        "ctr_proxy": 1.434
+        "ctr_proxy": 1.424
       },
       "zz9INYYRrRg": {
         "font": "Bebas Neue",
@@ -623,7 +633,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T15:10:23Z",
         "views": 13,
-        "ctr_proxy": 1.119
+        "ctr_proxy": 1.107
       },
       "FZKmFAPQ3IE": {
         "font": "Poppins Black",
@@ -633,7 +643,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T17:46:15Z",
         "views": 14,
-        "ctr_proxy": 1.108
+        "ctr_proxy": 1.096
       },
       "2x6C6LPPhBA": {
         "font": "Lilita One",
@@ -653,7 +663,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T23:22:55Z",
         "views": 59,
-        "ctr_proxy": 4.641
+        "ctr_proxy": 4.596
       },
       "kfDJB4-BM5g": {
         "font": "Bebas Neue",
@@ -673,7 +683,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T04:55:08Z",
         "views": 24,
-        "ctr_proxy": 1.917
+        "ctr_proxy": 1.897
       },
       "q9w2q-ZJRTg": {
         "font": "Anton",
@@ -693,7 +703,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T16:37:23Z",
         "views": 18,
-        "ctr_proxy": 1.549
+        "ctr_proxy": 1.522
       },
       "bm3W3buCwck": {
         "font": "Anton",
@@ -733,7 +743,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T04:39:46Z",
         "views": 8,
-        "ctr_proxy": 0.708
+        "ctr_proxy": 0.693
       },
       "pl8QmmD9IAU": {
         "font": "Oswald",
@@ -743,7 +753,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T09:47:06Z",
         "views": 2,
-        "ctr_proxy": 0.19
+        "ctr_proxy": 0.185
       },
       "6XFU-_8f9sM": {
         "font": "Bebas Neue",
@@ -763,7 +773,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T16:28:27Z",
         "views": 1,
-        "ctr_proxy": 0.105
+        "ctr_proxy": 0.1
       },
       "-_Beh4irw98": {
         "font": "Lilita One",
@@ -782,8 +792,8 @@
         "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T22:24:47Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 2,
+        "ctr_proxy": 0.208
       },
       "0VOuNZxC_d0": {
         "font": "Oswald",
@@ -823,7 +833,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-06T16:28:52Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       },
       "PI8LwIP8B7o": {
         "font": "Oswald",
@@ -833,7 +843,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-06T19:46:08Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       },
       "nMw2L36M-nI": {
         "font": "Poppins Black",
@@ -844,10 +854,20 @@
         "uploaded_utc": "2026-12-06T22:27:44Z",
         "views": 0,
         "ctr_proxy": null
+      },
+      "2yQPCmzRLj4": {
+        "font": "Bangers",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-07T02:13:49Z",
+        "views": 0,
+        "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-06T22:25:04Z",
+  "last_updated_utc": "2026-12-07T02:02:04Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for RM Spotlight 360."
