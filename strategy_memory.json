@@ -241,12 +241,17 @@
         "hour_et": 19,
         "format": "shorts",
         "publish_at_utc": "2026-12-09T00:15:00Z"
+      },
+      {
+        "hour_et": 15,
+        "format": "long",
+        "publish_at_utc": "2026-12-08T20:45:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 58,
+    "total_recorded": 59,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
@@ -881,6 +886,16 @@
         "topic": "Nvidia Chip Diversion & GTA 6 Viral Culture",
         "is_shorts": true,
         "uploaded_utc": "2026-12-08T16:52:42Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "NHPC9Oiq1cU": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-08T19:51:26Z",
         "views": 0,
         "ctr_proxy": null
       }
