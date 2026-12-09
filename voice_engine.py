@@ -6,10 +6,30 @@ import re
 import subprocess
 import edge_tts
 
+try:
+    import config
+    TTS_CONCURRENCY_LIMIT = getattr(config, "TTS_CONCURRENCY_LIMIT", 2)
+    TTS_BEAT_DELAY_SEC = getattr(config, "TTS_BEAT_DELAY_SEC", 0.65)
+    TTS_MAX_RETRIES = getattr(config, "TTS_MAX_RETRIES", 3)
+    FALLBACK_VOICES = getattr(
+        config,
+        "FALLBACK_VOICES",
+        ["en-US-GuyNeural", "en-US-AriaNeural", "en-US-BrianNeural", "en-US-JennyNeural"],
+    )
+    ENABLE_DUAL_HOST_DEBATE = getattr(config, "ENABLE_DUAL_HOST_DEBATE", True)
+except Exception:
+    config = None
+    TTS_CONCURRENCY_LIMIT = 2
+    TTS_BEAT_DELAY_SEC = 0.65
+    TTS_MAX_RETRIES = 3
+    FALLBACK_VOICES = ["en-US-GuyNeural", "en-US-AriaNeural", "en-US-BrianNeural", "en-US-JennyNeural"]
+    ENABLE_DUAL_HOST_DEBATE = True
+
 TONE_PROSODY = {
     "hook":       ("+6%", "+2Hz"),
     "urgent":     ("+7%", "+1Hz"),
     "excited":    ("+6%", "+3Hz"),
+    "debate":     ("+5%", "+2Hz"),
     "serious":    ("-3%", "-2Hz"),
     "analytical": ("+1%", "+0Hz"),
     "calm":       ("-4%", "-1Hz"),
@@ -24,6 +44,17 @@ SPOKEN_REPLACEMENTS = [
     (r"\$(\d+(?:\.\d+)?)\s*[Mm]\b", r"$\1 million"),
     (r"\b(\d+(?:\.\d+)?)\s*[xX]\b", r"\1 times"),
     (r"\b(\d+(?:,\d+)*(?:\.\d+)?)\s*pts?\b", r"\1 points"),
+    (r"\bGTA\s*VI\b", "G T A 6"),
+    (r"\bGTA\s*6\b", "G T A 6"),
+    (r"\bGTA\s*5\b", "G T A 5"),
+    (r"\bPS5\b", "P S 5"),
+    (r"\bPS4\b", "P S 4"),
+    (r"\bFPS\b", "F P S"),
+    (r"\bDLC\b", "D L C"),
+    (r"\bNPCs?\b", "N P C"),
+    (r"\bRTX\b", "R T X"),
+    (r"\bLLM\b", "L L M"),
+    (r"\bAPI\b", "A P I"),
     (r"\bNVDA\b", "Nvidia"),
     (r"\bAAPL\b", "Apple"),
     (r"\bMSFT\b", "Microsoft"),
@@ -41,6 +72,14 @@ SPOKEN_REPLACEMENTS = [
 ]
 
 
+def _check_is_shorts():
+    if config and hasattr(config, "is_short_slot"):
+        return config.is_short_slot()
+    fmt = os.getenv("VIDEO_FORMAT", "horizontal").strip().lower()
+    slot = os.getenv("VIDEO_SLOT", "auto").strip().lower()
+    return fmt == "shorts" or slot.endswith("_short")
+
+
 def _normalize_for_natural_speech(text):
     out = str(text or "")
     for pat, repl in SPOKEN_REPLACEMENTS:
@@ -54,6 +93,8 @@ def _pick_host_pair():
         return random.choice(MALE_VOICES), random.choice(FEMALE_VOICES)
     if style == "female_us":
         return random.choice(FEMALE_VOICES), random.choice(MALE_VOICES)
+    if style == "deep_us":
+        return "en-US-ChristopherNeural", random.choice(FEMALE_VOICES)
     if random.random() < 0.55:
         return random.choice(MALE_VOICES), random.choice(FEMALE_VOICES)
     return random.choice(FEMALE_VOICES), random.choice(MALE_VOICES)
@@ -112,25 +153,71 @@ async def _synthesize_single_beat(text, voice, rate, pitch, out_raw_mp3):
                 dur_s = max(0.08, float(chunk.get("duration", 1200000)) / 10_000_000.0)
                 words.append({"text": w_text, "start": start_s, "end": start_s + dur_s})
 
+    if len(audio_bytes) < 256:
+        raise RuntimeError("Empty or truncated audio stream received from Edge-TTS.")
+
     with open(out_raw_mp3, "wb") as f:
         f.write(audio_bytes)
     return words
 
 
+def _emergency_gtts_or_silence(text, out_raw_mp3):
+    """Last-resort fallback if Microsoft Edge-TTS blocks runner IP across all retries."""
+    try:
+        from gtts import gTTS
+        tts = gTTS(text=text, lang="en", tld="us")
+        tts.save(out_raw_mp3)
+        if os.path.exists(out_raw_mp3) and os.path.getsize(out_raw_mp3) > 256:
+            return []
+    except Exception:
+        pass
+
+    word_count = max(3, len(text.split()))
+    est_dur = min(10.0, max(1.5, word_count * 0.36))
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-f", "lavfi",
+            "-i", "anullsrc=r=44100:cl=stereo",
+            "-t", f"{est_dur:.2f}",
+            "-c:a", "libmp3lame", "-q:a", "4",
+            out_raw_mp3,
+        ],
+        capture_output=True,
+        check=True,
+    )
+    return []
+
+
 async def _synthesize_all_beats_concurrent(beat_jobs):
-    sem = asyncio.Semaphore(4)
+    sem = asyncio.Semaphore(max(1, int(TTS_CONCURRENCY_LIMIT)))
 
     async def _worker(job):
         async with sem:
-            try:
-                return await _synthesize_single_beat(
-                    job["spoken_text"], job["voice"], job["rate"], job["pitch"], job["raw_mp3"]
-                )
-            except Exception as e:
-                print(f"[Voice] Retry fallback on beat {job['beat_idx'] + 1}: {e}")
-                return await _synthesize_single_beat(
-                    job["spoken_text"], "en-US-AndrewNeural", "+1%", "+0Hz", job["raw_mp3"]
-                )
+            # Stagger requests slightly to prevent Microsoft 1006 burst rate-limiting
+            await asyncio.sleep(random.uniform(0.25, max(0.35, float(TTS_BEAT_DELAY_SEC))))
+
+            candidate_voices = [job["voice"]] + [v for v in FALLBACK_VOICES if v != job["voice"]]
+            last_err = None
+
+            for attempt in range(max(2, int(TTS_MAX_RETRIES) + 1)):
+                chosen_voice = candidate_voices[min(attempt, len(candidate_voices) - 1)]
+                rate = job["rate"] if attempt == 0 else "+1%"
+                pitch = job["pitch"] if attempt == 0 else "+0Hz"
+                try:
+                    return await _synthesize_single_beat(
+                        job["spoken_text"], chosen_voice, rate, pitch, job["raw_mp3"]
+                    )
+                except Exception as e:
+                    last_err = e
+                    backoff = (1.8 * (attempt + 1)) + random.uniform(0.3, 1.1)
+                    print(
+                        f"[Voice] Retry {attempt + 1} on beat {job['beat_idx'] + 1} "
+                        f"({chosen_voice}) in {backoff:.1f}s: {e}"
+                    )
+                    await asyncio.sleep(backoff)
+
+            print(f"[Voice] All Edge-TTS retries exhausted on beat {job['beat_idx'] + 1}, using emergency fallback ({last_err})")
+            return _emergency_gtts_or_silence(job["spoken_text"], job["raw_mp3"])
 
     return await asyncio.gather(*[_worker(j) for j in beat_jobs])
 
@@ -206,7 +293,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def generate_scene_voices_and_srt(scenes, work_dir, subtitle_path):
     os.makedirs(work_dir, exist_ok=True)
-    is_shorts = os.getenv("VIDEO_FORMAT", "horizontal").strip().lower() == "shorts"
+    is_shorts = _check_is_shorts()
     main_voice, cohost_voice = _pick_host_pair()
 
     beat_pad_in_scene = 0.10 if is_shorts else 0.14
@@ -242,10 +329,17 @@ def generate_scene_voices_and_srt(scenes, work_dir, subtitle_path):
             if not raw_txt:
                 continue
             is_last_in_scene = (b_pos == len(raw_beats) - 1)
-            active_voice = cohost_voice if (not is_shorts and speaker == "cohost" and not is_last_scene) else main_voice
+            beat_speaker = str(b.get("speaker", speaker)).strip().lower()
+
+            use_cohost = (
+                ENABLE_DUAL_HOST_DEBATE
+                and beat_speaker == "cohost"
+                and not is_last_scene
+            )
+            active_voice = cohost_voice if use_cohost else main_voice
 
             base_rate, base_pitch = TONE_PROSODY.get(tone, ("+1%", "+0Hz"))
-            if is_shorts and not is_last_scene and tone not in ("hook", "urgent", "excited"):
+            if is_shorts and not is_last_scene and tone not in ("hook", "urgent", "excited", "debate"):
                 base_rate = "+4%"
 
             beat_jobs.append({
@@ -260,7 +354,7 @@ def generate_scene_voices_and_srt(scenes, work_dir, subtitle_path):
                 "rate": base_rate,
                 "pitch": base_pitch,
                 "tone": tone,
-                "speaker": speaker,
+                "speaker": beat_speaker,
                 "scene_interactive": itype,
                 "highlight_text": highlight_text,
                 "visual_type": b.get("visual_type", "stock_video"),
@@ -287,12 +381,12 @@ def generate_scene_voices_and_srt(scenes, work_dir, subtitle_path):
 
     for k, (job, words) in enumerate(zip(beat_jobs, all_raw_words)):
         is_final_beat = (k == total_beats - 1)
-        is_countdown_pause = (job["scene_interactive"] == "countdown" and job["is_last_in_scene"])
+        is_countdown_pause = (job["scene_interactive"] in ("countdown", "pause_and_spot") and job["is_last_in_scene"])
 
         if is_final_beat:
             pad_sec = outro_tail_pad
         elif is_countdown_pause:
-            pad_sec = 1.80
+            pad_sec = 1.65 if job["scene_interactive"] == "pause_and_spot" else 1.80
         elif job["is_last_in_scene"]:
             pad_sec = scene_breath_pad
         else:
@@ -348,7 +442,11 @@ def generate_scene_voices_and_srt(scenes, work_dir, subtitle_path):
             "metric_label": job["metric_label"],
             "tone": job["tone"],
             "speaker": job["speaker"],
-            "interactive_type": job["scene_interactive"] if job["is_last_in_scene"] else ("music_drop" if job["scene_interactive"] == "music_drop" and job["is_scene_start"] else "none"),
+            "interactive_type": (
+                job["scene_interactive"]
+                if job["is_last_in_scene"]
+                else ("music_drop" if job["scene_interactive"] == "music_drop" and job["is_scene_start"] else "none")
+            ),
             "highlight_text": job["highlight_text"],
         })
         timeline_cursor += dur
