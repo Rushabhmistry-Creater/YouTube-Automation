@@ -292,12 +292,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-10T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-10T03:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 59,
+    "total_recorded": 60,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -942,6 +947,16 @@
         "topic": "The latest Champions League standings and intense European football ra",
         "is_shorts": false,
         "uploaded_utc": "2026-12-09T21:00:02Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8-6nPuDlebg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "IShowSpeed Actually Raced Usain Bolt?! \ud83e\udd2f #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-09T23:34:28Z",
         "views": 0,
         "ctr_proxy": null
       }

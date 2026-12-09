@@ -573,6 +573,21 @@
       "slot": "news_long",
       "video_id": "lFFhKLVpLkk",
       "published_at": "2026-12-09T21:00:02.111357+00:00"
+    },
+    {
+      "topic": "I RACED USAIN BOLT!",
+      "title": "IShowSpeed Actually Raced Usain Bolt?! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "8-6nPuDlebg",
+      "published_at": "2026-12-09T23:34:28.828981+00:00",
+      "source_video_id": "PHSsdHu2Er0",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 44155.34,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
