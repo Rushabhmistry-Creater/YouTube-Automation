@@ -7,6 +7,29 @@ import urllib.parse
 import requests
 
 try:
+    import config
+    ENABLE_48H_SEO_AUDIT = getattr(config, "ENABLE_48H_SEO_AUDIT", True)
+    SEO_LOOKBACK_HOURS = getattr(config, "SEO_LOOKBACK_HOURS", 48)
+    SEO_MIN_AGE_HOURS = getattr(config, "SEO_MIN_AGE_HOURS", 6)
+    SEO_LOW_VIEW_THRESHOLD = getattr(config, "SEO_LOW_VIEW_THRESHOLD", 350)
+    SEO_MAX_UPDATES_PER_VIDEO = getattr(config, "SEO_MAX_UPDATES_PER_VIDEO", 2)
+    SEO_MAX_UPDATES_PER_RUN = getattr(config, "SEO_MAX_UPDATES_PER_RUN", 3)
+    TELEGRAM_BOT_TOKEN = getattr(config, "TELEGRAM_BOT_TOKEN", "")
+    TELEGRAM_CHAT_ID = getattr(config, "TELEGRAM_CHAT_ID", "")
+    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "Quick Shift Creative")
+except Exception:
+    config = None
+    ENABLE_48H_SEO_AUDIT = True
+    SEO_LOOKBACK_HOURS = 48
+    SEO_MIN_AGE_HOURS = 6
+    SEO_LOW_VIEW_THRESHOLD = 350
+    SEO_MAX_UPDATES_PER_VIDEO = 2
+    SEO_MAX_UPDATES_PER_RUN = 3
+    TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    CHANNEL_NAME = "Quick Shift Creative"
+
+try:
     from zoneinfo import ZoneInfo
     US_EASTERN = ZoneInfo("America/New_York")
 except Exception:
@@ -14,6 +37,16 @@ except Exception:
 
 MEMORY_FILE = "strategy_memory.json"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+SEO_GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-flash-latest",
+    "gemma-3-27b-it",
+]
 
 THUMBNAIL_FONTS = [
     "Anton",
@@ -53,12 +86,18 @@ US_BASELINE_LONG_WEEKEND = {
 DEFAULT_MEMORY = {
     "shorts_score": 1.0,
     "long_score": 1.0,
-    "winning_topics": ["AI chips & Nvidia", "US tech market shifts", "viral gaming releases"],
-    "avoid_patterns": ["generic clickbait without proof", "slow robotic intros"],
+    "winning_topics": [
+        "GTA 6 leaks & Vice City breakdowns",
+        "AI automation workflows & free AI tools",
+        "Viral US gaming & tech shifts",
+    ],
+    "avoid_patterns": ["generic clickbait without proof", "slow robotic intros", "repeating the same company"],
     "winning_title_patterns": ["curiosity_contrast", "specific_number"],
-    "winning_keywords": ["ai news", "nvidia", "tech news", "gaming", "stock market"],
+    "winning_keywords": ["gta 6", "gaming news", "ai automation", "ai tools", "tech news"],
     "recent_viewer_comments": [],
     "healed_video_ids": [],
+    "seo_heal_history": {},
+    "last_weekly_audit_utc": "",
     "best_long_video_id": "",
     "endscreen_picks": {"top": None, "boost": None},
     "last_branding_sync_utc": "",
@@ -98,6 +137,8 @@ def load_strategy_memory():
                 merged["thumbnail_experiments"] = te
             if "endscreen_picks" not in merged or not isinstance(merged["endscreen_picks"], dict):
                 merged["endscreen_picks"] = {"top": None, "boost": None}
+            if "seo_heal_history" not in merged or not isinstance(merged["seo_heal_history"], dict):
+                merged["seo_heal_history"] = {}
             return merged
         except Exception:
             pass
@@ -110,6 +151,19 @@ def save_strategy_memory(mem):
             json.dump(mem, f, indent=2)
     except Exception as e:
         print(f"[LearningEngine] Warning saving memory: {e}")
+
+
+def _notify_telegram_silent(text):
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        return
+    try:
+        requests.post(
+            f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+            json={"chat_id": TELEGRAM_CHAT_ID, "text": text[:3900], "disable_web_page_preview": True},
+            timeout=8,
+        )
+    except Exception:
+        pass
 
 
 def get_endscreen_pair():
@@ -132,7 +186,7 @@ def fetch_youtube_autocomplete_keywords(seed_topic, max_results=14):
             queries.append(" ".join(words[:2]))
         queries.append(f"{words[0]} news")
     else:
-        queries.append("tech news today")
+        queries.append("gaming news today")
 
     found = []
     for q in queries[:3]:
@@ -180,7 +234,7 @@ def _classify_title_pattern(title):
         return "curiosity_question"
     if re.search(r"\b\d+[%$BMKbm]?\b", t):
         return "specific_number"
-    if any(w in low for w in ("vs", "versus", "secret", "truth", "hidden", "why", "scandal", "crash")):
+    if any(w in low for w in ("vs", "versus", "secret", "truth", "hidden", "why", "scandal", "crash", "leak")):
         return "curiosity_contrast"
     if any(w in low for w in ("breaking", "just", "alert", "update", "today")):
         return "urgent_breaking"
@@ -226,7 +280,7 @@ def _fetch_recent_viewer_comments(youtube_service, video_ids):
                 top = item.get("snippet", {}).get("topLevelComment", {}).get("snippet", {})
                 author = str(top.get("authorDisplayName", "")).strip()
                 txt = re.sub(r"\s+", " ", str(top.get("textDisplay", ""))).strip()
-                if len(txt) >= 12 and "RM Spotlight 360" not in author.lower():
+                if len(txt) >= 12 and CHANNEL_NAME.lower() not in author.lower():
                     comments_out.append(f"{author}: {txt[:120]}")
                 if len(comments_out) >= 3:
                     return comments_out
@@ -337,11 +391,11 @@ def pick_thumbnail_experiment_config(topic_text="", category="tech"):
         chosen_layout = "mrbeast_top_boom"
 
     low = f"{topic_text} {category}".lower()
-    if any(w in low for w in ("crash", "scandal", "drop", "warning", "ban", "hack", "loss", "crisis", "risk", "exposed")):
+    if any(w in low for w in ("crash", "scandal", "drop", "warning", "ban", "hack", "loss", "crisis", "risk", "exposed", "leak")):
         accent = "red"
     elif any(w in low for w in ("stock", "billion", "million", "profit", "rally", "surge", "money", "earnings", "portfolio", "business")):
         accent = "green"
-    elif any(w in low for w in ("ai", "gpu", "nvidia", "chip", "robot", "gaming", "playstation", "xbox", "quantum")):
+    elif any(w in low for w in ("gta", "rockstar", "ai", "automate", "workflow", "gpu", "nvidia", "chip", "robot", "gaming", "playstation", "xbox")):
         accent = "cyan" if random.random() < 0.45 else "gold"
     else:
         accent = "gold"
@@ -504,7 +558,6 @@ def update_strategy_from_youtube(youtube_service=None):
         if long_views:
             mem["long_score"] = round(sum(long_views) / len(long_views), 2)
 
-        # Pick 1 Top-Performing Long Video + 1 Low-Performing Long Video for End Screen Promotion
         if long_catalog:
             sorted_long = sorted(long_catalog, key=lambda x: (x["views"], x["reach"]), reverse=True)
             top_vid = sorted_long[0]
@@ -581,28 +634,68 @@ def update_strategy_from_youtube(youtube_service=None):
     return mem
 
 
-def _gemini_seo_rewrite(gemini_api_key, old_title, old_desc, seo_keywords, is_shorts, winning_patterns):
+# ==============================================================================
+# 48-HOUR WINNER BENCHMARK & GAP-ANALYSIS SEO SELF-HEALING BRAIN
+# ==============================================================================
+def _gemini_benchmark_seo_rewrite(
+    gemini_api_key,
+    old_title,
+    old_desc,
+    old_tags,
+    views,
+    age_h,
+    winner_benchmark,
+    seo_keywords,
+    is_shorts,
+    winning_patterns,
+):
     if not gemini_api_key:
         return None
-    kw_str = ", ".join(seo_keywords[:12]) if seo_keywords else "tech news, ai news, gaming, stock market"
-    prompt = f"""You are a YouTube US SEO & CTR Optimization Specialist.
-An uploaded {'YouTube Short' if is_shorts else 'Long-Form YouTube Video'} is underperforming in its first 48 hours.
-Rewrite its Title, SEO Description (keep any existing timestamps and Watch Next links intact), and Tags to maximize US Search ranking and Browse/Shorts Feed CTR.
 
-Current Title: {old_title}
-Current Description: {old_desc[:1200]}
-Live US YouTube Autocomplete Keywords: {kw_str}
-Channel's Best-Performing Title Hook Styles: {', '.join(winning_patterns or ['curiosity_contrast'])}
+    kw_str = ", ".join(seo_keywords[:14]) if seo_keywords else "gta 6, gaming news, ai automation, tech news"
+    winner_block = "No recent 48h outlier yet — benchmark against top US YouTube CTR standards."
+    if winner_benchmark:
+        winner_block = (
+            f"48-HOUR CHANNEL WINNER BENCHMARK:\n"
+            f"- Winning Title: {winner_benchmark['title']}\n"
+            f"- Winning Views: {winner_benchmark['views']:,} views in {winner_benchmark['age_h']:.1f} hours\n"
+            f"- Winning Tags: {', '.join(winner_benchmark.get('tags', [])[:10])}"
+        )
+
+    prompt = f"""You are the Lead YouTube US Growth, CTR & Search Ranking Strategist for '{CHANNEL_NAME}'.
+Before our next video goes live, we are auditing an underperforming {'YouTube Short' if is_shorts else 'Long-Form Video'} uploaded {age_h:.1f} hours ago that is stuck at {views:,} views.
+
+{winner_block}
+
+UNDERPERFORMING VIDEO TO FIX:
+- Current Title: {old_title}
+- Current Tags: {', '.join((old_tags or [])[:12])}
+- Current Description: {old_desc[:1300]}
+
+LIVE US YOUTUBE SEARCH AUTOCOMPLETE KEYWORDS:
+{kw_str}
+
+CHANNEL'S BEST HOOK PATTERNS: {', '.join(winning_patterns or ['curiosity_contrast', 'specific_number'])}
+
+Task:
+1. Diagnose why this video stalled compared to our 48-hour winner and live US search queries (weak curiosity gap, missing high-volume search terms, or buried hook).
+2. Rewrite the Title so it has high-CTR US curiosity + exact search keywords (keep honest to the video's actual topic; include #Shorts at the end ONLY if it is a Short).
+3. Rewrite the Description so the first 2 lines pack high-ranking US search phrases naturally, while PRESERVING any existing timestamps, credits, and Watch Next links.
+4. Generate 14-16 clean, high-intent US YouTube Tags (no # symbols).
 
 Return ONLY valid JSON:
-{{"title": "string", "description": "string", "tags": ["kw1", "kw2"]}}
+{{
+  "diagnosis": "short 1-sentence reason what was missing",
+  "title": "string",
+  "description": "string",
+  "tags": ["kw1", "kw2"]
+}}
 """
-    models = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-latest", "gemma-3-27b-it"]
-    for model in models:
+    for model in SEO_GEMINI_MODELS:
         try:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gemini_api_key}"
-            cfg = {"temperature": 0.7, "maxOutputTokens": 1200}
-            if "gemma" not in model:
+            cfg = {"temperature": 0.68, "maxOutputTokens": 1400}
+            if "gemma" not in model.lower():
                 cfg["responseMimeType"] = "application/json"
             resp = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}, timeout=45)
             if resp.status_code != 200:
@@ -621,11 +714,18 @@ Return ONLY valid JSON:
     return None
 
 
-def run_48h_seo_self_healing(youtube_service, gemini_api_key, max_repairs_per_run=2):
-    if not youtube_service or not gemini_api_key:
+def run_48h_seo_self_healing(youtube_service, gemini_api_key, max_repairs_per_run=None):
+    """
+    Scans all public videos from the last 48 hours, benchmarks against the top-performing
+    48h Winner video, and upgrades Title, Description, and Tags on lagging videos before next upload.
+    """
+    if not ENABLE_48H_SEO_AUDIT or not youtube_service or not gemini_api_key:
         return
+
+    repairs_cap = int(max_repairs_per_run or SEO_MAX_UPDATES_PER_RUN or 3)
     mem = load_strategy_memory()
-    healed_ids = set(mem.get("healed_video_ids") or [])
+    heal_history = mem.get("seo_heal_history") or {}
+    legacy_healed = set(mem.get("healed_video_ids") or [])
 
     try:
         ch_resp = youtube_service.channels().list(part="contentDetails", mine=True).execute()
@@ -633,48 +733,136 @@ def run_48h_seo_self_healing(youtube_service, gemini_api_key, max_repairs_per_ru
         if not items:
             return
         uploads_pl = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
-        pl_resp = youtube_service.playlistItems().list(part="contentDetails", playlistId=uploads_pl, maxResults=20).execute()
+        pl_resp = youtube_service.playlistItems().list(
+            part="contentDetails", playlistId=uploads_pl, maxResults=30
+        ).execute()
         vid_ids = [it["contentDetails"]["videoId"] for it in pl_resp.get("items", []) if it.get("contentDetails")]
         if not vid_ids:
             return
 
-        v_resp = youtube_service.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(vid_ids[:20])).execute()
+        v_resp = youtube_service.videos().list(
+            part="snippet,statistics,contentDetails,status", id=",".join(vid_ids[:30])
+        ).execute()
+
         now_utc = datetime.now(timezone.utc)
-        repaired = 0
-        shorts_thresh = max(80.0, float(mem.get("shorts_score", 100.0)) * 0.60)
-        long_thresh = max(35.0, float(mem.get("long_score", 30.0)) * 0.70)
+        window_videos = []
 
         for v in v_resp.get("items", []):
-            if repaired >= max_repairs_per_run:
-                break
             vid_id = v.get("id", "")
-            if not vid_id or vid_id in healed_ids or v.get("status", {}).get("privacyStatus") != "public":
+            if not vid_id or v.get("status", {}).get("privacyStatus") != "public":
                 continue
-
-            snip, stats, cdet = v.get("snippet", {}), v.get("statistics", {}), v.get("contentDetails", {})
+            snip = v.get("snippet", {})
+            stats = v.get("statistics", {})
+            cdet = v.get("contentDetails", {})
             pub_dt = _parse_utc_dt(snip.get("publishedAt", ""))
             if not pub_dt:
                 continue
+
             age_h = (now_utc - pub_dt).total_seconds() / 3600.0
-            if not (6.0 <= age_h <= 48.0):
+            if age_h > float(SEO_LOOKBACK_HOURS):
                 continue
 
             is_shorts = _parse_iso_duration_seconds(cdet.get("duration", "")) <= 120
             views = int(stats.get("viewCount", 0))
-            if views >= (shorts_thresh if is_shorts else long_thresh):
+            velocity = views / max(1.0, age_h)
+
+            window_videos.append({
+                "id": vid_id,
+                "is_shorts": is_shorts,
+                "views": views,
+                "age_h": age_h,
+                "velocity": velocity,
+                "title": snip.get("title", ""),
+                "description": snip.get("description", ""),
+                "tags": snip.get("tags") or [],
+                "categoryId": snip.get("categoryId", "28"),
+            })
+
+        if not window_videos:
+            print("[SEO-SelfHeal 48h] No public uploads in last 48h to scan.")
+            return
+
+        # Identify 48-hour Winner benchmarks (overall + per format)
+        shorts_48h = [x for x in window_videos if x["is_shorts"]]
+        long_48h = [x for x in window_videos if not x["is_shorts"]]
+
+        winner_shorts = max(shorts_48h, key=lambda x: (x["views"], x["velocity"])) if shorts_48h else None
+        winner_long = max(long_48h, key=lambda x: (x["views"], x["velocity"])) if long_48h else None
+        winner_overall = max(window_videos, key=lambda x: (x["views"], x["velocity"]))
+
+        print(
+            f"[SEO-SelfHeal 48h] Scanned {len(window_videos)} videos in 48h window | "
+            f"48h Winner: '{winner_overall['title'][:45]}' ({winner_overall['views']:,} views)"
+        )
+
+        # Dynamic threshold: compares against both channel average AND 25% of 48h Winner's views
+        base_shorts_thresh = max(float(SEO_LOW_VIEW_THRESHOLD), float(mem.get("shorts_score", 100.0)) * 0.65)
+        if winner_shorts and winner_shorts["views"] >= 500:
+            base_shorts_thresh = max(base_shorts_thresh, min(2500.0, winner_shorts["views"] * 0.25))
+
+        base_long_thresh = max(float(SEO_LOW_VIEW_THRESHOLD) * 0.5, float(mem.get("long_score", 40.0)) * 0.70)
+        if winner_long and winner_long["views"] >= 300:
+            base_long_thresh = max(base_long_thresh, min(1500.0, winner_long["views"] * 0.25))
+
+        # Prioritize lowest-performing eligible videos first
+        candidates = sorted(window_videos, key=lambda x: x["views"])
+        repaired = 0
+        audit_logs = []
+
+        for item in candidates:
+            if repaired >= repairs_cap:
+                break
+
+            vid_id = item["id"]
+            age_h = item["age_h"]
+            if age_h < float(SEO_MIN_AGE_HOURS):
                 continue
 
-            old_title, old_desc = snip.get("title", ""), snip.get("description", "")
-            live_kws = fetch_youtube_autocomplete_keywords(old_title, max_results=14)
-            rewritten = _gemini_seo_rewrite(gemini_api_key, old_title, old_desc, live_kws, is_shorts, mem.get("winning_title_patterns", []))
+            # Check edit count and 6-hour cooldown between edits
+            rec = heal_history.get(vid_id) or {}
+            edit_count = int(rec.get("count", 1 if vid_id in legacy_healed else 0))
+            if edit_count >= int(SEO_MAX_UPDATES_PER_VIDEO):
+                continue
+
+            last_edit_dt = _parse_utc_dt(rec.get("last_healed_utc", ""))
+            if last_edit_dt and (now_utc - last_edit_dt).total_seconds() < 6 * 3600:
+                continue
+
+            thresh = base_shorts_thresh if item["is_shorts"] else base_long_thresh
+            fmt_winner = (winner_shorts if item["is_shorts"] else winner_long) or winner_overall
+
+            # Never overwrite the 48h Winner itself
+            if fmt_winner and vid_id == fmt_winner["id"] and item["views"] >= 200:
+                continue
+            if item["views"] >= thresh:
+                continue
+
+            live_kws = fetch_youtube_autocomplete_keywords(item["title"], max_results=14)
+            rewritten = _gemini_benchmark_seo_rewrite(
+                gemini_api_key=gemini_api_key,
+                old_title=item["title"],
+                old_desc=item["description"],
+                old_tags=item["tags"],
+                views=item["views"],
+                age_h=age_h,
+                winner_benchmark=fmt_winner if (fmt_winner and fmt_winner["id"] != vid_id) else None,
+                seo_keywords=live_kws,
+                is_shorts=item["is_shorts"],
+                winning_patterns=mem.get("winning_title_patterns", []),
+            )
             if not rewritten:
                 continue
 
             new_title = str(rewritten["title"]).strip()[:98]
-            if is_shorts and "#shorts" not in new_title.lower() and len(new_title) <= 90:
+            if item["is_shorts"] and "#shorts" not in new_title.lower() and len(new_title) <= 90:
                 new_title += " #Shorts"
             new_desc = str(rewritten["description"]).strip()[:4900]
-            new_tags = [re.sub(r"[<>#\"']+", "", str(t)).strip() for t in (rewritten.get("tags") or live_kws) if str(t).strip()][:16]
+            new_tags = [
+                re.sub(r"[<>#\"']+", "", str(t)).strip()
+                for t in (rewritten.get("tags") or live_kws)
+                if str(t).strip()
+            ][:16]
+            diagnosis = str(rewritten.get("diagnosis", "CTR & keyword refresh")).strip()
 
             try:
                 youtube_service.videos().update(
@@ -685,24 +873,157 @@ def run_48h_seo_self_healing(youtube_service, gemini_api_key, max_repairs_per_ru
                             "title": new_title,
                             "description": new_desc,
                             "tags": new_tags,
-                            "categoryId": snip.get("categoryId", "28"),
+                            "categoryId": item["categoryId"],
                             "defaultLanguage": "en-US",
                             "defaultAudioLanguage": "en-US",
                         },
                     },
                 ).execute()
-                healed_ids.add(vid_id)
+
+                heal_history[vid_id] = {
+                    "count": edit_count + 1,
+                    "last_healed_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "views_at_heal": item["views"],
+                    "diagnosis": diagnosis[:140],
+                }
+                legacy_healed.add(vid_id)
                 repaired += 1
-                print(f"[SEO-SelfHeal 48h] Refreshed ({age_h:.1f}h old, {views} views) -> '{new_title[:55]}'")
+                msg = (
+                    f"[SEO-SelfHeal 48h] Pass #{edit_count + 1} ({age_h:.1f}h old, {item['views']} views) -> "
+                    f"'{new_title[:55]}' | Fix: {diagnosis[:80]}"
+                )
+                print(msg)
+                audit_logs.append(f"• {item['views']} views -> {new_title} ({diagnosis})")
             except Exception as upd_e:
                 print(f"[SEO-SelfHeal 48h] Update skipped for {vid_id}: {upd_e}")
                 break
 
         if repaired > 0:
-            mem["healed_video_ids"] = list(healed_ids)[-120:]
+            # Keep only last 120 records
+            if len(heal_history) > 120:
+                for old_k in list(heal_history.keys())[:-120]:
+                    heal_history.pop(old_k, None)
+            mem["seo_heal_history"] = heal_history
+            mem["healed_video_ids"] = list(legacy_healed)[-120:]
             save_strategy_memory(mem)
+            _notify_telegram_silent(
+                f"🧠 {CHANNEL_NAME} 48h SEO Brain upgraded {repaired} video(s):\n" + "\n".join(audit_logs)
+            )
     except Exception as e:
         print(f"[SEO-SelfHeal 48h] Check skipped: {e}")
+
+
+def run_weekly_channel_seo_audit(youtube_service, gemini_api_key, max_repairs=5):
+    """
+    Runs once every 7 days (or when WEEKLY_AUDIT=true) to scan the full recent catalog
+    and upgrade under-indexed older videos for US Search & Subscriber growth.
+    """
+    if not youtube_service or not gemini_api_key:
+        return
+
+    mem = load_strategy_memory()
+    now_utc = datetime.now(timezone.utc)
+    force_weekly = os.getenv("WEEKLY_AUDIT", "false").strip().lower() == "true"
+
+    last_audit = _parse_utc_dt(mem.get("last_weekly_audit_utc", ""))
+    if not force_weekly and last_audit and (now_utc - last_audit) < timedelta(days=7):
+        return
+
+    print("[Weekly-SEO-Scan] Starting 7-day full channel scan...")
+    try:
+        ch_resp = youtube_service.channels().list(part="contentDetails", mine=True).execute()
+        items = ch_resp.get("items", [])
+        if not items:
+            return
+        uploads_pl = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        pl_resp = youtube_service.playlistItems().list(part="contentDetails", playlistId=uploads_pl, maxResults=50).execute()
+        vid_ids = [it["contentDetails"]["videoId"] for it in pl_resp.get("items", []) if it.get("contentDetails")]
+        if not vid_ids:
+            return
+
+        v_resp = youtube_service.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(vid_ids[:50])).execute()
+        older_videos = []
+        for v in v_resp.get("items", []):
+            if v.get("status", {}).get("privacyStatus") != "public":
+                continue
+            snip, stats, cdet = v.get("snippet", {}), v.get("statistics", {}), v.get("contentDetails", {})
+            pub_dt = _parse_utc_dt(snip.get("publishedAt", ""))
+            if not pub_dt:
+                continue
+            age_h = (now_utc - pub_dt).total_seconds() / 3600.0
+            if age_h <= 48.0:
+                continue  # Handled by 48h brain
+            is_shorts = _parse_iso_duration_seconds(cdet.get("duration", "")) <= 120
+            views = int(stats.get("viewCount", 0))
+            older_videos.append({
+                "id": v.get("id", ""),
+                "is_shorts": is_shorts,
+                "views": views,
+                "age_h": age_h,
+                "title": snip.get("title", ""),
+                "description": snip.get("description", ""),
+                "tags": snip.get("tags") or [],
+                "categoryId": snip.get("categoryId", "28"),
+            })
+
+        if not older_videos:
+            mem["last_weekly_audit_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+            save_strategy_memory(mem)
+            return
+
+        top_evergreen = max(older_videos, key=lambda x: x["views"])
+        lagging = sorted(older_videos, key=lambda x: x["views"])[:max_repairs]
+        repaired = 0
+
+        for item in lagging:
+            if item["id"] == top_evergreen["id"]:
+                continue
+            live_kws = fetch_youtube_autocomplete_keywords(item["title"], max_results=14)
+            rewritten = _gemini_benchmark_seo_rewrite(
+                gemini_api_key=gemini_api_key,
+                old_title=item["title"],
+                old_desc=item["description"],
+                old_tags=item["tags"],
+                views=item["views"],
+                age_h=item["age_h"],
+                winner_benchmark=top_evergreen,
+                seo_keywords=live_kws,
+                is_shorts=item["is_shorts"],
+                winning_patterns=mem.get("winning_title_patterns", []),
+            )
+            if not rewritten:
+                continue
+            new_title = str(rewritten["title"]).strip()[:98]
+            if item["is_shorts"] and "#shorts" not in new_title.lower() and len(new_title) <= 90:
+                new_title += " #Shorts"
+            new_desc = str(rewritten["description"]).strip()[:4900]
+            new_tags = [re.sub(r"[<>#\"']+", "", str(t)).strip() for t in (rewritten.get("tags") or live_kws) if str(t).strip()][:16]
+
+            try:
+                youtube_service.videos().update(
+                    part="snippet",
+                    body={
+                        "id": item["id"],
+                        "snippet": {
+                            "title": new_title,
+                            "description": new_desc,
+                            "tags": new_tags,
+                            "categoryId": item["categoryId"],
+                            "defaultLanguage": "en-US",
+                            "defaultAudioLanguage": "en-US",
+                        },
+                    },
+                ).execute()
+                repaired += 1
+                print(f"[Weekly-SEO-Scan] Upgraded catalog video ({item['views']} views) -> '{new_title[:55]}'")
+            except Exception:
+                break
+
+        mem["last_weekly_audit_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+        save_strategy_memory(mem)
+        print(f"[Weekly-SEO-Scan] Completed. Upgraded {repaired} catalog videos.")
+    except Exception as e:
+        print(f"[Weekly-SEO-Scan] Skipped: {e}")
 
 
 def pick_smart_publish_time(video_format="shorts", min_lead_minutes=30):
