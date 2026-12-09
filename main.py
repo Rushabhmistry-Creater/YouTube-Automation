@@ -1,12 +1,28 @@
 import os
+import re
 import shutil
+import time
 import traceback
+import requests
 from PIL import Image
-from config import PROJECT_NAME, CHANNEL_NAME, WORK_DIR, OUTPUT_DIR, CUSTOM_TOPIC, GEMINI_API_KEY
-from trending_engine import fetch_trending_topics, save_history
+
+import config as cfg_mod
+from config import (
+    PROJECT_NAME,
+    CHANNEL_NAME,
+    WORK_DIR,
+    OUTPUT_DIR,
+    CUSTOM_TOPIC,
+    GEMINI_API_KEY,
+    TELEGRAM_BOT_TOKEN,
+    TELEGRAM_CHAT_ID,
+    TELEGRAM_APPROVAL_TIMEOUT,
+)
+from clip_engine import run_gaming_creator_clip_pipeline
+from trending_engine import fetch_trending_topics, resolve_active_slot, save_history
 from script_ai import generate_video_blueprint
 from voice_engine import generate_scene_voices_and_srt
-from media_fetcher import fetch_article_image, fetch_stock_image
+from media_fetcher import fetch_article_image, fetch_stock_image, resolve_creator_attribution
 from thumbnail_maker import create_thumbnail
 from video_builder import build_final_video
 from youtube_uploader import (
@@ -24,21 +40,119 @@ from learning_engine import (
     record_scheduled_slot,
     record_thumbnail_experiment,
     run_48h_seo_self_healing,
+    run_weekly_channel_seo_audit,
     should_sync_channel_branding,
     update_strategy_from_youtube,
 )
 
 
-def _resolve_video_format():
-    raw_fmt = os.getenv("VIDEO_FORMAT", "horizontal").strip().lower()
-    if raw_fmt == "auto":
-        mem = load_strategy_memory()
-        s_score = float(mem.get("shorts_score", 1.0))
-        l_score = float(mem.get("long_score", 1.0))
-        chosen = "shorts" if s_score >= l_score else "horizontal"
-        print(f"[Adaptive] Self-learning format pick -> {chosen.upper()} (shorts={s_score}, long={l_score})")
-        return chosen
-    return "shorts" if raw_fmt == "shorts" else "horizontal"
+def _send_telegram_msg(text):
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        return False
+    try:
+        r = requests.post(
+            f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+            json={
+                "chat_id": TELEGRAM_CHAT_ID,
+                "text": str(text)[:3900],
+                "disable_web_page_preview": True,
+            },
+            timeout=10,
+        )
+        return r.status_code == 200
+    except Exception:
+        return False
+
+
+def _interactive_telegram_topic_picker(active_slot, trending_topics):
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID or not trending_topics:
+        return trending_topics, ""
+
+    timeout_sec = max(0, int(TELEGRAM_APPROVAL_TIMEOUT or 0))
+    if timeout_sec <= 0:
+        return trending_topics, ""
+
+    base_url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
+    last_update_id = 0
+    try:
+        flush = requests.get(f"{base_url}/getUpdates", params={"offset": -1, "timeout": 1}, timeout=6).json()
+        for upd in flush.get("result", []):
+            last_update_id = max(last_update_id, int(upd.get("update_id", 0)))
+    except Exception:
+        pass
+
+    top_picks = trending_topics[:3]
+    lines = [
+        f"🎬 {CHANNEL_NAME} — Next Slot: {active_slot.upper()}",
+        f"Reply 1, 2, or 3 within {timeout_sec}s (or type your own topic):",
+        "",
+    ]
+    for idx, item in enumerate(top_picks, 1):
+        clean_item = re.sub(r"^\[[^\]]+\]\s*", "", item).strip()
+        lines.append(f"{idx}. {clean_item[:110]}")
+
+    if not _send_telegram_msg("\n".join(lines)):
+        return trending_topics, ""
+
+    print(f"[Telegram] Waiting up to {timeout_sec}s for topic selection (auto-picks #1 if idle)...")
+    deadline = time.time() + timeout_sec
+    while time.time() < deadline:
+        try:
+            poll_wait = min(15, max(2, int(deadline - time.time())))
+            resp = requests.get(
+                f"{base_url}/getUpdates",
+                params={"offset": last_update_id + 1, "timeout": poll_wait},
+                timeout=poll_wait + 5,
+            )
+            if resp.status_code != 200:
+                time.sleep(2)
+                continue
+            for upd in resp.json().get("result", []):
+                last_update_id = max(last_update_id, int(upd.get("update_id", 0)))
+                msg = upd.get("message") or {}
+                if str(msg.get("chat", {}).get("id", "")) != str(TELEGRAM_CHAT_ID):
+                    continue
+                reply = str(msg.get("text", "")).strip()
+                if not reply:
+                    continue
+                if reply in ("1", "2", "3") and int(reply) <= len(top_picks):
+                    chosen_idx = int(reply) - 1
+                    chosen_line = top_picks[chosen_idx]
+                    reordered = [chosen_line] + [t for i, t in enumerate(trending_topics) if i != chosen_idx]
+                    _send_telegram_msg(f"✅ Locked Topic #{reply}: {chosen_line[:120]}")
+                    return reordered, ""
+                if len(reply) >= 4 and not reply.startswith("/"):
+                    _send_telegram_msg(f"✅ Locked Custom Topic: {reply[:120]}")
+                    return trending_topics, reply
+        except Exception:
+            time.sleep(2)
+
+    return trending_topics, ""
+
+
+def _resolve_slot_and_format():
+    explicit_slot = os.getenv("VIDEO_SLOT", getattr(cfg_mod, "VIDEO_SLOT", "auto")).strip().lower()
+    if explicit_slot in ("gaming_clip_short", "gta6_clip_short"):
+        active_slot = "gaming_clip_short"
+    else:
+        active_slot = resolve_active_slot()
+
+    raw_fmt = os.getenv("VIDEO_FORMAT", "auto").strip().lower()
+    if raw_fmt == "shorts" or active_slot.endswith("_short"):
+        active_format = "shorts"
+    elif raw_fmt == "horizontal":
+        active_format = "horizontal"
+    else:
+        active_format = "shorts" if active_slot.endswith("_short") else "horizontal"
+
+    os.environ["RESOLVED_VIDEO_SLOT"] = active_slot
+    os.environ["VIDEO_SLOT"] = active_slot
+    os.environ["VIDEO_FORMAT"] = active_format
+    cfg_mod.VIDEO_SLOT = active_slot
+    cfg_mod.VIDEO_FORMAT = active_format
+
+    print(f"[Pipeline] Active Slot: {active_slot.upper()} | Format: {active_format.upper()}")
+    return active_slot, active_format
 
 
 def _build_chapters_text(beat_audio_info):
@@ -55,13 +169,20 @@ def _build_chapters_text(beat_audio_info):
         bt = beat_audio_info[idx]
         t_sec = int(float(bt.get("start_time", 0)))
         mm, ss = divmod(t_sec, 60)
-        lbl = "Intro & Hook" if idx == 0 else ("Final Takeaway" if idx == len(beat_audio_info) - 1 else (bt.get("highlight_text") or bt.get("screen_tag") or "Key Update"))
+        lbl = (
+            "Intro & Hook"
+            if idx == 0
+            else (
+                "Final Takeaway"
+                if idx == len(beat_audio_info) - 1
+                else (bt.get("highlight_text") or bt.get("screen_tag") or "Key Update")
+            )
+        )
         lines.append(f"{mm:02d}:{ss:02d} {lbl[:48]}")
     return "\n".join(lines) + "\n"
 
 
 def _build_watch_next_text(endscreen_pair):
-    """Creates clickable Watch Next links for the 2 End-Screen videos (1 Top + 1 Boost)."""
     if not endscreen_pair:
         return ""
     lines = []
@@ -104,8 +225,8 @@ def run_pipeline():
 
     mem = update_strategy_from_youtube(youtube_service=youtube)
     run_48h_seo_self_healing(youtube_service=youtube, gemini_api_key=GEMINI_API_KEY)
+    run_weekly_channel_seo_audit(youtube_service=youtube, gemini_api_key=GEMINI_API_KEY)
 
-    # Sync Channel Branding once every 7 days: Country = IN (Monetization Safe) + Language = en-US
     if should_sync_channel_branding():
         if sync_channel_branding(
             youtube,
@@ -114,18 +235,41 @@ def run_pipeline():
         ):
             mark_channel_branding_synced()
 
-    active_format = _resolve_video_format()
-    os.environ["VIDEO_FORMAT"] = active_format
-    import config as cfg_mod
-    cfg_mod.VIDEO_FORMAT = active_format
+    active_slot, active_format = _resolve_slot_and_format()
 
     if os.path.exists(WORK_DIR):
         shutil.rmtree(WORK_DIR)
     os.makedirs(WORK_DIR, exist_ok=True)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    trending_topics = [] if CUSTOM_TOPIC else fetch_trending_topics()
-    blueprint = generate_video_blueprint(trending_topics, custom_topic=CUSTOM_TOPIC)
+    # Daily 3 Shorts Slot: GTA 6 + Trending Games Creator Clip Engine (NO AI voiceover on clip)
+    if active_slot in ("gaming_clip_short", "gta6_clip_short"):
+        video_id, clip_title = run_gaming_creator_clip_pipeline(
+            youtube=youtube,
+            work_dir=WORK_DIR,
+            output_dir=OUTPUT_DIR,
+            topic_filter=CUSTOM_TOPIC,
+        )
+        yt_url = f"https://www.youtube.com/watch?v={video_id}"
+        _send_telegram_msg(
+            f"🎮 {CHANNEL_NAME} Gaming Clip Short Uploaded!\n"
+            f"Title: {clip_title}\n"
+            f"Link: {yt_url}"
+        )
+        print("=" * 65)
+        print(f"DONE! Live/Scheduled Gaming Clip on {CHANNEL_NAME}: {yt_url}")
+        print("=" * 65)
+        return
+
+    # News & AI Tutorial Pipeline
+    effective_custom_topic = CUSTOM_TOPIC
+    trending_topics = [] if effective_custom_topic else fetch_trending_topics()
+    if not effective_custom_topic and trending_topics:
+        trending_topics, telegram_custom = _interactive_telegram_topic_picker(active_slot, trending_topics)
+        if telegram_custom:
+            effective_custom_topic = telegram_custom
+
+    blueprint = generate_video_blueprint(trending_topics, custom_topic=effective_custom_topic)
 
     captions_ass_path = os.path.join(WORK_DIR, "captions.ass")
     beat_audio_info, total_duration = generate_scene_voices_and_srt(
@@ -134,22 +278,22 @@ def run_pipeline():
     print(f"[Pipeline] Total voiceover duration: {total_duration:.2f}s")
 
     endscreen_pair = get_endscreen_pair() if active_format != "shorts" else {}
+    credit_footer = resolve_creator_attribution(blueprint, slot=active_slot)
 
     final_desc = str(blueprint.get("description", "")).strip()
     if active_format != "shorts":
         watch_next_txt = _build_watch_next_text(endscreen_pair)
         if watch_next_txt:
             final_desc = f"{final_desc}\n{watch_next_txt}"
-            print(f"[EndScreen] Added clickable Watch Next links:{watch_next_txt.strip()}")
         chapters_txt = _build_chapters_text(beat_audio_info)
         if chapters_txt and "00:00" not in final_desc:
             final_desc = f"{final_desc}\n{chapters_txt}"
 
     if "#" not in final_desc:
-        default_tags = "#Shorts #TechNews #AINews #QuickShiftCreative" if active_format == "shorts" else "#TechNews #AINews #Markets #QuickShiftCreative"
+        default_tags = "#AIAutomation #AITools #TechNews #QuickShiftCreative"
         final_desc = f"{final_desc}\n\n{default_tags}"
 
-    chosen_topic = blueprint.get("chosen_topic", CUSTOM_TOPIC or blueprint["title"])
+    chosen_topic = blueprint.get("chosen_topic", effective_custom_topic or blueprint["title"])
 
     thumb_cfg = pick_thumbnail_experiment_config(
         topic_text=f"{chosen_topic} {blueprint.get('title', '')}",
@@ -198,12 +342,6 @@ def run_pipeline():
             min_lead_minutes=max(30, lead_mins),
         )
         print(f"[SmartSchedule] {sched_summary}")
-    else:
-        _, preview_summary, _, _ = pick_smart_publish_time(
-            video_format=active_format,
-            min_lead_minutes=30,
-        )
-        print(f"[SmartSchedule Preview (Unlisted Run)] Next optimal US slot -> {preview_summary}")
 
     video_id = upload_video_with_thumbnail(
         video_path=final_video_path,
@@ -213,6 +351,8 @@ def run_pipeline():
         tags=blueprint.get("tags", []),
         category=blueprint.get("category", "tech"),
         publish_at_iso=publish_at_iso,
+        credit_footer=credit_footer,
+        pinned_comment="",
     )
 
     if privacy == "public":
@@ -234,10 +374,19 @@ def run_pipeline():
         title=blueprint["title"],
         video_id=video_id,
         category=blueprint.get("category", "tech"),
+        slot=active_slot,
+    )
+
+    yt_url = f"https://www.youtube.com/watch?v={video_id}"
+    _send_telegram_msg(
+        f"🚀 {CHANNEL_NAME} Uploaded!\n"
+        f"Slot: {active_slot.upper()}\n"
+        f"Title: {blueprint['title']}\n"
+        f"Link: {yt_url}"
     )
 
     print("=" * 65)
-    print(f"DONE! Live/Scheduled on {CHANNEL_NAME}: https://www.youtube.com/watch?v={video_id}")
+    print(f"DONE! Live/Scheduled on {CHANNEL_NAME}: {yt_url}")
     print("=" * 65)
 
 
