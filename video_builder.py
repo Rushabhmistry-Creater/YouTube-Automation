@@ -4,6 +4,8 @@ import random
 import subprocess
 import requests
 from PIL import Image, ImageDraw, ImageFont
+
+import config
 from config import CHANNEL_NAME
 from chart_animator import (
     render_animated_candlestick_clip,
@@ -24,6 +26,14 @@ LANCZOS = getattr(Image, "Resampling", Image).LANCZOS
 
 def _repo_root():
     return os.path.dirname(os.path.abspath(__file__))
+
+
+def _check_is_shorts():
+    if hasattr(config, "is_short_slot") and config.is_short_slot():
+        return True
+    fmt = os.getenv("VIDEO_FORMAT", "horizontal").strip().lower()
+    slot = os.getenv("RESOLVED_VIDEO_SLOT", os.getenv("VIDEO_SLOT", "")).strip().lower()
+    return fmt == "shorts" or slot.endswith("_short")
 
 
 def _run_ffmpeg(cmd):
@@ -101,7 +111,9 @@ def _pick_local_music_fallback(music_direction, mode, is_shorts, rng):
     mood_keywords = {
         "tense": ["tense", "dark", "scandal", "suspense", "drama", "risk"],
         "news": ["news", "bulletin", "market", "breaking", "pulse"],
+        "gaming": ["gaming", "energetic", "viral", "phonk", "synth", "shorts", "hype"],
         "energetic": ["energetic", "viral", "gaming", "phonk", "shorts", "hype"],
+        "ai": ["ai", "tech", "deep", "lofi", "ambient", "doc"],
         "deep_dive": ["deep", "lofi", "ambient", "tech", "ai", "doc"],
         "business": ["business", "corporate", "finance", "luxury", "money"],
         "calm": ["calm", "chill", "lofi", "soft", "ambient"],
@@ -172,7 +184,6 @@ def _create_long_endscreen_canvas(out_png, width, height, endscreen_videos, work
     canvas = Image.new("RGB", (width, height), (9, 12, 20))
     draw = ImageDraw.Draw(canvas)
 
-    # Subtle dark editorial grid
     for x in range(0, width, 96):
         draw.line([(x, 0), (x, height)], fill=(18, 24, 36), width=1)
     for y in range(0, height, 96):
@@ -185,8 +196,7 @@ def _create_long_endscreen_canvas(out_png, width, height, endscreen_videos, work
     muted = (176, 188, 208)
     cx = width // 2
 
-    # Header
-    _draw_centered_text(draw, cx, 56, "WATCH NEXT ON " + (CHANNEL_NAME or "RM Spotlight 360").upper(), _find_font(44), white)
+    _draw_centered_text(draw, cx, 56, "WATCH NEXT ON " + (CHANNEL_NAME or "QUICK SHIFT CREATIVE").upper(), _find_font(44), white)
     _draw_centered_text(draw, cx, 118, "Two handpicked breakdowns ready for you — click a video or check the description", _find_font(24), muted)
 
     ev = endscreen_videos or {}
@@ -195,11 +205,10 @@ def _create_long_endscreen_canvas(out_png, width, height, endscreen_videos, work
         ("DON'T MISS THIS", ev.get("boost"), 1040, green),
     ]
 
-    box_w, box_h = 770, 434  # Exact 16:9 ratio matching YouTube End Screen elements
+    box_w, box_h = 770, 434
     box_y = 215
 
     for idx_s, (badge_lbl, v_info, bx, acc_col) in enumerate(slots):
-        # Glowing outer frame
         draw.rounded_rectangle([bx - 6, box_y - 6, bx + box_w + 6, box_y + box_h + 6], radius=24, fill=(16, 22, 34), outline=acc_col, width=4)
 
         thumb_ok = False
@@ -221,16 +230,13 @@ def _create_long_endscreen_canvas(out_png, width, height, endscreen_videos, work
             draw.rounded_rectangle([bx, box_y, bx + box_w, box_y + box_h], radius=18, fill=(18, 24, 38))
             _draw_centered_text(draw, bx + box_w // 2, box_y + box_h // 2 - 20, "UP NEXT", _find_font(46), acc_col)
 
-        # Pill badge at top-left of card
         draw.rounded_rectangle([bx + 18, box_y - 24, bx + 290, box_y + 20], radius=10, fill=acc_col)
         _draw_centered_text(draw, bx + 154, box_y - 14, badge_lbl, _find_font(22), (10, 12, 16))
 
-        # Video title neatly below box
-        v_title = (v_info.get("title") if v_info else "More Tech, AI & Market Breakdowns") or "Watch Next"
+        v_title = (v_info.get("title") if v_info else "More Gaming, AI & Tech Breakdowns") or "Watch Next"
         v_title = v_title[:52] + ("..." if len(v_title) > 52 else "")
         _draw_centered_text(draw, bx + box_w // 2, box_y + box_h + 26, v_title, _find_font(26), white)
 
-    # Bottom Subscribe & Thank You Strip
     sub_y = 835
     draw.rounded_rectangle([cx - 340, sub_y, cx + 340, sub_y + 84], radius=20, fill=(16, 20, 30), outline=gold, width=3)
     draw.rounded_rectangle([cx + 70, sub_y + 14, cx + 316, sub_y + 70], radius=14, fill=yt_red)
@@ -250,7 +256,7 @@ def _create_progress_bar_png(out_png, width, bar_h=10):
 def _create_brand_watermark_png(out_png, width, height):
     canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(canvas)
-    lbl = (CHANNEL_NAME or "RM Spotlight 360").upper()
+    lbl = (CHANNEL_NAME or "QUICK SHIFT CREATIVE").upper()
     f = _find_font(20 if height > width else 22)
     bbox = draw.textbbox((0, 0), lbl, font=f)
     tw = bbox[2] - bbox[0]
@@ -262,7 +268,7 @@ def _create_brand_watermark_png(out_png, width, height):
     return out_png
 
 
-def _create_editorial_tag_png(out_png, width, height, tag_text):
+def _create_editorial_tag_png(out_png, width, height, tag_text, accent_rgb=(250, 204, 21, 255)):
     canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(canvas)
     lbl = str(tag_text or "").strip().upper()[:24]
@@ -285,9 +291,65 @@ def _create_editorial_tag_png(out_png, width, height, tag_text):
     draw.rounded_rectangle(
         [x0, y0, x0 + 9, y0 + th + pad_y * 2],
         radius=4,
-        fill=(250, 204, 21, 255),
+        fill=accent_rgb,
     )
     draw.text((x0 + pad_x + 6, y0 + pad_y - 1), lbl, font=f, fill=(246, 248, 252, 255))
+    canvas.save(out_png, "PNG")
+    return out_png
+
+
+def _create_pause_and_spot_card_png(out_png, width, height, prompt_text):
+    """
+    High-retention interactive overlay for GTA 6 / Gaming leaks & hidden details:
+    - Top header card with 'PAUSE & SPOT THIS' badge + clue prompt.
+    - Transparent center viewfinder brackets so underlying gameplay/clip stays 100% visible when paused.
+    """
+    canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+    is_vertical = height > width
+    cx = width // 2
+
+    cyan = (34, 211, 238, 255)
+    gold = (250, 204, 21, 255)
+    bg = (10, 14, 22, 232)
+    white = (248, 250, 252, 255)
+
+    # Top clue banner
+    box_w = int(width * 0.88) if is_vertical else min(int(width * 0.64), 1020)
+    box_h = 205 if is_vertical else 185
+    x0 = (width - box_w) // 2
+    y0 = int(height * 0.12) if is_vertical else int(height * 0.10)
+    x1, y1 = x0 + box_w, y0 + box_h
+
+    draw.rounded_rectangle([x0, y0, x1, y1], radius=22, fill=bg, outline=cyan, width=4)
+    draw.rounded_rectangle([cx - 195, y0 - 20, cx + 195, y0 + 22], radius=12, fill=gold)
+    _draw_centered_text(draw, cx, y0 - 11, "II  PAUSE & SPOT THIS", _find_font(22), (10, 12, 16, 255))
+
+    clue = (prompt_text or "Look closely at this frame!")[:46]
+    _draw_centered_text(draw, cx, y0 + 48, clue, _find_font(32 if is_vertical else 36), white)
+    _draw_centered_text(draw, cx, y1 - 46, "Pause right now before it moves on...", _find_font(21), cyan)
+
+    # Viewfinder corner brackets in lower-middle frame (keeps footage unobstructed)
+    vx0 = int(width * 0.14) if is_vertical else int(width * 0.24)
+    vx1 = width - vx0
+    vy0 = int(height * 0.34) if is_vertical else int(height * 0.36)
+    vy1 = int(height * 0.72) if is_vertical else int(height * 0.82)
+    arm = 54
+    bw = 6
+
+    # Top-left corner
+    draw.line([(vx0, vy0), (vx0 + arm, vy0)], fill=cyan, width=bw)
+    draw.line([(vx0, vy0), (vx0, vy0 + arm)], fill=cyan, width=bw)
+    # Top-right corner
+    draw.line([(vx1 - arm, vy0), (vx1, vy0)], fill=cyan, width=bw)
+    draw.line([(vx1, vy0), (vx1, vy0 + arm)], fill=cyan, width=bw)
+    # Bottom-left corner
+    draw.line([(vx0, vy1), (vx0 + arm, vy1)], fill=cyan, width=bw)
+    draw.line([(vx0, vy1 - arm), (vx0, vy1)], fill=cyan, width=bw)
+    # Bottom-right corner
+    draw.line([(vx1 - arm, vy1), (vx1, vy1)], fill=cyan, width=bw)
+    draw.line([(vx1, vy1 - arm), (vx1, vy1)], fill=cyan, width=bw)
+
     canvas.save(out_png, "PNG")
     return out_png
 
@@ -393,7 +455,7 @@ def _create_outro_card_png(out_png, width, height):
     f_foot = _find_font(24)
 
     _draw_centered_text(draw, cx, y0 + 46, "THANK YOU FOR WATCHING", f_title, white)
-    _draw_centered_text(draw, cx, y0 + 126, (CHANNEL_NAME or "RM Spotlight 360").upper(), f_chan, gold)
+    _draw_centered_text(draw, cx, y0 + 126, (CHANNEL_NAME or "Quick Shift Creative").upper(), f_chan, gold)
 
     draw.line([(x0 + 80, y0 + 178), (x1 - 80, y0 + 178)], fill=(55, 68, 92, 200), width=2)
 
@@ -840,8 +902,8 @@ def build_final_video(
     endscreen_videos=None,
 ):
     os.makedirs(os.path.dirname(output_video_path), exist_ok=True)
-    is_shorts = os.getenv("VIDEO_FORMAT", "horizontal").strip().lower() == "shorts"
-    mode = os.getenv("CONTENT_MODE", "news_bulletin").strip().lower()
+    is_shorts = _check_is_shorts()
+    mode = os.getenv("RESOLVED_VIDEO_SLOT", os.getenv("CONTENT_MODE", "news_bulletin")).strip().lower()
     width, height = (1080, 1920) if is_shorts else (1920, 1080)
     orient = "portrait" if is_shorts else "landscape"
 
@@ -876,6 +938,7 @@ def build_final_video(
         is_final_beat = bool(bt.get("is_final_beat", pos == total_beats - 1))
         itype = str(bt.get("interactive_type", "none")).strip().lower()
         vtype = str(bt.get("visual_type", "stock_video")).strip().lower()
+        speaker = str(bt.get("speaker", "main")).strip().lower()
         query = str(bt.get("visual_query", "technology")).strip() or "technology"
         alt_query = str(bt.get("alt_query", "")).strip()
         screen_tag = str(bt.get("screen_tag", "")).strip()
@@ -895,10 +958,13 @@ def build_final_video(
         if pos > 0 and (bt.get("is_scene_start") or is_final_beat):
             sfx_events["whoosh"].append(int(start_t * 1000))
 
+        # Subtle badge for regular B-roll or Co-Host debate turns
+        effective_tag = screen_tag or ("CO-HOST TAKE" if speaker == "cohost" else "")
+        tag_accent = (34, 211, 238, 255) if speaker == "cohost" else (250, 204, 21, 255)
         tag_png = None
-        if screen_tag and not is_final_beat and itype == "none" and vtype in ("stock_video", "editorial_photo"):
+        if effective_tag and not is_final_beat and itype == "none" and vtype in ("stock_video", "editorial_photo"):
             tag_p = os.path.join(work_dir, f"etag_{pos:03d}.png")
-            tag_png = _create_editorial_tag_png(tag_p, width, height, screen_tag)
+            tag_png = _create_editorial_tag_png(tag_p, width, height, effective_tag, accent_rgb=tag_accent)
 
         rendered_ok = False
         try:
@@ -911,6 +977,19 @@ def build_final_video(
             elif itype == "debate":
                 bg_img = fetch_stock_image(query, os.path.join(work_dir, f"deb_bg_{pos:03d}.jpg"), orientation=orient, used_urls=used_urls, alt_query=alt_query)
                 _render_media_beat(bg_img, True, dur, beat_mp4, width, height, overlay_png=debate_card_png, fade_overlay=True)
+                sfx_events["pop"].append(int(start_t * 1000))
+                rendered_ok = True
+
+            elif itype == "pause_and_spot":
+                ps_png = os.path.join(work_dir, f"ps_{pos:03d}.png")
+                _create_pause_and_spot_card_png(ps_png, width, height, highlight_text)
+                broll_dl = os.path.join(work_dir, f"ps_clip_{pos:03d}.mp4")
+                clip = fetch_broll_clip(query, broll_dl, used_urls=used_urls, is_shorts=is_shorts, alt_query=alt_query)
+                if clip:
+                    _render_media_beat(clip, False, dur, beat_mp4, width, height, overlay_png=ps_png, fade_overlay=True)
+                else:
+                    bg_img = fetch_stock_image(query, os.path.join(work_dir, f"ps_bg_{pos:03d}.jpg"), orientation=orient, used_urls=used_urls, alt_query=alt_query)
+                    _render_media_beat(bg_img, True, dur, beat_mp4, width, height, overlay_png=ps_png, fade_overlay=True)
                 sfx_events["pop"].append(int(start_t * 1000))
                 rendered_ok = True
 
@@ -959,10 +1038,15 @@ def build_final_video(
                     entity_cache[ent_key] = ent_img
 
                 raw_ent = os.path.join(work_dir, f"raw_ent_{pos:03d}.mp4")
+                cyan_entities = (
+                    "nvidia", "ai", "openai", "amd", "intel", "tsmc",
+                    "gta", "rockstar", "playstation", "xbox", "nintendo",
+                    "valorant", "minecraft", "cyberpunk", "steam", "unreal",
+                )
                 render_entity_spotlight_clip(
                     raw_ent, width=width, height=height, duration=dur,
                     entity_img_path=ent_img, entity_title=query, sub_label=m_lbl or highlight_text[:32],
-                    accent="cyan" if any(k in query.lower() for k in ("nvidia", "ai", "openai", "amd", "intel", "tsmc")) else "gold",
+                    accent="cyan" if any(k in query.lower() for k in cyan_entities) else "gold",
                 )
                 _render_media_beat(raw_ent, False, dur, beat_mp4, width, height, is_motion_graphic=True)
                 sfx_events["pop"].append(int(start_t * 1000))
