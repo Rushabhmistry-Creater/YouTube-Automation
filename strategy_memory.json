@@ -1,328 +1,347 @@
 {
-  "shorts_score": 7.85,
-  "long_score": 0.07,
+  "shorts_score": 87.51,
+  "long_score": 2.93,
   "winning_topics": [
-    "Nvidia Just Lost Its Crown? \ud83d\udea8 The $1B AI Chip Shock",
-    "NVIDIA's New Chip Changes Everything... But At What Cost?",
-    "Why THIS is the  AI Stock to Buy in 2026 \ud83d\udea8",
-    "Nvidia Just Hit a Wall? The Truth Wall Street Hides",
-    "Did Nvidia Just Lose Its AI Crown? \ud83d\udea8"
+    "IShowSpeed Reacts to the CRAZIEST GTA 6 Moment EVER!",
+    "IShowSpeed Loses His Mind Playing GTA 6! \ud83e\udd2f",
+    "GTA 6 Vault Heists Are Impossible Unless You Do This",
+    "Nvidia & TSMC's Massive AI Play: Best Stocks to Buy Now? \ud83d\udea8",
+    "Nvidia SEC Filing Shock: The Truth About AI Stocks \ud83d\udea8"
   ],
   "avoid_patterns": [
     "generic filler intros",
     "repetitive stock loops"
   ],
   "winning_title_patterns": [
-    "direct_statement",
+    "specific_number",
     "curiosity_question",
-    "specific_number"
+    "direct_statement"
   ],
   "winning_keywords": [
-    "nvidia",
-    "broadcom ai",
-    "artificial intelligence",
-    "broadcom",
-    "broadcom results",
-    "broadcom stock news",
-    "broadcom cnbc",
-    "broadcom latest news",
-    "broadcom news",
-    "broadcom vs nvidia"
+    "funny moments",
+    "gaming",
+    "grand theft auto",
+    "reaction",
+    "speed",
+    "streamer",
+    "twitch",
+    "gta 6",
+    "gta vi",
+    "ishowspeed"
   ],
   "recent_viewer_comments": [
-    "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
+    "@QuickShiftCreative: Rate Speed's reaction from 1-10! \ud83d\udc47",
+    "@QuickShiftCreative: Are we looking at a permanent gameplay shift or just pure hype? Drop 1 for real strategy, 2 for pure hype, and let's deb"
   ],
   "healed_video_ids": [
-    "b16HcZRUJWw",
-    "2yQPCmzRLj4",
-    "zz9INYYRrRg",
-    "vrOdU9BBemg",
-    "5GIkCYSyTP0",
-    "PB4JjT6NVtc",
-    "vDyRnx-jdGI",
-    "RDQffpsziag",
-    "LmLsMbSna-8",
-    "9vd8yRkd8T0",
-    "rb0izYGOOko",
-    "6sg1g72WpBI",
-    "NnZqyn9scCc",
-    "Q-xfSXF7y9g",
-    "CZXVTAWw9_8",
-    "yk56vzlDAbo",
-    "0VOuNZxC_d0",
-    "qGfdIIyIkyM",
-    "2hxglQhb7x4",
-    "pl8QmmD9IAU",
-    "QvZjgKCsklE",
-    "uQ4coYqSoLs",
-    "_-SsnGYAguE",
-    "4iMi3mW0qy8",
-    "VBkZFZb-3to",
-    "bJp6KeMsY4A",
-    "2x6C6LPPhBA",
-    "Q-00wPBtNqw",
-    "AV_KlJKGB3A",
-    "vz_JK9KKjfU",
-    "q9w2q-ZJRTg",
-    "6XFU-_8f9sM",
-    "xUrIq5bk_4A",
-    "kZKJz4muCtY",
-    "ZTMtdvXJP5E",
-    "ysi9Vb_ieE8",
-    "FZKmFAPQ3IE",
-    "zAa7eppzkm8",
-    "kfDJB4-BM5g",
-    "NGOCB10tyFI",
-    "0E7K1zDNlI8",
+    "Tr-xr0_dIoY",
+    "D2L6UvCEnU0",
+    "3c-hiFzLEoc",
     "cGp92koOp_A",
-    "0VzJUmeigMQ",
-    "EtZKD_iKxKs",
-    "VEzs8BkS5_0",
-    "bm3W3buCwck",
-    "N0nYPUI8HHg",
-    "TLrg75kzbOA",
-    "-_Beh4irw98",
-    "HqA8HawAMT0",
+    "gotFG5EQ-Fk",
+    "s4WF1L3dDQg",
+    "Q2A0jsTLS3E",
+    "ctijROxskI8",
+    "rlKYztRqPyc",
+    "xfpE4vpyWes",
+    "PpP7uh_z2Ss",
+    "RKtHQ7yMBjg",
+    "4iMi3mW0qy8",
     "rkJDper6Tv0",
-    "CWxlU5EQ7VA",
-    "dYRXflwqBKs"
+    "nOCipIXNA7I",
+    "BEfh4twWOEg",
+    "vz_JK9KKjfU",
+    "vrOdU9BBemg",
+    "8VFUrSpEdmY",
+    "dYRXflwqBKs",
+    "nNJ0j6s_c-Y",
+    "vrJjqMOFDDg",
+    "_786MbN2A1E",
+    "eiH3s4wQODc",
+    "6BApYRltAkM",
+    "1ka0J_1dVSI",
+    "SqOPd8sHCFw",
+    "ZTMtdvXJP5E",
+    "gt4VTEGe2fA",
+    "xUrIq5bk_4A",
+    "Smrckh59xK8",
+    "0hl8Zs8c_wk",
+    "UkqD6R2q9II",
+    "uPXCHaX6v3A",
+    "6mEkaIKHwbw",
+    "Fxvl2TA49kk",
+    "EtZKD_iKxKs",
+    "KfuP_9HfjiI",
+    "syyjfNtywQU",
+    "bJp6KeMsY4A",
+    "rb0izYGOOko",
+    "VEzs8BkS5_0",
+    "gNW_8YFbauo",
+    "sMhCLLLNC5M",
+    "ePYZHC08sk0",
+    "ysi9Vb_ieE8",
+    "5XyBhlWkbIQ",
+    "6sg1g72WpBI",
+    "R6lTqv3sh0U",
+    "e1uXwwXpY44",
+    "ISO3ghvL4A8",
+    "tNXreSGg6ls",
+    "uQ4coYqSoLs",
+    "5GIkCYSyTP0",
+    "L9GM1D3tZjE",
+    "qXLt3KBlrnM"
   ],
-  "best_long_video_id": "b16HcZRUJWw",
+  "seo_heal_history": {
+    "_786MbN2A1E": {
+      "count": 2,
+      "last_healed_utc": "2026-12-07T19:46:28Z",
+      "views_at_heal": 0,
+      "diagnosis": "The underperforming video stalled because its current title lacked the high-urgency curiosity gap and exact-match search momentum present in"
+    },
+    "3c-hiFzLEoc": {
+      "count": 2,
+      "last_healed_utc": "2026-12-07T19:46:28Z",
+      "views_at_heal": 2,
+      "diagnosis": "The video stalled because its current title lacked high-volume US autocomplete search terms like 'jensen huang nvidia' and failed to leverag"
+    },
+    "5XyBhlWkbIQ": {
+      "count": 2,
+      "last_healed_utc": "2026-12-07T19:46:28Z",
+      "views_at_heal": 4,
+      "diagnosis": "The video stalled because the title lacked high-volume US search intent queries like 'nvidia news today' and failed to leverage a strong cur"
+    },
+    "ctijROxskI8": {
+      "count": 2,
+      "last_healed_utc": "2026-12-09T11:58:19Z",
+      "views_at_heal": 0,
+      "diagnosis": "The video failed because the title lacked an urgent curiosity gap and the description buried high-intent search keywords, causing the algori"
+    },
+    "s4WF1L3dDQg": {
+      "count": 1,
+      "last_healed_utc": "2026-12-09T04:49:32Z",
+      "views_at_heal": 4,
+      "diagnosis": "The video stalled because the title lacked a high-intent curiosity hook and exact-match US search terms like 'nvidia scandal' while the desc"
+    },
+    "e1uXwwXpY44": {
+      "count": 1,
+      "last_healed_utc": "2026-12-09T06:08:15Z",
+      "views_at_heal": 182,
+      "diagnosis": "The video stalled because the title lacked a curiosity gap and the tags and description were flooded with irrelevant music and movie search "
+    }
+  },
+  "last_weekly_audit_utc": "2026-12-07T19:46:52Z",
+  "best_long_video_id": "vrJjqMOFDDg",
   "endscreen_picks": {
     "top": {
-      "id": "b16HcZRUJWw",
-      "title": "Nvidia's New Chip Changes Everything: Why the Stock Market Is Dropping",
-      "views": 1
+      "id": "vrJjqMOFDDg",
+      "title": "Black Friday Chaos Hides A $3 Trillion AI Market Trap",
+      "views": 10
     },
     "boost": {
-      "id": "0VzJUmeigMQ",
-      "title": "Stock Market Crash Warning: Why Nvidia's New Battle Just Triggered the Nasdaq",
+      "id": "L9GM1D3tZjE",
+      "title": "Nvidia News: Wall Street Shock & China Ban - Market Crash Ahead?",
       "views": 0
     }
   },
-  "last_branding_sync_utc": "2026-12-04T13:54:33Z",
-  "golden_hour_shorts_et": 19,
-  "golden_hour_long_et": 14,
+  "last_branding_sync_utc": "2026-12-04T21:10:02Z",
+  "golden_hour_shorts_et": 1,
+  "golden_hour_long_et": 20,
   "top_hours_shorts_et": [
-    19,
-    21,
-    8,
+    1,
     20,
-    13,
-    0
+    17,
+    16,
+    15,
+    22
   ],
   "top_hours_long_et": [
+    20,
+    19,
     14,
-    15,
-    13,
-    17
+    15
   ],
   "hourly_stats": {
     "shorts": {
       "1": {
-        "count": 4,
-        "avg_views": 9.2,
-        "avg_reach": 12.14
-      },
-      "21": {
-        "count": 4,
-        "avg_views": 8.5,
-        "avg_reach": 13.86
-      },
-      "19": {
-        "count": 4,
-        "avg_views": 19.5,
-        "avg_reach": 24.51
-      },
-      "9": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "0": {
-        "count": 3,
-        "avg_views": 10.7,
-        "avg_reach": 13.72
-      },
-      "22": {
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_reach": 3.49
-      },
-      "13": {
         "count": 2,
-        "avg_views": 6.5,
-        "avg_reach": 12.88
+        "avg_views": 201.5,
+        "avg_reach": 1170.4
       },
-      "10": {
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_reach": 3.07
+      "23": {
+        "count": 7,
+        "avg_views": 77.4,
+        "avg_reach": 192.73
       },
-      "18": {
+      "15": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "11": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 187.0,
+        "avg_reach": 363.98
       },
       "12": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 4.0,
+        "avg_reach": 6.38
       },
-      "17": {
+      "22": {
+        "count": 3,
+        "avg_views": 119.7,
+        "avg_reach": 151.78
+      },
+      "19": {
+        "count": 7,
+        "avg_views": 85.7,
+        "avg_reach": 98.31
+      },
+      "8": {
+        "count": 4,
+        "avg_views": 112.8,
+        "avg_reach": 142.41
+      },
+      "0": {
+        "count": 1,
+        "avg_views": 168.0,
+        "avg_reach": 187.25
+      },
+      "18": {
         "count": 1,
         "avg_views": 0.0,
         "avg_reach": 0.0
       },
       "16": {
         "count": 1,
-        "avg_views": 1.0,
-        "avg_reach": 1.04
+        "avg_views": 176.0,
+        "avg_reach": 184.01
       },
-      "20": {
+      "13": {
+        "count": 3,
+        "avg_views": 41.0,
+        "avg_reach": 41.64
+      },
+      "9": {
         "count": 1,
-        "avg_views": 5.0,
-        "avg_reach": 9.18
+        "avg_views": 3.0,
+        "avg_reach": 5.4
+      },
+      "21": {
+        "count": 1,
+        "avg_views": 2.0,
+        "avg_reach": 3.24
+      },
+      "11": {
+        "count": 2,
+        "avg_views": 22.5,
+        "avg_reach": 24.56
       }
     },
     "long": {
+      "23": {
+        "count": 1,
+        "avg_views": 1.0,
+        "avg_reach": 8.3
+      },
+      "10": {
+        "count": 4,
+        "avg_views": 3.2,
+        "avg_reach": 5.14
+      },
+      "20": {
+        "count": 4,
+        "avg_views": 4.5,
+        "avg_reach": 7.9
+      },
+      "4": {
+        "count": 2,
+        "avg_views": 4.5,
+        "avg_reach": 6.3
+      },
       "21": {
-        "count": 3,
+        "count": 2,
+        "avg_views": 0.5,
+        "avg_reach": 0.57
+      },
+      "17": {
+        "count": 1,
         "avg_views": 0.0,
         "avg_reach": 0.0
       },
       "18": {
         "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "19": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "20": {
-        "count": 5,
-        "avg_views": 0.2,
-        "avg_reach": 0.22
-      },
-      "22": {
-        "count": 3,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
-      },
-      "23": {
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_reach": 0.0
+        "avg_views": 2.0,
+        "avg_reach": 2.0
       }
     }
   },
   "scheduled_slots": {
-    "2026-12-07": [
+    "2026-12-09": [
       {
         "hour_et": 1,
         "format": "shorts",
-        "publish_at_utc": "2026-12-07T06:15:00Z"
+        "publish_at_utc": "2026-12-09T06:50:00Z"
       },
       {
-        "hour_et": 13,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-07T18:15:00Z"
-      }
-    ],
-    "2026-12-08": [
-      {
-        "hour_et": 19,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-09T00:15:00Z"
-      },
-      {
-        "hour_et": 15,
+        "hour_et": 12,
         "format": "long",
-        "publish_at_utc": "2026-12-08T20:45:00Z"
-      },
-      {
-        "hour_et": 21,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-09T02:15:00Z"
-      },
-      {
-        "hour_et": 21,
-        "format": "long",
-        "publish_at_utc": "2026-12-09T02:50:00Z"
-      }
-    ],
-    "2026-12-09": [
-      {
-        "hour_et": 0,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-09T05:45:00Z"
+        "publish_at_utc": "2026-12-09T17:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 62,
-    "winning_font": "Bangers",
-    "winning_layout": "minimal_big_stat",
+    "total_recorded": 57,
+    "winning_font": "Lilita One",
+    "winning_layout": "mrbeast_top_boom",
     "font_stats": {
       "Bangers": {
-        "count": 9,
-        "avg_ctr_proxy": 0.631,
-        "avg_views": 108.6
+        "count": 14,
+        "avg_ctr_proxy": 0.928,
+        "avg_views": 108.2
       },
       "Poppins Black": {
-        "count": 9,
-        "avg_ctr_proxy": 0.471,
-        "avg_views": 11.0
+        "count": 8,
+        "avg_ctr_proxy": 0.646,
+        "avg_views": 61.0
       },
       "Oswald": {
-        "count": 12,
-        "avg_ctr_proxy": 0.61,
-        "avg_views": 9.6
+        "count": 8,
+        "avg_ctr_proxy": 0.452,
+        "avg_views": 35.8
       },
       "Bebas Neue": {
-        "count": 10,
-        "avg_ctr_proxy": 0.593,
-        "avg_views": 47.1
+        "count": 9,
+        "avg_ctr_proxy": 0.948,
+        "avg_views": 108.9
       },
       "Anton": {
-        "count": 7,
-        "avg_ctr_proxy": 0.117,
-        "avg_views": 9.3
+        "count": 8,
+        "avg_ctr_proxy": 0.535,
+        "avg_views": 58.9
       },
       "Lilita One": {
-        "count": 8,
-        "avg_ctr_proxy": 0.216,
-        "avg_views": 6.1
+        "count": 9,
+        "avg_ctr_proxy": 1.495,
+        "avg_views": 62.9
       }
     },
     "layout_stats": {
       "upper_left_hero": {
-        "count": 9,
-        "avg_ctr_proxy": 0.325,
-        "avg_views": 11.1
+        "count": 10,
+        "avg_ctr_proxy": 0.518,
+        "avg_views": 44.9
       },
       "minimal_big_stat": {
-        "count": 8,
-        "avg_ctr_proxy": 0.422,
-        "avg_views": 8.0
+        "count": 21,
+        "avg_ctr_proxy": 0.587,
+        "avg_views": 56.6
       },
       "split_vs_drama": {
-        "count": 24,
-        "avg_ctr_proxy": 0.421,
-        "avg_views": 5.3
+        "count": 10,
+        "avg_ctr_proxy": 0.424,
+        "avg_views": 35.3
       },
       "mrbeast_top_boom": {
-        "count": 9,
-        "avg_ctr_proxy": 0.223,
-        "avg_views": 6.2
+        "count": 10,
+        "avg_ctr_proxy": 1.473,
+        "avg_views": 84.3
       }
     },
     "records": {
@@ -334,7 +353,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-26T22:04:23Z",
         "views": 937,
-        "ctr_proxy": 4.232
+        "ctr_proxy": 6.051
       },
       "rb0izYGOOko": {
         "font": "Poppins Black",
@@ -343,8 +362,8 @@
         "topic": "Grand Theft Boston AI Parody",
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T00:06:07Z",
-        "views": 51,
-        "ctr_proxy": 0.23
+        "views": 68,
+        "ctr_proxy": 0.571
       },
       "4iMi3mW0qy8": {
         "font": "Oswald",
@@ -354,7 +373,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-27T02:09:31Z",
         "views": 9,
-        "ctr_proxy": 0.913
+        "ctr_proxy": 1.017
       },
       "vz_JK9KKjfU": {
         "font": "Bebas Neue",
@@ -363,8 +382,8 @@
         "topic": "GTA Boston AI Parody & Local News Buzz",
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T03:51:02Z",
-        "views": 407,
-        "ctr_proxy": 1.838
+        "views": 434,
+        "ctr_proxy": 3.667
       },
       "6sg1g72WpBI": {
         "font": "Anton",
@@ -374,7 +393,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T13:14:09Z",
         "views": 25,
-        "ctr_proxy": 0.122
+        "ctr_proxy": 0.253
       },
       "ysi9Vb_ieE8": {
         "font": "Lilita One",
@@ -384,7 +403,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T21:39:50Z",
         "views": 33,
-        "ctr_proxy": 0.184
+        "ctr_proxy": 0.346
       },
       "EtZKD_iKxKs": {
         "font": "Oswald",
@@ -394,7 +413,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T23:46:53Z",
         "views": 25,
-        "ctr_proxy": 0.13
+        "ctr_proxy": 0.23
       },
       "bJp6KeMsY4A": {
         "font": "Poppins Black",
@@ -404,7 +423,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T01:48:35Z",
         "views": 9,
-        "ctr_proxy": 1.019
+        "ctr_proxy": 1.152
       },
       "5GIkCYSyTP0": {
         "font": "Bangers",
@@ -414,7 +433,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T03:33:27Z",
         "views": 22,
-        "ctr_proxy": 0.115
+        "ctr_proxy": 0.205
       },
       "xUrIq5bk_4A": {
         "font": "Lilita One",
@@ -423,8 +442,8 @@
         "topic": "The Best AI Stocks to Buy Now: Semiconductor Bottlenecks & Market Real",
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T08:33:49Z",
-        "views": 6,
-        "ctr_proxy": 0.746
+        "views": 9,
+        "ctr_proxy": 1.153
       },
       "VEzs8BkS5_0": {
         "font": "Anton",
@@ -433,8 +452,8 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis 2026",
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T12:20:34Z",
-        "views": 34,
-        "ctr_proxy": 0.188
+        "views": 40,
+        "ctr_proxy": 0.303
       },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
@@ -443,8 +462,8 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T12:36:00Z",
-        "views": 13,
-        "ctr_proxy": 0.134
+        "views": 71,
+        "ctr_proxy": 0.54
       },
       "Smrckh59xK8": {
         "font": "Poppins Black",
@@ -463,8 +482,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T22:19:15Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 2,
+        "ctr_proxy": 0.016
       },
       "vrJjqMOFDDg": {
         "font": "Bangers",
@@ -473,8 +492,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T01:01:24Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 10,
+        "ctr_proxy": 1.299
       },
       "nOCipIXNA7I": {
         "font": "Oswald",
@@ -483,473 +502,423 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T02:59:31Z",
-        "views": 0,
-        "ctr_proxy": null
+        "views": 2,
+        "ctr_proxy": 0.016
       },
-      "0VzJUmeigMQ": {
+      "ePYZHC08sk0": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
         "accent": "red",
-        "topic": "Nvidia AI Ban & Stock Market Today: Nasdaq Moves Higher, Anthropic Saf",
+        "topic": "Nvidia AI Ban & Stock Market Bubble Alert",
         "is_shorts": false,
-        "uploaded_utc": "2026-11-30T19:56:49Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "uploaded_utc": "2026-11-30T09:05:20Z",
+        "views": 4,
+        "ctr_proxy": 0.523
       },
-      "CWxlU5EQ7VA": {
+      "1ka0J_1dVSI": {
         "font": "Anton",
         "layout": "minimal_big_stat",
+        "accent": "red",
+        "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
+        "is_shorts": true,
+        "uploaded_utc": "2026-11-30T14:26:20Z",
+        "views": 47,
+        "ctr_proxy": 0.364
+      },
+      "BEfh4twWOEg": {
+        "font": "Poppins Black",
+        "layout": "upper_left_hero",
+        "accent": "green",
+        "topic": "Nvidia CEO to Avoid Intelligence Committee Scrutiny & AI Bubble Deflat",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T03:08:41Z",
+        "views": 15,
+        "ctr_proxy": 0.122
+      },
+      "UkqD6R2q9II": {
+        "font": "Oswald",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "GTA 6 Release Chaos and Real Driving Physics",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T06:08:35Z",
+        "views": 5,
+        "ctr_proxy": 0.038
+      },
+      "Q2A0jsTLS3E": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Market Bubble Alert",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-01T08:59:14Z",
+        "views": 4,
+        "ctr_proxy": 0.528
+      },
+      "6BApYRltAkM": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Youth Sports Division & Private Equity Takeover",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T10:15:07Z",
+        "views": 3,
+        "ctr_proxy": 0.025
+      },
+      "Fxvl2TA49kk": {
+        "font": "Anton",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick & Broadc",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-01T18:10:11Z",
+        "views": 2,
+        "ctr_proxy": 0.251
+      },
+      "KfuP_9HfjiI": {
+        "font": "Bebas Neue",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T21:59:40Z",
+        "views": 4,
+        "ctr_proxy": 0.031
+      },
+      "tNXreSGg6ls": {
+        "font": "Lilita One",
+        "layout": "minimal_big_stat",
+        "accent": "red",
+        "topic": "Nvidia's AI Chip Ban & China Diversion Scandal",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-02T11:20:12Z",
+        "views": 3,
+        "ctr_proxy": 0.026
+      },
+      "0hl8Zs8c_wk": {
+        "font": "Bebas Neue",
+        "layout": "upper_left_hero",
         "accent": "red",
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": true,
-        "uploaded_utc": "2026-11-30T22:45:43Z",
+        "uploaded_utc": "2026-12-02T13:19:37Z",
         "views": 5,
-        "ctr_proxy": 0.38
+        "ctr_proxy": 0.039
       },
-      "CZXVTAWw9_8": {
+      "Tr-xr0_dIoY": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "Tales of Eternia Remastered Announcement & Retro Gaming Trends",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-02T17:04:07Z",
+        "views": 80,
+        "ctr_proxy": 0.632
+      },
+      "6mEkaIKHwbw": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick & Wall S",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-02T22:11:13Z",
+        "views": 2,
+        "ctr_proxy": 0.254
+      },
+      "uPXCHaX6v3A": {
+        "font": "Anton",
+        "layout": "split_vs_drama",
+        "accent": "green",
+        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-03T03:06:54Z",
+        "views": 12,
+        "ctr_proxy": 0.105
+      },
+      "cH0ndex0eTM": {
+        "font": "Oswald",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "Nvidia CEO Senate Testimony & AI Crypto Fears",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-03T15:24:17Z",
+        "views": 176,
+        "ctr_proxy": 1.431
+      },
+      "xfpE4vpyWes": {
+        "font": "Bebas Neue",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Market Bubble Alert",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-03T17:32:49Z",
+        "views": 176,
+        "ctr_proxy": 1.418
+      },
+      "L9GM1D3tZjE": {
+        "font": "Bangers",
+        "layout": "split_vs_drama",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Market Bubble Alert",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-03T20:13:10Z",
+        "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "8VFUrSpEdmY": {
+        "font": "Oswald",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Chip Smuggling Controversy",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-03T21:24:30Z",
+        "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "nNJ0j6s_c-Y": {
+        "font": "Bangers",
+        "layout": "upper_left_hero",
+        "accent": "red",
+        "topic": "Nvidia CEO Jensen Huang Senate Testimony & Global Memory Shortage Cris",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-04T01:37:52Z",
+        "views": 0,
+        "ctr_proxy": 0.0
+      },
+      "RKtHQ7yMBjg": {
+        "font": "Bangers",
+        "layout": "upper_left_hero",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Market Shift Analysis",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-04T04:50:45Z",
+        "views": 168,
+        "ctr_proxy": 1.375
+      },
+      "oS81u5gjH-c": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "Nvidia CEO Jensen Huang Testimony & OpenAI Revenue Panic",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-04T10:53:38Z",
+        "views": 170,
+        "ctr_proxy": 1.424
+      },
+      "R6lTqv3sh0U": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia CEO Jensen Huang Under Fire at Senate Hearing & Tech Stock Slid",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-04T21:13:29Z",
+        "views": 176,
+        "ctr_proxy": 1.477
+      },
+      "eiH3s4wQODc": {
+        "font": "Anton",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "CoD Streamers, GTA 6 Refunds, and Nvidia Congressional Testimony",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-04T22:46:33Z",
+        "views": 144,
+        "ctr_proxy": 1.216
+      },
+      "rlKYztRqPyc": {
+        "font": "Lilita One",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "Nvidia's Capitol Hill Shock & The AI Bubble",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-05T01:35:35Z",
+        "views": 1,
+        "ctr_proxy": 0.132
+      },
+      "eooh-CtH9Fk": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "CoD Streamers, GTA 6 Refunds, and Nvidia AI Probe",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-05T03:06:34Z",
+        "views": 157,
+        "ctr_proxy": 1.327
+      },
+      "gt4VTEGe2fA": {
+        "font": "Lilita One",
+        "layout": "upper_left_hero",
+        "accent": "cyan",
+        "topic": "Nvidia's Capitol Hill Shock: Is The AI Bubble Finally Bursting?",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-05T08:31:15Z",
+        "views": 5,
+        "ctr_proxy": 0.664
+      },
+      "SqOPd8sHCFw": {
+        "font": "Bebas Neue",
+        "layout": "split_vs_drama",
+        "accent": "green",
+        "topic": "The Best AI Stocks to Buy Now: TSMC Arizona Expansion & Nvidia SEC Fil",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-05T12:38:39Z",
+        "views": 211,
+        "ctr_proxy": 1.807
+      },
+      "sMhCLLLNC5M": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "red",
+        "topic": "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-05T20:55:01Z",
+        "views": 140,
+        "ctr_proxy": 1.217
+      },
+      "PpP7uh_z2Ss": {
         "font": "Anton",
         "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Semiconductor Shift & Wall Street Earni",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-01T03:02:41Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "TLrg75kzbOA": {
-        "font": "Bangers",
-        "layout": "split_vs_drama",
-        "accent": "green",
-        "topic": "Nvidia Chip Controls and Wall Street AI Earnings Trade",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T05:50:16Z",
-        "views": 9,
-        "ctr_proxy": 0.624
-      },
-      "NGOCB10tyFI": {
-        "font": "Bangers",
-        "layout": "mrbeast_top_boom",
         "accent": "red",
-        "topic": "Nvidia Chip Ban & AI Stock Market Reality",
+        "topic": "Nvidia SEC Filing & AI Chip Ban Crisis Today",
         "is_shorts": true,
-        "uploaded_utc": "2026-12-01T14:53:35Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "uploaded_utc": "2026-12-05T22:31:09Z",
+        "views": 177,
+        "ctr_proxy": 1.562
       },
-      "2hxglQhb7x4": {
-        "font": "Lilita One",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Jason and Lucia in GTA VI & AI Chip Market Clash",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T17:26:32Z",
-        "views": 1,
-        "ctr_proxy": 0.07
-      },
-      "zAa7eppzkm8": {
+      "3c-hiFzLEoc": {
         "font": "Oswald",
-        "layout": "mrbeast_top_boom",
+        "layout": "minimal_big_stat",
         "accent": "red",
-        "topic": "Stock Market Crash Warning: Why Nvidia's New Battle Just Triggered Wal",
+        "topic": "Nvidia Probe & AI Crypto Security Warning Today",
         "is_shorts": false,
-        "uploaded_utc": "2026-12-01T20:58:09Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "uploaded_utc": "2026-12-06T00:46:17Z",
+        "views": 2,
+        "ctr_proxy": 0.271
       },
-      "qGfdIIyIkyM": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "red",
-        "topic": "URGENT: Nvidia Ban Just Threatening GTA Release?",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T23:22:08Z",
-        "views": 19,
-        "ctr_proxy": 1.493
-      },
-      "LmLsMbSna-8": {
-        "font": "Poppins Black",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-02T03:12:02Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "PB4JjT6NVtc": {
-        "font": "Bangers",
-        "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-02T05:50:31Z",
-        "views": 9,
-        "ctr_proxy": 0.712
-      },
-      "0E7K1zDNlI8": {
-        "font": "Bangers",
+      "D2L6UvCEnU0": {
+        "font": "Lilita One",
         "layout": "split_vs_drama",
         "accent": "gold",
-        "topic": "Wall Street Reacts to Warren Buffett's Passing and Nvidia's AI Chip Pr",
+        "topic": "Nvidia SEC Filing & AI Chip Boom Market Reality",
         "is_shorts": true,
-        "uploaded_utc": "2026-12-02T15:01:45Z",
+        "uploaded_utc": "2026-12-06T02:47:51Z",
+        "views": 109,
+        "ctr_proxy": 0.956
+      },
+      "_786MbN2A1E": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia & TSMC's Massive AI Play: The Next Trillion-Dollar Bottleneck",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-06T08:17:50Z",
         "views": 0,
         "ctr_proxy": 0.0
       },
-      "b16HcZRUJWw": {
+      "ISO3ghvL4A8": {
+        "font": "Oswald",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia, TSMC, and the AI Chip Supply Chain 2026",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-06T12:38:19Z",
+        "views": 67,
+        "ctr_proxy": 0.615
+      },
+      "gNW_8YFbauo": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia SEC Filing Shock & Jensen Huang Probe",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-06T20:56:49Z",
+        "views": 38,
+        "ctr_proxy": 0.357
+      },
+      "syyjfNtywQU": {
         "font": "Anton",
-        "layout": "mrbeast_top_boom",
-        "accent": "green",
-        "topic": "Nvidia's New Chip Changes Everything & Stock Market Today Down Why",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-02T20:57:02Z",
-        "views": 1,
-        "ctr_proxy": 0.131
-      },
-      "Q-00wPBtNqw": {
-        "font": "Lilita One",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-02T23:32:02Z",
-        "views": 1,
-        "ctr_proxy": 0.073
-      },
-      "NnZqyn9scCc": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-03T03:29:02Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "AV_KlJKGB3A": {
-        "font": "Bebas Neue",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T05:58:31Z",
-        "views": 19,
-        "ctr_proxy": 1.395
-      },
-      "zz9INYYRrRg": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Senate Hearing & AI Cryptography Fears",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T15:10:23Z",
-        "views": 13,
-        "ctr_proxy": 1.073
-      },
-      "FZKmFAPQ3IE": {
-        "font": "Poppins Black",
-        "layout": "split_vs_drama",
-        "accent": "red",
-        "topic": "Nvidia's Chips and Global AI Export Scandals",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T17:46:15Z",
-        "views": 14,
-        "ctr_proxy": 1.065
-      },
-      "2x6C6LPPhBA": {
-        "font": "Lilita One",
-        "layout": "split_vs_drama",
-        "accent": "red",
-        "topic": "Nvidia's Semiconductor Supply Chain and AI Encryption Warning",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-03T20:56:11Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "N0nYPUI8HHg": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? Broadcom's Massive AI Move & Supply Chain ",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T23:22:55Z",
-        "views": 59,
-        "ctr_proxy": 4.47
-      },
-      "kfDJB4-BM5g": {
-        "font": "Bebas Neue",
         "layout": "minimal_big_stat",
         "accent": "green",
-        "topic": "Nvidia Just Hit a Wall? Do Not Ignore These Signs!",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-04T03:05:24Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "_-SsnGYAguE": {
-        "font": "Poppins Black",
-        "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Wall Street & Chip Supply Analysis",
+        "topic": "Nvidia SEC Filing Shock: The Truth About AI Stocks \ud83d\udea8",
         "is_shorts": true,
-        "uploaded_utc": "2026-12-04T04:55:08Z",
+        "uploaded_utc": "2026-12-06T22:31:24Z",
         "views": 24,
-        "ctr_proxy": 1.839
+        "ctr_proxy": 0.223
       },
-      "q9w2q-ZJRTg": {
-        "font": "Anton",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia's Senate Hearing and Market Shift",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T13:58:28Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "vDyRnx-jdGI": {
-        "font": "Oswald",
-        "layout": "mrbeast_top_boom",
-        "accent": "green",
-        "topic": "Nvidia Just Lost Its Crown? \ud83d\udea8 One in a Krillion Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T16:37:23Z",
-        "views": 18,
-        "ctr_proxy": 1.453
-      },
-      "bm3W3buCwck": {
-        "font": "Anton",
-        "layout": "upper_left_hero",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? One in a Krillion Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-04T19:59:41Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "yk56vzlDAbo": {
-        "font": "Poppins Black",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The AI Chip Shock & CoD Streamer Chaos",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T22:34:40Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "VBkZFZb-3to": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Semiconductor & Chip Supply Chain Shift",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-05T02:19:38Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "kZKJz4muCtY": {
-        "font": "Lilita One",
+      "5XyBhlWkbIQ": {
+        "font": "Bangers",
         "layout": "minimal_big_stat",
         "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Nvidia & TSMC Capex Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T04:39:46Z",
-        "views": 8,
-        "ctr_proxy": 0.657
+        "topic": "Nvidia SEC Filing Shock and Stock Markets Shift",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-07T00:55:02Z",
+        "views": 4,
+        "ctr_proxy": 0.632
       },
-      "pl8QmmD9IAU": {
-        "font": "Oswald",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T09:47:06Z",
-        "views": 2,
-        "ctr_proxy": 0.172
-      },
-      "6XFU-_8f9sM": {
+      "gotFG5EQ-Fk": {
         "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia SEC Filing Shock & AI Market Shift",
         "is_shorts": true,
-        "uploaded_utc": "2026-12-05T13:51:19Z",
+        "uploaded_utc": "2026-12-07T02:56:13Z",
+        "views": 76,
+        "ctr_proxy": 0.716
+      },
+      "ctijROxskI8": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "The Best AI Stocks to Buy Now: Wall Street Earnings and Chip Realities",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-07T09:04:00Z",
         "views": 0,
         "ctr_proxy": 0.0
       },
-      "HqA8HawAMT0": {
-        "font": "Poppins Black",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+      "s4WF1L3dDQg": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia's Capitol Hill Shock & AI Stock Market Shift",
         "is_shorts": true,
-        "uploaded_utc": "2026-12-05T16:28:27Z",
+        "uploaded_utc": "2026-12-07T14:14:09Z",
+        "views": 4,
+        "ctr_proxy": 0.04
+      },
+      "FccCJDqckkk": {
+        "font": "Bebas Neue",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "cam spencer",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-09T04:07:46Z",
         "views": 1,
-        "ctr_proxy": 0.09
+        "ctr_proxy": 0.297
       },
-      "-_Beh4irw98": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-05T19:45:55Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "QvZjgKCsklE": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T22:24:47Z",
-        "views": 2,
-        "ctr_proxy": 0.185
-      },
-      "0VOuNZxC_d0": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Semiconductor Supercycle and Memory Dem",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-06T02:11:06Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "9vd8yRkd8T0": {
-        "font": "Bangers",
-        "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T04:43:52Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "RDQffpsziag": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T13:48:36Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "qPB75ilB8Og": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T16:28:52Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "PI8LwIP8B7o": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The $1BS AI Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-06T19:46:08Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "nMw2L36M-nI": {
-        "font": "Poppins Black",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "NVIDIA's New Chip Changes Everything... But At What Cost?",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T22:27:44Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "2yQPCmzRLj4": {
-        "font": "Bangers",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-07T02:13:49Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "Q-xfSXF7y9g": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-07T04:52:56Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
-      "CH0FPICp1aM": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-07T14:05:57Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
-      "HSQ_gGP03Oo": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Nvidia Chip Diversion & GTA 6 Viral Culture",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-08T16:52:42Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
-      "NHPC9Oiq1cU": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-08T19:51:26Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
-      "k1E0Rvxh_GU": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "Nvidia's Market Shift vs AI Hype and Tech Giants Scramble",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-08T22:35:15Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
-      "ZifI-tQqkNg": {
+      "3MnzVz3zxgU": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
         "accent": "gold",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-09T02:14:09Z",
-        "views": 0,
-        "ctr_proxy": null
+        "topic": "IShowSpeed Reacts to the CRAZIEST GTA 6 Moment EVER! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-09T06:14:46Z",
+        "views": 398,
+        "ctr_proxy": 9.131
       },
-      "BK0NNJHE2q0": {
+      "NU81jbrzjyk": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-09T05:09:31Z",
+        "accent": "gold",
+        "topic": "[AI Workflow Guide] Free AI tools that replace expensive software step",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-09T12:08:26Z",
         "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-07T14:00:20Z",
+  "last_updated_utc": "2026-12-09T11:58:18Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
-  "notes": "Self-learning engine initialized for RM Spotlight 360."
+  "notes": "Self-learning engine initialized for Quick Shift Creative."
 }
