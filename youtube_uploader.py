@@ -8,10 +8,23 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
+try:
+    import config
+    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "Quick Shift Creative")
+    ENABLE_AUTO_PINNED_COMMENT = getattr(config, "ENABLE_AUTO_PINNED_COMMENT", True)
+except Exception:
+    config = None
+    CHANNEL_NAME = "Quick Shift Creative"
+    ENABLE_AUTO_PINNED_COMMENT = True
+
 CATEGORY_MAP = {
     "tech": "28",
     "ai": "28",
+    "ai_tutorial": "28",
     "gaming": "20",
+    "gta6": "20",
+    "news": "25",
+    "entertainment": "24",
 }
 
 
@@ -55,7 +68,7 @@ def _sanitize_youtube_tags(tags, max_total_chars=430, max_tags=18):
         if len(cleaned) >= max_tags:
             break
 
-    return cleaned or ["tech news", "ai news", "gaming", "markets"]
+    return cleaned or ["gta 6", "gaming news", "ai automation", "tech news"]
 
 
 def _execute_resumable_upload(youtube, video_path, body):
@@ -75,6 +88,8 @@ def upload_video_with_thumbnail(
     tags=None,
     category="tech",
     publish_at_iso=None,
+    credit_footer="",
+    pinned_comment="",
 ):
     youtube = get_youtube_service()
     privacy = os.getenv("PRIVACY_STATUS", "unlisted").strip().lower()
@@ -102,8 +117,15 @@ def upload_video_with_thumbnail(
     clean_tags = _sanitize_youtube_tags(tags)
     cat_id = CATEGORY_MAP.get(str(category).lower(), "28")
 
-    safe_title = re.sub(r"[<>]+", "", str(title or "Daily Tech Shift")).strip()[:99]
-    safe_desc = re.sub(r"[<>]+", "", str(description or "")).strip()[:4900]
+    safe_title = re.sub(r"[<>]+", "", str(title or f"{CHANNEL_NAME} Update")).strip()[:99]
+    raw_desc = re.sub(r"[<>]+", "", str(description or "")).strip()
+
+    # Automatically append whitelisted creator credit footer if provided
+    clean_footer = re.sub(r"[<>]+", "", str(credit_footer or "")).strip()
+    if clean_footer and clean_footer not in raw_desc:
+        raw_desc = f"{raw_desc}\n\n{clean_footer}"
+
+    safe_desc = raw_desc[:4900]
 
     body = {
         "snippet": {
@@ -123,7 +145,7 @@ def upload_video_with_thumbnail(
         err_txt = str(e)
         if "invalidTags" in err_txt or "invalid video keywords" in err_txt:
             print("[YouTube] Tag keyword warning — retrying immediately with safe tags...")
-            body["snippet"]["tags"] = ["tech news", "ai news", "gaming", "stock market"]
+            body["snippet"]["tags"] = ["gta 6", "gaming news", "ai automation", "tech news"]
             response = _execute_resumable_upload(youtube, video_path, body)
         elif "defaultLanguage" in err_txt or "defaultAudioLanguage" in err_txt:
             body["snippet"]["defaultLanguage"] = "en"
@@ -133,7 +155,7 @@ def upload_video_with_thumbnail(
             raise
 
     video_id = response["id"]
-    print(f"[YouTube] Uploaded Video ID: {video_id} (Lang: en-US | Tags: {len(body['snippet']['tags'])})")
+    print(f"[YouTube] Uploaded Video ID: {video_id} (Cat: {cat_id} | Lang: en-US | Tags: {len(body['snippet']['tags'])})")
 
     if thumbnail_path and os.path.exists(thumbnail_path):
         try:
@@ -143,14 +165,18 @@ def upload_video_with_thumbnail(
         except Exception as e:
             print(f"[YouTube] Thumbnail upload warning: {e}")
 
+    # Post interactive engagement / poll question comment immediately after upload
+    if ENABLE_AUTO_PINNED_COMMENT and pinned_comment and privacy == "public":
+        post_engagement_comment(youtube, video_id, pinned_comment)
+
     return video_id
 
 
 def post_engagement_comment(youtube, video_id, comment_text):
     if not youtube or not video_id or not comment_text:
-        return
+        return None
     try:
-        youtube.commentThreads().insert(
+        res = youtube.commentThreads().insert(
             part="snippet",
             body={
                 "snippet": {
@@ -161,9 +187,12 @@ def post_engagement_comment(youtube, video_id, comment_text):
                 }
             },
         ).execute()
-        print(f"[CommentBot] Posted engagement comment on {video_id}!")
+        comment_id = res.get("id")
+        print(f"[CommentBot] Posted interactive poll/question comment on {video_id}!")
+        return comment_id
     except Exception as e:
-        print(f"[CommentBot] Skipped (requires youtube.force-ssl scope): {e}")
+        print(f"[CommentBot] Skipped (requires youtube.force-ssl scope or public status): {e}")
+        return None
 
 
 def sync_channel_branding(youtube, winning_keywords=None, trailer_video_id=None):
@@ -183,26 +212,26 @@ def sync_channel_branding(youtube, winning_keywords=None, trailer_video_id=None)
         ch_id = ch["id"]
         current_title = (
             ch.get("brandingSettings", {}).get("channel", {}).get("title")
-            or ch.get("snippet", {}).get("title", "RM Spotlight 360")
+            or ch.get("snippet", {}).get("title", CHANNEL_NAME)
         )
 
         base_kws = [
-            "RM Spotlight 360", "US Tech News", "AI News", "Gaming News",
-            "Stock Market News", "Nvidia", "Semiconductors", "Tech Explainers",
-            "Business Strategy", "Wall Street", "Viral Tech", "YouTube Shorts",
+            CHANNEL_NAME, "GTA 6", "GTA 6 Leaks", "Gaming News", "Trending Games",
+            "AI Automation", "AI Tools", "US Tech News", "Tech Explainers",
+            "Viral Gaming", "YouTube Shorts", "Future Tech",
         ]
         extra = [str(k).strip() for k in (winning_keywords or []) if len(str(k).strip()) >= 3][:8]
         all_kws = list(dict.fromkeys(base_kws + extra))
         kw_string = " ".join(f'"{k}"' if " " in k else k for k in all_kws)[:480]
 
         seo_description = (
-            "Welcome to RM Spotlight 360 — your daily edge on Technology, AI, Gaming, and US Markets.\n\n"
-            "Every single day, we break down the biggest shifts shaping Silicon Valley, chip manufacturing, "
-            "Wall Street movers, and gaming culture — fast, visual, and straight to the point.\n\n"
+            f"Welcome to {CHANNEL_NAME} — your edge on GTA 6, Trending Games, AI Automation, and Viral US Tech.\n\n"
+            "Every week, we break down the biggest GTA 6 discoveries, viral gaming moments, practical AI "
+            "workflows you can actually use, and major US tech shifts — fast, visual, and straight to the point.\n\n"
             "What you get here:\n"
-            "- Daily Tech, AI & Semiconductor Deep Dives\n"
-            "- Stock Market & Big-Tech Business Breakdowns\n"
-            "- High-Speed 60-Second Gaming & Viral Tech Shorts\n\n"
+            "- GTA 6 Breakdowns, Leaks & Trending Gaming Shorts\n"
+            "- Step-by-Step AI Automation & Productivity Tutorials\n"
+            "- Viral US Tech, Science & Culture Stories\n\n"
             "Subscribe and turn on notifications so you never miss the next big shift!"
         )
 
