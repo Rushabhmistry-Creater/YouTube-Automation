@@ -542,6 +542,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "NU81jbrzjyk",
       "published_at": "2026-12-09T12:08:26.346020+00:00"
+    },
+    {
+      "topic": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+      "title": "ISHOWSPEED LOSES IT PLAYING GTA 6! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "i-yGmUQ33Ig",
+      "published_at": "2026-12-09T15:47:26.335471+00:00",
+      "source_video_id": "izXcd-bU72k",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 54736.02,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
