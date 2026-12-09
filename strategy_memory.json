@@ -257,11 +257,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-09T02:50:00Z"
       }
+    ],
+    "2026-12-09": [
+      {
+        "hour_et": 0,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-09T05:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 61,
+    "total_recorded": 62,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
@@ -926,6 +933,16 @@
         "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
         "is_shorts": false,
         "uploaded_utc": "2026-12-09T02:14:09Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "BK0NNJHE2q0": {
+        "font": "Bangers",
+        "layout": "minimal_big_stat",
+        "accent": "green",
+        "topic": "Nvidia Just Lost Its Crown? The $1B AI Chip Shock",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-09T05:09:31Z",
         "views": 0,
         "ctr_proxy": null
       }
