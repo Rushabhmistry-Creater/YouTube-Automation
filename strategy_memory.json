@@ -282,12 +282,17 @@
         "hour_et": 12,
         "format": "long",
         "publish_at_utc": "2026-12-09T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-09T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 57,
+    "total_recorded": 58,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -912,6 +917,16 @@
         "topic": "[AI Workflow Guide] Free AI tools that replace expensive software step",
         "is_shorts": false,
         "uploaded_utc": "2026-12-09T12:08:26Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8C-4fpMK_WM": {
+        "font": "Lilita One",
+        "layout": "upper_left_hero",
+        "accent": "red",
+        "topic": "Pokemon Legends ZA and TCG trends",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-09T18:00:45Z",
         "views": 0,
         "ctr_proxy": null
       }
