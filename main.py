@@ -290,7 +290,7 @@ def run_pipeline():
             final_desc = f"{final_desc}\n{chapters_txt}"
 
     if "#" not in final_desc:
-        default_tags = "#AIAutomation #AITools #TechNews #QuickShiftCreative"
+        default_tags = "#AIAutomation #AITools #TechNews #RMSpotlight360"
         final_desc = f"{final_desc}\n\n{default_tags}"
 
     chosen_topic = blueprint.get("chosen_topic", effective_custom_topic or blueprint["title"])

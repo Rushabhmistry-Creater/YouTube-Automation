@@ -10,11 +10,11 @@ from googleapiclient.http import MediaFileUpload
 
 try:
     import config
-    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "Quick Shift Creative")
+    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "RM Spotlight 360")
     ENABLE_AUTO_PINNED_COMMENT = getattr(config, "ENABLE_AUTO_PINNED_COMMENT", True)
 except Exception:
     config = None
-    CHANNEL_NAME = "Quick Shift Creative"
+    CHANNEL_NAME = "RM Spotlight 360"
     ENABLE_AUTO_PINNED_COMMENT = True
 
 CATEGORY_MAP = {

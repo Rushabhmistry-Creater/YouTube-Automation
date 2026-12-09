@@ -196,7 +196,7 @@ def _create_long_endscreen_canvas(out_png, width, height, endscreen_videos, work
     muted = (176, 188, 208)
     cx = width // 2
 
-    _draw_centered_text(draw, cx, 56, "WATCH NEXT ON " + (CHANNEL_NAME or "QUICK SHIFT CREATIVE").upper(), _find_font(44), white)
+    _draw_centered_text(draw, cx, 56, "WATCH NEXT ON " + (CHANNEL_NAME or "RM SPOTLIGHT 360").upper(), _find_font(44), white)
     _draw_centered_text(draw, cx, 118, "Two handpicked breakdowns ready for you — click a video or check the description", _find_font(24), muted)
 
     ev = endscreen_videos or {}
@@ -256,7 +256,7 @@ def _create_progress_bar_png(out_png, width, bar_h=10):
 def _create_brand_watermark_png(out_png, width, height):
     canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(canvas)
-    lbl = (CHANNEL_NAME or "QUICK SHIFT CREATIVE").upper()
+    lbl = (CHANNEL_NAME or "RM SPOTLIGHT 360").upper()
     f = _find_font(20 if height > width else 22)
     bbox = draw.textbbox((0, 0), lbl, font=f)
     tw = bbox[2] - bbox[0]
@@ -455,7 +455,7 @@ def _create_outro_card_png(out_png, width, height):
     f_foot = _find_font(24)
 
     _draw_centered_text(draw, cx, y0 + 46, "THANK YOU FOR WATCHING", f_title, white)
-    _draw_centered_text(draw, cx, y0 + 126, (CHANNEL_NAME or "Quick Shift Creative").upper(), f_chan, gold)
+    _draw_centered_text(draw, cx, y0 + 126, (CHANNEL_NAME or "RM Spotlight 360").upper(), f_chan, gold)
 
     draw.line([(x0 + 80, y0 + 178), (x1 - 80, y0 + 178)], fill=(55, 68, 92, 200), width=2)
 

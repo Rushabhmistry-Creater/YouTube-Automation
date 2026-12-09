@@ -617,7 +617,7 @@ def _create_subscribe_outro_clip(work_dir, out_mp4):
         draw.text((cx - tw / 2, y), txt, fill=col, font=f)
 
     _center(560, "ENJOYED THIS CLIP?", 54, white)
-    _center(645, (CHANNEL_NAME or "QUICK SHIFT CREATIVE").upper(), 34, gold)
+    _center(645, (CHANNEL_NAME or "RM SPOTLIGHT 360").upper(), 34, gold)
 
     pills = [
         ("LIKE THIS SHORT", (26, 35, 52), white, gold),
@@ -688,7 +688,7 @@ def _build_creator_shoutout_description(ai_desc, chosen_meta, detected_game):
     return (
         f"{clean_summary}\n\n"
         f"{shoutout_block}\n\n"
-        f"#Shorts #{game_tag} #GTA6 #GamingClips #QuickShiftCreative"
+        f"#Shorts #{game_tag} #GTA6 #GamingClips #RMSpotlight360"
     )
 
 

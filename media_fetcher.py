@@ -28,8 +28,8 @@ AUTO_CREDIT_FOOTER = getattr(
 )
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-REDDIT_USER_AGENT = "QuickShiftCreativeMediaBot/3.0 (US Gaming & Tech Editorial)"
-WIKI_USER_AGENT = "QuickShiftCreativeBot/3.0 (https://github.com/quickshiftcreative; editorial-media)"
+REDDIT_USER_AGENT = "RMSpotlight360MediaBot/3.0 (US Gaming & Tech Editorial)"
+WIKI_USER_AGENT = "RMSpotlight360Bot/3.0 (https://github.com/rmspotlight360; editorial-media)"
 
 GAMEPLAY_BANK_DIR = "gameplay_bank"
 _REDDIT_VIDEO_CACHE = {}
@@ -337,7 +337,7 @@ def resolve_creator_attribution(blueprint, slot=""):
         creator_name=c_name or "Featured Gaming Creator",
         creator_handle=c_handle or "@YouTubeGaming",
         source_url=src_url or "https://www.youtube.com",
-        channel_name=getattr(config, "CHANNEL_NAME", "Quick Shift Creative"),
+        channel_name=getattr(config, "CHANNEL_NAME", "RM Spotlight 360"),
     )
 
 

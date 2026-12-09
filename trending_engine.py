@@ -280,7 +280,7 @@ def _fetch_reddit_hot(subreddit, limit=8):
     url = f"https://www.reddit.com/r/{subreddit}/hot.json?limit={limit}"
     results = []
     try:
-        resp = requests.get(url, headers={"User-Agent": "QuickShiftCreativeBot/2.0 (US Gaming Research)"}, timeout=12)
+        resp = requests.get(url, headers={"User-Agent": "RMSpotlight360Bot/2.0 (US Gaming Research)"}, timeout=12)
         if resp.status_code != 200:
             return results
         posts = resp.json().get("data", {}).get("children", [])

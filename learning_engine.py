@@ -16,7 +16,7 @@ try:
     SEO_MAX_UPDATES_PER_RUN = getattr(config, "SEO_MAX_UPDATES_PER_RUN", 3)
     TELEGRAM_BOT_TOKEN = getattr(config, "TELEGRAM_BOT_TOKEN", "")
     TELEGRAM_CHAT_ID = getattr(config, "TELEGRAM_CHAT_ID", "")
-    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "Quick Shift Creative")
+    CHANNEL_NAME = getattr(config, "CHANNEL_NAME", "RM Spotlight 360")
 except Exception:
     config = None
     ENABLE_48H_SEO_AUDIT = True
@@ -27,7 +27,7 @@ except Exception:
     SEO_MAX_UPDATES_PER_RUN = 3
     TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    CHANNEL_NAME = "Quick Shift Creative"
+    CHANNEL_NAME = "RM Spotlight 360"
 
 try:
     from zoneinfo import ZoneInfo

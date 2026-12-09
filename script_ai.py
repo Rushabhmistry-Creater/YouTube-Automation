@@ -376,7 +376,7 @@ def _build_slot_instructions(slot, is_shorts):
    - Scene 3 (tone: analytical, speaker: main, interactive_type: pause_and_spot): "Pause right here to spot this detail" breakdown (2 beats).
    - Scene 4 (tone: excited, speaker: cohost, interactive_type: music_drop): Biggest gameplay/map reveal or creator reaction (2 beats).
    - Scene 5 (tone: urgent, speaker: main, interactive_type: debate): Split gamer poll asking viewers to comment 1 or 2 (2 beats).
-   - Scene 6 (tone: calm, speaker: main): Casual ask to like, share, subscribe to Quick Shift Creative + end with "Thank you for watching." """
+   - Scene 6 (tone: calm, speaker: main): Casual ask to like, share, subscribe to RM Spotlight 360 + end with "Thank you for watching." """
         return role_desc, structure
 
     if slot == "trending_game_short":
@@ -519,7 +519,7 @@ def _build_emergency_headline_blueprint(combined_topics, custom_topic, is_shorts
         "category": cat,
         "bulletin_badge": "GTA 6 RADAR" if active_slot == "gta6_short" else ("AI WORKFLOW" if active_slot == "ai_tutorial_long" else "DAILY BRIEF"),
         "title": title,
-        "description": f"{lead_story}\n\n{CHANNEL_NAME} — US Gaming, GTA 6, AI Automation & Viral Tech Breakdowns.\n\n#QuickShiftCreative #GTA6 #AIAutomation #GamingNews",
+        "description": f"{lead_story}\n\n{CHANNEL_NAME} — US Gaming, GTA 6, AI Automation & Viral Tech Breakdowns.\n\n#RMSpotlight360 #GTA6 #AIAutomation #GamingNews",
         "tags": tags,
         "thumbnail_headline": "GTA 6 LEAK" if active_slot == "gta6_short" else ("AI AUTOMATION" if active_slot == "ai_tutorial_long" else lead_story.upper()[:22]),
         "thumbnail_subtext": "WHAT YOU MISSED",
