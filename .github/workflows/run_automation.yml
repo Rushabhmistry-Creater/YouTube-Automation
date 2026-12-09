@@ -1,46 +1,39 @@
-name: My automation YT - RM Spotlight 360 (2 Long + 4 Shorts Pro)
+name: My automation YT - Quick Shift Creative (Daily 2 Long + 4 Shorts Final)
 
 on:
   schedule:
-    - cron: '40 12 * * *'  # Renders 35m early -> Publishes 8:15 AM EST  (6:45 PM IST)  | SHORT - News Bulletin
-    - cron: '40 15 * * *'  # Renders 35m early -> Publishes 11:15 AM EST (9:45 PM IST)  | SHORT - Trending Viral
-    - cron: '40 18 * * *'  # Renders 35m early -> Publishes 2:15 PM EST  (12:45 AM IST) | LONG  - News Bulletin
-    - cron: '40 21 * * *'  # Renders 35m early -> Publishes 5:15 PM EST  (3:45 AM IST)  | SHORT - Trending Viral
-    - cron: '40 0 * * *'   # Renders 35m early -> Publishes 8:15 PM EST  (6:45 AM IST)  | LONG  - High-RPM / Growth
-    - cron: '40 3 * * *'   # Renders 35m early -> Publishes 11:15 PM EST (9:45 AM IST)  | SHORT - High-RPM / Growth
+    # DAILY 6 VIDEOS EVERY DAY (2 Long + 4 Shorts) — Pre-scheduled 35m before US Peak EST
+    - cron: '40 12 * * *'  # Daily  8:15 AM EST (6:45 PM IST)  -> SHORT #1: Gaming Creator Clip (#1)
+    - cron: '40 15 * * *'  # Daily 11:15 AM EST (9:45 PM IST)  -> SHORT #2: Breaking News Feed Short
+    - cron: '40 18 * * *'  # Daily  2:15 PM EST (12:45 AM IST) -> LONG  #1: Daily & Latest Viral News
+    - cron: '40 21 * * *'  # Daily  5:15 PM EST (3:45 AM IST)  -> SHORT #3: Gaming Creator Clip (#2)
+    - cron: '40 0 * * *'   # Daily  8:15 PM EST (6:45 AM IST)  -> LONG  #2: AI Tutorial (What AI Can Do)
+    - cron: '40 3 * * *'   # Daily 11:15 PM EST (9:45 AM IST) -> SHORT #4: Gaming Creator Clip (#3)
+
   workflow_dispatch:
     inputs:
-      content_mode:
-        description: 'Content Pillar'
+      video_slot:
+        description: 'Content Slot'
         required: true
-        default: 'news_bulletin'
+        default: 'gaming_clip_short'
         type: choice
         options:
-          - news_bulletin
-          - trending_viral
-          - deep_dive_evergreen
+          - gaming_clip_short
+          - news_short
+          - news_long
+          - ai_tutorial_long
+          - auto
       video_format:
-        description: 'Video Format'
+        description: 'Video Format (Auto follows Slot)'
         required: true
         default: 'auto'
         type: choice
         options:
           - auto
-          - horizontal
           - shorts
-      news_category:
-        description: 'Focus Category (Optional)'
-        required: true
-        default: 'auto'
-        type: choice
-        options:
-          - auto
-          - tech
-          - ai
-          - gaming
-          - business_market
+          - horizontal
       voice_style:
-        description: 'US Neural Voice Style'
+        description: 'US Neural Voice Style (For News & AI Tutorial slots)'
         required: true
         default: 'auto'
         type: choice
@@ -48,6 +41,7 @@ on:
           - auto
           - male_us
           - female_us
+          - deep_us
       privacy_status:
         description: 'YouTube Privacy (Manual Run)'
         required: true
@@ -57,8 +51,16 @@ on:
           - unlisted
           - public
           - private
+      weekly_audit:
+        description: 'Force Full 7-Day Channel SEO Scan Now?'
+        required: true
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
       custom_topic:
-        description: 'Custom Topic (Leave blank for auto)'
+        description: 'Optional Game Filter (e.g. GTA 6, Valorant) or News/AI Topic'
         required: false
         default: ''
         type: string
@@ -85,75 +87,137 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
 
-      - name: Install Python dependencies
+      - name: Install & Upgrade Python Dependencies (Permanent AST yt-dlp Fix)
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install --upgrade edge-tts gTTS
+          pip install --upgrade --pre "yt-dlp[default]"
+          which yt-dlp && yt-dlp --version
+          python - << 'EOF'
+          import ast, pathlib, re, shutil, sys, yt_dlp
 
-      - name: Configure Daily US Slot (2 Long + 4 Shorts + 35m Pre-Schedule)
+          print("Python:", sys.executable)
+          print("yt_dlp path:", yt_dlp.__file__)
+          root = pathlib.Path(yt_dlp.__file__).parent
+          total = 0
+
+          for p in root.rglob("*.py"):
+              src = p.read_text(encoding="utf-8", errors="ignore")
+              if "new_player_ytcfg" not in src:
+                  continue
+              tree = ast.parse(src)
+              lines = src.splitlines(True)
+              insertions = []
+              for node in ast.walk(tree):
+                  if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                      arg_names = {a.arg for a in (node.args.posonlyargs + node.args.args + node.args.kwonlyargs)}
+                      if node.args.vararg:
+                          arg_names.add(node.args.vararg.arg)
+                      if node.args.kwarg:
+                          arg_names.add(node.args.kwarg.arg)
+                      if "new_player_ytcfg" in arg_names or not node.body:
+                          continue
+                      uses = any(isinstance(n, ast.Name) and n.id == "new_player_ytcfg" for n in ast.walk(node))
+                      if not uses:
+                          continue
+                      target = None
+                      for stmt in node.body:
+                          is_doc = (
+                              isinstance(stmt, ast.Expr)
+                              and isinstance(stmt.value, ast.Constant)
+                              and isinstance(stmt.value.value, str)
+                          )
+                          if is_doc or isinstance(stmt, (ast.Global, ast.Nonlocal)):
+                              continue
+                          target = stmt
+                          break
+                      if target is None or target.lineno <= node.lineno:
+                          continue
+                      tline = min([target.lineno] + [d.lineno for d in getattr(target, "decorator_list", [])])
+                      idx = tline - 1
+                      indent = re.match(r"^(\s*)", lines[idx]).group(1)
+                      insertions.append((idx, indent, node.name))
+              seen = set()
+              patched = 0
+              for idx, indent, fname in sorted(insertions, key=lambda x: x[0], reverse=True):
+                  if idx not in seen:
+                      seen.add(idx)
+                      lines.insert(idx, f"{indent}new_player_ytcfg = {{}}\n")
+                      patched += 1
+                      print(f"AST-patched {p.name}:{fname} (line {idx + 1})")
+              if patched:
+                  new_src = "".join(lines)
+                  ast.parse(new_src)
+                  p.write_text(new_src, encoding="utf-8")
+                  total += patched
+
+          for cache in root.rglob("__pycache__"):
+              shutil.rmtree(cache, ignore_errors=True)
+
+          print(f"Total AST-patched functions: {total}")
+          EOF
+
+      - name: Configure Final Daily 2-Long + 4-Shorts Slot
         env:
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
-          IN_MODE: ${{ github.event.inputs.content_mode }}
+          IN_SLOT: ${{ github.event.inputs.video_slot }}
           IN_FORMAT: ${{ github.event.inputs.video_format }}
-          IN_CATEGORY: ${{ github.event.inputs.news_category }}
           IN_VOICE: ${{ github.event.inputs.voice_style }}
           IN_PRIVACY: ${{ github.event.inputs.privacy_status }}
+          IN_WEEKLY_AUDIT: ${{ github.event.inputs.weekly_audit }}
           IN_TOPIC: ${{ github.event.inputs.custom_topic }}
         run: |
           if [ "$EVENT_NAME" = "schedule" ]; then
             case "$EVENT_SCHEDULE" in
               "40 12 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "CONTENT_MODE=news_bulletin" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               "40 15 * * *")
+                echo "VIDEO_SLOT=news_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "CONTENT_MODE=trending_viral" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               "40 18 * * *")
+                echo "VIDEO_SLOT=news_long" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=horizontal" >> $GITHUB_ENV
-                echo "CONTENT_MODE=news_bulletin" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               "40 21 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "CONTENT_MODE=trending_viral" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               "40 0 * * *")
+                echo "VIDEO_SLOT=ai_tutorial_long" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=horizontal" >> $GITHUB_ENV
-                echo "CONTENT_MODE=deep_dive_evergreen" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               "40 3 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "CONTENT_MODE=deep_dive_evergreen" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
               *)
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "CONTENT_MODE=news_bulletin" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
             esac
             echo "VOICE_STYLE=auto" >> $GITHUB_ENV
             echo "PRIVACY_STATUS=public" >> $GITHUB_ENV
             echo "SCHEDULE_LEAD_MINUTES=35" >> $GITHUB_ENV
+            echo "WEEKLY_AUDIT=false" >> $GITHUB_ENV
+            echo "TELEGRAM_APPROVAL_TIMEOUT=0" >> $GITHUB_ENV
             echo "CUSTOM_TOPIC=" >> $GITHUB_ENV
           else
+            echo "VIDEO_SLOT=${IN_SLOT:-gaming_clip_short}" >> $GITHUB_ENV
             echo "VIDEO_FORMAT=${IN_FORMAT:-auto}" >> $GITHUB_ENV
-            echo "CONTENT_MODE=${IN_MODE:-news_bulletin}" >> $GITHUB_ENV
-            echo "NEWS_CATEGORY=${IN_CATEGORY:-auto}" >> $GITHUB_ENV
             echo "VOICE_STYLE=${IN_VOICE:-auto}" >> $GITHUB_ENV
             echo "PRIVACY_STATUS=${IN_PRIVACY:-unlisted}" >> $GITHUB_ENV
             echo "SCHEDULE_LEAD_MINUTES=0" >> $GITHUB_ENV
+            echo "WEEKLY_AUDIT=${IN_WEEKLY_AUDIT:-false}" >> $GITHUB_ENV
+            echo "TELEGRAM_APPROVAL_TIMEOUT=180" >> $GITHUB_ENV
             echo "CUSTOM_TOPIC=${IN_TOPIC}" >> $GITHUB_ENV
           fi
 
-      - name: Run My automation YT (RM Spotlight 360 - Pro)
+      - name: Run My automation YT (Quick Shift Creative - Daily 2 Long + 4 Shorts)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -162,14 +226,18 @@ jobs:
           GIPHY_API_KEY: ${{ secrets.GIPHY_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_DLP_COOKIES_B64: ${{ secrets.YT_DLP_COOKIES_B64 }}
         run: |
-          echo "Active Slot -> Format: $VIDEO_FORMAT | Mode: $CONTENT_MODE | Privacy: $PRIVACY_STATUS | Lead: ${SCHEDULE_LEAD_MINUTES}m"
+          echo "Active Daily Slot -> Slot: $VIDEO_SLOT | Format: $VIDEO_FORMAT | Privacy: $PRIVACY_STATUS"
           python main.py
 
       - name: Save video history & self-learning memory
         if: success()
         run: |
           git config --local user.email "action@github.com"
-          git config --local user.name "RM Spotlight 360 Bot"
+          git config --local user.name "Quick Shift Creative Bot"
           git add -f history.json strategy_memory.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "chore: update video history & self-learning memory" && git pull --rebase && git push)
