@@ -303,11 +303,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-10T04:15:00Z"
       }
+    ],
+    "2026-12-10": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-10T06:55:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 61,
+    "total_recorded": 62,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -972,6 +979,16 @@
         "topic": "[AI Workflow Guide] Real things you can automate with AI right now to ",
         "is_shorts": false,
         "uploaded_utc": "2026-12-10T03:21:30Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "clTijua_Dbs": {
+        "font": "Bebas Neue",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "IShowSpeed's CRAZY IRL Stream Moment in China! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-10T06:16:20Z",
         "views": 0,
         "ctr_proxy": null
       }
