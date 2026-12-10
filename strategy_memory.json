@@ -297,12 +297,17 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-10T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-10T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 60,
+    "total_recorded": 61,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -957,6 +962,16 @@
         "topic": "IShowSpeed Actually Raced Usain Bolt?! \ud83e\udd2f #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-09T23:34:28Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Ce5Khwd7Ntg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "[AI Workflow Guide] Real things you can automate with AI right now to ",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-10T03:21:30Z",
         "views": 0,
         "ctr_proxy": null
       }
