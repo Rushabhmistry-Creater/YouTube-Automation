@@ -642,6 +642,21 @@
       "slot": "news_long",
       "video_id": "kRU7wZbbvus",
       "published_at": "2026-12-10T20:56:24.619872+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 Shanghai",
+      "title": "IShowSpeed'0s CRAZY Reaction in Shanghai! 🇨🇳 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "lbBggeVtl6k",
+      "published_at": "2026-12-10T23:47:53.781577+00:00",
+      "source_video_id": "FWJVFJXMqPU",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 37748.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

@@ -324,12 +324,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-11T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-11T03:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 65,
+    "total_recorded": 66,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1034,6 +1039,16 @@
         "topic": "rob ezell",
         "is_shorts": false,
         "uploaded_utc": "2026-12-10T20:56:24Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "lbBggeVtl6k": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed'0s CRAZY Reaction in Shanghai! \ud83c\udde8\ud83c\uddf3 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-10T23:47:53Z",
         "views": 0,
         "ctr_proxy": null
       }
