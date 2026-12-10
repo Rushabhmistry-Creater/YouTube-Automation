@@ -319,12 +319,17 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-10T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-11T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 64,
+    "total_recorded": 65,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1019,6 +1024,16 @@
         "topic": "cahills crossing",
         "is_shorts": true,
         "uploaded_utc": "2026-12-10T18:06:07Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "kRU7wZbbvus": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "rob ezell",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-10T20:56:24Z",
         "views": 0,
         "ctr_proxy": null
       }
