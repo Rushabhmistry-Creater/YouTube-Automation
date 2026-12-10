@@ -611,6 +611,21 @@
       "momentum_score": 39945.5,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
+      "title": "IShowSpeed Beats Kai Cenat To $1 Million In GTA 6! 💰 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "9C0iq9PsM5M",
+      "published_at": "2026-12-10T15:23:11.968536+00:00",
+      "source_video_id": "91c96JtcIFg",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 39656.7,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
