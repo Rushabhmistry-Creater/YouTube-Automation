@@ -314,12 +314,17 @@
         "hour_et": 15,
         "format": "shorts",
         "publish_at_utc": "2026-12-10T20:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-10T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 63,
+    "total_recorded": 64,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1004,6 +1009,16 @@
         "topic": "IShowSpeed Beats Kai Cenat To $1 Million In GTA 6! \ud83d\udcb0 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-10T15:23:11Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "K-xqHEn81_Y": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "cahills crossing",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-10T18:06:07Z",
         "views": 0,
         "ctr_proxy": null
       }
