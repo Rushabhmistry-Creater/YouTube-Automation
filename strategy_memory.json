@@ -351,12 +351,17 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-11T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-12T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 70,
+    "total_recorded": 71,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1111,6 +1116,16 @@
         "topic": "wisconsin volleyball winter surge and team updates",
         "is_shorts": true,
         "uploaded_utc": "2026-12-11T18:01:13Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "JdMGPx1v3s0": {
+        "font": "Lilita One",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "The Hidden Queen Elizabeth II Connection in The Game Awards 2026 Revea",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-11T20:56:37Z",
         "views": 0,
         "ctr_proxy": null
       }
