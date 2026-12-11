@@ -329,12 +329,17 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-11T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-11T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 66,
+    "total_recorded": 67,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1049,6 +1054,16 @@
         "topic": "IShowSpeed'0s CRAZY Reaction in Shanghai! \ud83c\udde8\ud83c\uddf3 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-10T23:47:53Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "qIthIjOJjdc": {
+        "font": "Bebas Neue",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "How to build automated AI agents for daily work with zero coding",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-11T03:20:24Z",
         "views": 0,
         "ctr_proxy": null
       }

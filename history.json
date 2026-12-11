@@ -657,6 +657,14 @@
       "momentum_score": 37748.98,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How to build automated AI agents for daily work with zero coding",
+      "title": "Stop Doing This Manually: Build Your First AI Agent in 10 Minutes",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "qIthIjOJjdc",
+      "published_at": "2026-12-11T03:20:24.019731+00:00"
     }
   ]
 }
