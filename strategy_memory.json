@@ -356,12 +356,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-12T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-12T03:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 71,
+    "total_recorded": 72,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1126,6 +1131,16 @@
         "topic": "The Hidden Queen Elizabeth II Connection in The Game Awards 2026 Revea",
         "is_shorts": false,
         "uploaded_utc": "2026-12-11T20:56:37Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "W2HtWm04Nr0": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Ludwig Tries Steam's Most Refunded Game! \ud83d\udc80 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-11T23:35:56Z",
         "views": 0,
         "ctr_proxy": null
       }
