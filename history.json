@@ -665,6 +665,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "qIthIjOJjdc",
       "published_at": "2026-12-11T03:20:24.019731+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 SHENZHEN (English Subtitles)",
+      "title": "IShowSpeed's CRAZY IRL Stream Moment in China! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "skS3KTRScv8",
+      "published_at": "2026-12-11T06:07:35.563325+00:00",
+      "source_video_id": "iqaqNA77Vj0",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 28917.44,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }

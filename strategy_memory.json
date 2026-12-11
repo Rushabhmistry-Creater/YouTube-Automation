@@ -335,11 +335,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-11T04:15:00Z"
       }
+    ],
+    "2026-12-11": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-11T06:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 67,
+    "total_recorded": 68,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1064,6 +1071,16 @@
         "topic": "How to build automated AI agents for daily work with zero coding",
         "is_shorts": false,
         "uploaded_utc": "2026-12-11T03:20:24Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "skS3KTRScv8": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed's CRAZY IRL Stream Moment in China! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-11T06:07:35Z",
         "views": 0,
         "ctr_proxy": null
       }
