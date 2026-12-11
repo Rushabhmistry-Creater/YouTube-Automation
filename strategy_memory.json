@@ -346,12 +346,17 @@
         "hour_et": 15,
         "format": "shorts",
         "publish_at_utc": "2026-12-11T20:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-11T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 69,
+    "total_recorded": 70,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1096,6 +1101,16 @@
         "topic": "IShowSpeed's CRAZY IRL Stream in China! \ud83c\udde8\ud83c\uddf3 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-11T15:13:41Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "7v4QOrnfMJQ": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "green",
+        "topic": "wisconsin volleyball winter surge and team updates",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-11T18:01:13Z",
         "views": 0,
         "ctr_proxy": null
       }
