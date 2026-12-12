@@ -378,12 +378,17 @@
         "hour_et": 10,
         "format": "shorts",
         "publish_at_utc": "2026-12-12T15:45:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-12T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 75,
+    "total_recorded": 76,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1188,6 +1193,16 @@
         "topic": "IShowSpeed Loses His Mind Live! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-12T14:46:04Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8KAizYPWm9w": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "devils vs bruins",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-12T17:35:47Z",
         "views": 0,
         "ctr_proxy": null
       }
