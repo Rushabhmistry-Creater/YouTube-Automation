@@ -388,12 +388,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-13T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-13T03:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 77,
+    "total_recorded": 78,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1218,6 +1223,16 @@
         "topic": "Freeze Warning Nationwide Emergency and Energy Grid Strain",
         "is_shorts": false,
         "uploaded_utc": "2026-12-12T20:52:10Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "02KWHJQ9Z8Y": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "IShowSpeed Meets Baseball Legend Derek Jeter! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-12T23:27:37Z",
         "views": 0,
         "ctr_proxy": null
       }

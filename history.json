@@ -780,6 +780,21 @@
       "slot": "news_long",
       "video_id": "8eNZGY0uz8M",
       "published_at": "2026-12-12T20:52:10.549612+00:00"
+    },
+    {
+      "topic": "I Tried Becoming a Pro Baseball Player ft. Derek Jeter!",
+      "title": "IShowSpeed Meets Baseball Legend Derek Jeter! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "02KWHJQ9Z8Y",
+      "published_at": "2026-12-12T23:27:37.828998+00:00",
+      "source_video_id": "vYuLOp5GISE",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "BASEBALL",
+      "was_live": false,
+      "momentum_score": 14781.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
