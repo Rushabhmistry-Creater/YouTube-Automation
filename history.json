@@ -726,6 +726,14 @@
       "momentum_score": 26281.43,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "[AI Workflow Guide] How creators and businesses automate video, research, and emails with AI",
+      "title": "How Creators Automate Workflows with AI in 10 Minutes Flat",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "-vkIm8hF43Q",
+      "published_at": "2026-12-12T03:07:24.295840+00:00"
     }
   ]
 }

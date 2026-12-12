@@ -361,12 +361,17 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-12T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-12T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 72,
+    "total_recorded": 73,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1141,6 +1146,16 @@
         "topic": "Ludwig Tries Steam's Most Refunded Game! \ud83d\udc80 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-11T23:35:56Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "-vkIm8hF43Q": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "green",
+        "topic": "[AI Workflow Guide] How creators and businesses automate video, resear",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-12T03:07:24Z",
         "views": 0,
         "ctr_proxy": null
       }
