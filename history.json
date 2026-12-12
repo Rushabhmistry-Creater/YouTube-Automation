@@ -749,6 +749,21 @@
       "momentum_score": 20808.67,
       "clip_duration_sec": 74.1,
       "clip_rating": 98
+    },
+    {
+      "topic": "Hi Me In 3 Years",
+      "title": "IShowSpeed Loses His Mind Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "jenwQIv74_A",
+      "published_at": "2026-12-12T14:46:04.406742+00:00",
+      "source_video_id": "scfCKQEHvwI",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 15511.46,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

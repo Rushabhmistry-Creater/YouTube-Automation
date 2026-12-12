@@ -373,12 +373,17 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-12T06:45:00Z"
+      },
+      {
+        "hour_et": 10,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-12T15:45:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 74,
+    "total_recorded": 75,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1173,6 +1178,16 @@
         "topic": "IShowSpeed tries to return a 120 MPH serve! \ud83c\udfbe\ud83d\udd25 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-12T06:00:36Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "jenwQIv74_A": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed Loses His Mind Live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-12T14:46:04Z",
         "views": 0,
         "ctr_proxy": null
       }
