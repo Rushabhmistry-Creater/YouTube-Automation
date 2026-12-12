@@ -734,6 +734,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "-vkIm8hF43Q",
       "published_at": "2026-12-12T03:07:24.295840+00:00"
+    },
+    {
+      "topic": "Can I Return a 120 MPH Serve From Serena Williams?",
+      "title": "IShowSpeed tries to return a 120 MPH serve! 🎾🔥 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "pBGSMxRtYro",
+      "published_at": "2026-12-12T06:00:36.736563+00:00",
+      "source_video_id": "jJ-zWCw85qA",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 20808.67,
+      "clip_duration_sec": 74.1,
+      "clip_rating": 98
     }
   ]
 }

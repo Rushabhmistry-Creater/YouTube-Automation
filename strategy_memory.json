@@ -367,11 +367,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-12T04:15:00Z"
       }
+    ],
+    "2026-12-12": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-12T06:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 73,
+    "total_recorded": 74,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1156,6 +1163,16 @@
         "topic": "[AI Workflow Guide] How creators and businesses automate video, resear",
         "is_shorts": false,
         "uploaded_utc": "2026-12-12T03:07:24Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "pBGSMxRtYro": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "IShowSpeed tries to return a 120 MPH serve! \ud83c\udfbe\ud83d\udd25 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-12T06:00:36Z",
         "views": 0,
         "ctr_proxy": null
       }
