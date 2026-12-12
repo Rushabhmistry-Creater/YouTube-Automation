@@ -383,12 +383,17 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-12T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-13T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 76,
+    "total_recorded": 77,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1203,6 +1208,16 @@
         "topic": "devils vs bruins",
         "is_shorts": true,
         "uploaded_utc": "2026-12-12T17:35:47Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8eNZGY0uz8M": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Freeze Warning Nationwide Emergency and Energy Grid Strain",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-12T20:52:10Z",
         "views": 0,
         "ctr_proxy": null
       }
