@@ -399,11 +399,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-13T04:15:00Z"
       }
+    ],
+    "2026-12-13": [
+      {
+        "hour_et": 10,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-13T15:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 79,
+    "total_recorded": 80,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1248,6 +1255,16 @@
         "topic": "How to Build an AI Agent Workflow using Rockwell Automation Studio 500",
         "is_shorts": false,
         "uploaded_utc": "2026-12-13T03:17:26Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ilCqI4bNt9Y": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed's Crazy IRL Stream Reaction in China! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-13T14:47:46Z",
         "views": 0,
         "ctr_proxy": null
       }
