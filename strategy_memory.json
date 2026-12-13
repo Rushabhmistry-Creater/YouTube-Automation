@@ -410,12 +410,17 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-13T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-14T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 81,
+    "total_recorded": 82,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1280,6 +1285,16 @@
         "topic": "Bruins vs Hurricanes Rivalry Analysis",
         "is_shorts": true,
         "uploaded_utc": "2026-12-13T17:36:17Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "tXHPwLwmXZM": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Cyrus Allen Preseason Highlights and Chiefs Training Camp Buzz",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-13T20:40:34Z",
         "views": 0,
         "ctr_proxy": null
       }
