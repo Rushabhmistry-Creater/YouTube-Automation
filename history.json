@@ -795,6 +795,14 @@
       "momentum_score": 14781.98,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How to Build an AI Agent Workflow using Rockwell Automation Studio 5000 and Zapier",
+      "title": "How to Automate Plant Floor Data with Rockwell Automation Studio 5000 & AI Agents",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "qb-Ezfqa_8c",
+      "published_at": "2026-12-13T03:17:26.552591+00:00"
     }
   ]
 }
