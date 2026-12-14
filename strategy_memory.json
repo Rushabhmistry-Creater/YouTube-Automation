@@ -437,12 +437,17 @@
         "hour_et": 15,
         "format": "shorts",
         "publish_at_utc": "2026-12-14T20:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-14T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 86,
+    "total_recorded": 87,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1357,6 +1362,16 @@
         "topic": "Ludwig's Game Show Broke Everyone's Brain! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-14T15:29:42Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "7cEb0sTZmI8": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Mayor of Kingstown Season 5 news",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-14T18:01:24Z",
         "views": 0,
         "ctr_proxy": null
       }
