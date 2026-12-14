@@ -420,12 +420,17 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-14T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-14T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 83,
+    "total_recorded": 84,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1310,6 +1315,16 @@
         "topic": "Ludwig Let Chat Decorate An Apartment For $10,000! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-13T23:29:49Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "OspCLRySumk": {
+        "font": "Bebas Neue",
+        "layout": "split_vs_drama",
+        "accent": "cyan",
+        "topic": "How to Build Practical AI Workflows for Content Creators and Professio",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-14T03:16:34Z",
         "views": 0,
         "ctr_proxy": null
       }

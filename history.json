@@ -849,6 +849,14 @@
       "momentum_score": 12865.97,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How to Build Practical AI Workflows for Content Creators and Professionals",
+      "title": "Build This Exact AI Workflow in 10 Minutes (Step-by-Step)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "OspCLRySumk",
+      "published_at": "2026-12-14T03:16:34.998029+00:00"
     }
   ]
 }
