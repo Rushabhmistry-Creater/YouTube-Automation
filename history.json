@@ -857,6 +857,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "OspCLRySumk",
       "published_at": "2026-12-14T03:16:34.998029+00:00"
+    },
+    {
+      "topic": "Tik Tok Auction Scams Are Wild",
+      "title": "MoistCr1TiKaL Exposes Crazy TikTok Scams! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "ayy_egtLWek",
+      "published_at": "2026-12-14T06:29:06.846217+00:00",
+      "source_video_id": "mNEOrRO-RUo",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12865.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }

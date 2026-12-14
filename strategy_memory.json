@@ -426,11 +426,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-14T04:15:00Z"
       }
+    ],
+    "2026-12-14": [
+      {
+        "hour_et": 2,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-14T07:05:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 84,
+    "total_recorded": 85,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1325,6 +1332,16 @@
         "topic": "How to Build Practical AI Workflows for Content Creators and Professio",
         "is_shorts": false,
         "uploaded_utc": "2026-12-14T03:16:34Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ayy_egtLWek": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "MoistCr1TiKaL Exposes Crazy TikTok Scams! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-14T06:29:06Z",
         "views": 0,
         "ctr_proxy": null
       }
