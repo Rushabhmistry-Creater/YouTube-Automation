@@ -432,12 +432,17 @@
         "hour_et": 2,
         "format": "shorts",
         "publish_at_utc": "2026-12-14T07:05:00Z"
+      },
+      {
+        "hour_et": 15,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-14T20:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 85,
+    "total_recorded": 86,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1342,6 +1347,16 @@
         "topic": "MoistCr1TiKaL Exposes Crazy TikTok Scams! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-14T06:29:06Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "7iKhrAEJBYs": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Ludwig's Game Show Broke Everyone's Brain! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-14T15:29:42Z",
         "views": 0,
         "ctr_proxy": null
       }

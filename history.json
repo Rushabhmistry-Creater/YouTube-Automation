@@ -872,6 +872,21 @@
       "momentum_score": 12865.97,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "They Were Too Dumb For My Game Show",
+      "title": "Ludwig's Game Show Broke Everyone's Brain! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "7iKhrAEJBYs",
+      "published_at": "2026-12-14T15:29:42.187541+00:00",
+      "source_video_id": "yolv2WjDRak",
+      "creator_handle": "@ludwig",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 75.0,
+      "clip_rating": 85
     }
   ]
 }
