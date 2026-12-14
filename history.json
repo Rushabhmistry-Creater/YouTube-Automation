@@ -903,6 +903,21 @@
       "slot": "news_long",
       "video_id": "qvPgLQR4IeI",
       "published_at": "2026-12-14T21:01:37.387734+00:00"
+    },
+    {
+      "topic": "She Tried a Pokemon Scam",
+      "title": "MoistCr1TiKaL Reacts To The Wildest Pokemon Scam #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "JDoiK4jdF3o",
+      "published_at": "2026-12-14T23:45:58.172929+00:00",
+      "source_video_id": "cRKk9sWEYng",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }

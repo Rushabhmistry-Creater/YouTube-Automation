@@ -447,12 +447,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-15T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-15T03:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 88,
+    "total_recorded": 89,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1387,6 +1392,16 @@
         "topic": "GTA 6 New Features, PS5 Hardware Bundles, and the Wild Xbox Moderation",
         "is_shorts": false,
         "uploaded_utc": "2026-12-14T21:01:37Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "JDoiK4jdF3o": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "MoistCr1TiKaL Reacts To The Wildest Pokemon Scam #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-14T23:45:58Z",
         "views": 0,
         "ctr_proxy": null
       }
