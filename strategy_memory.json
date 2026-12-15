@@ -452,12 +452,17 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-15T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-15T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 89,
+    "total_recorded": 90,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1402,6 +1407,16 @@
         "topic": "MoistCr1TiKaL Reacts To The Wildest Pokemon Scam #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-14T23:45:58Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "L93YZcFgNNc": {
+        "font": "Lilita One",
+        "layout": "minimal_big_stat",
+        "accent": "gold",
+        "topic": "AI Automation Tutorial: Clean messy data and build workflows instantly",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-15T03:14:46Z",
         "views": 0,
         "ctr_proxy": null
       }

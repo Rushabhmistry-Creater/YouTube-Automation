@@ -918,6 +918,14 @@
       "momentum_score": 12055.63,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "AI Automation Tutorial: Clean messy data and build workflows instantly using simple prompts",
+      "title": "Stop Wasting Hours: The Ultimate AI Automation Tutorial to Save 10+ Hours Every Week",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "L93YZcFgNNc",
+      "published_at": "2026-12-15T03:14:46.302128+00:00"
     }
   ]
 }
