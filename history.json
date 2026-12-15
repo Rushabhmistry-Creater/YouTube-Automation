@@ -964,6 +964,14 @@
       "slot": "news_short",
       "video_id": "P2B8b0M2CBI",
       "published_at": "2026-12-15T17:59:28.224164+00:00"
+    },
+    {
+      "topic": "The Intersection of Tech and Public Safety: Analyzing Data Trends",
+      "title": "Why Tech Giants Are Quietly Changing How We See Major US Events",
+      "category": "tech",
+      "slot": "news_long",
+      "video_id": "j4iyvFXyINk",
+      "published_at": "2026-12-15T20:52:48.676476+00:00"
     }
   ]
 }
