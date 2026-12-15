@@ -941,6 +941,21 @@
       "momentum_score": 12055.63,
       "clip_duration_sec": 73.9,
       "clip_rating": 98
+    },
+    {
+      "topic": "I Went Undercover as Spiderman For Halloween!",
+      "title": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "6R3nqEjPCbM",
+      "published_at": "2026-12-15T15:17:05.003672+00:00",
+      "source_video_id": "mskEXYqt9ak",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }

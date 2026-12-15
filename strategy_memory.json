@@ -464,12 +464,17 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-15T06:45:00Z"
+      },
+      {
+        "hour_et": 15,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-15T20:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 91,
+    "total_recorded": 92,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1434,6 +1439,16 @@
         "topic": "ISHOWSPEED DROPS MASSIVE ANNOUNCEMENT! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-15T06:10:33Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "6R3nqEjPCbM": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-15T15:17:04Z",
         "views": 0,
         "ctr_proxy": null
       }
