@@ -458,11 +458,18 @@
         "format": "long",
         "publish_at_utc": "2026-12-15T04:15:00Z"
       }
+    ],
+    "2026-12-15": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-15T06:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 90,
+    "total_recorded": 91,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1417,6 +1424,16 @@
         "topic": "AI Automation Tutorial: Clean messy data and build workflows instantly",
         "is_shorts": false,
         "uploaded_utc": "2026-12-15T03:14:46Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "70IjxJNx5r4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "ISHOWSPEED DROPS MASSIVE ANNOUNCEMENT! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-15T06:10:33Z",
         "views": 0,
         "ctr_proxy": null
       }

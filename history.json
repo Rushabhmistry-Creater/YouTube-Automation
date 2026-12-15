@@ -926,6 +926,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "L93YZcFgNNc",
       "published_at": "2026-12-15T03:14:46.302128+00:00"
+    },
+    {
+      "topic": "HUGE ANNOUNCEMENT.",
+      "title": "ISHOWSPEED DROPS MASSIVE ANNOUNCEMENT! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "70IjxJNx5r4",
+      "published_at": "2026-12-15T06:10:33.149157+00:00",
+      "source_video_id": "nOi0TmZw6uM",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 73.9,
+      "clip_rating": 98
     }
   ]
 }
