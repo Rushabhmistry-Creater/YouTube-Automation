@@ -501,12 +501,17 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-16T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-17T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 98,
+    "total_recorded": 99,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1541,6 +1546,16 @@
         "topic": "anthony mackie",
         "is_shorts": true,
         "uploaded_utc": "2026-12-16T17:13:02Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "43OI0qCjGwA": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Gaming's coolest handheld officially gets rare price cut",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-16T20:02:34Z",
         "views": 0,
         "ctr_proxy": null
       }
