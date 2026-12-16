@@ -995,6 +995,21 @@
       "momentum_score": 12055.63,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 CHONGQING CYBER CITY (English Subtitles)",
+      "title": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Ex-M3DnyTCs",
+      "published_at": "2026-12-16T14:24:08.172727+00:00",
+      "source_video_id": "xTBW50s9SxM",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 21114.86,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }

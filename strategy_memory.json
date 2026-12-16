@@ -491,12 +491,17 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-16T06:15:00Z"
+      },
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-16T17:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 96,
+    "total_recorded": 97,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1511,6 +1516,16 @@
         "topic": "MoistCr1TiKaL Reacts To Wild YouTube Decisions #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-16T05:08:20Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Ex-M3DnyTCs": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-16T14:24:08Z",
         "views": 0,
         "ctr_proxy": null
       }
