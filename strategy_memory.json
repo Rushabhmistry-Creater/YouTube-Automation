@@ -496,12 +496,17 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-16T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-16T22:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 97,
+    "total_recorded": 98,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1526,6 +1531,16 @@
         "topic": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-16T14:24:08Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "d2RdV1TyJgE": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "anthony mackie",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-16T17:13:02Z",
         "views": 0,
         "ctr_proxy": null
       }
