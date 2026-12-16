@@ -479,12 +479,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-16T01:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-16T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 94,
+    "total_recorded": 95,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1479,6 +1484,16 @@
         "topic": "The Intersection of Tech and Public Safety: Analyzing Data Trends",
         "is_shorts": false,
         "uploaded_utc": "2026-12-15T20:52:48Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "5NXgKPazTb4": {
+        "font": "Poppins Black",
+        "layout": "upper_left_hero",
+        "accent": "cyan",
+        "topic": "How native AI workflows are replacing glue code in 2027",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-16T02:26:33Z",
         "views": 0,
         "ctr_proxy": null
       }
