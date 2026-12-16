@@ -980,6 +980,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "5NXgKPazTb4",
       "published_at": "2026-12-16T02:26:33.677084+00:00"
+    },
+    {
+      "topic": "That's a Wild Youtube Decision",
+      "title": "MoistCr1TiKaL Reacts To Wild YouTube Decisions #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Tus5MJ1SkVw",
+      "published_at": "2026-12-16T05:08:20.674900+00:00",
+      "source_video_id": "RB6o6UI6Sdw",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
