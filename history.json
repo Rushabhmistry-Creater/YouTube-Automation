@@ -1065,6 +1065,21 @@
       "slot": "news_long",
       "video_id": "5LLmKmyawFc",
       "published_at": "2026-12-17T20:06:01.330668+00:00"
+    },
+    {
+      "topic": "Breaking the Minecraft World Record With Verity",
+      "title": "Ludwig actually breaks the Minecraft World Record?! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "-cPMNpo6Yy0",
+      "published_at": "2026-12-17T22:57:15.513266+00:00",
+      "source_video_id": "EQOq8uI8Lrk",
+      "creator_handle": "@ludwig",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 11961.03,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

@@ -528,6 +528,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-18T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-18T03:15:00Z"
       }
     ]
   },
@@ -591,16 +596,6 @@
       }
     },
     "records": {
-      "vz_JK9KKjfU": {
-        "font": "Bebas Neue",
-        "layout": "split_left_editorial",
-        "accent": "cyan",
-        "topic": "GTA Boston AI Parody & Local News Buzz",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-27T03:51:02Z",
-        "views": 434,
-        "ctr_proxy": 3.667
-      },
       "6sg1g72WpBI": {
         "font": "Anton",
         "layout": "mrbeast_bottom_slam",
@@ -1588,6 +1583,16 @@
         "topic": "vox machina fifth season preview",
         "is_shorts": false,
         "uploaded_utc": "2026-12-17T20:06:01Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "-cPMNpo6Yy0": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Ludwig actually breaks the Minecraft World Record?! \ud83e\udd2f #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-17T22:57:15Z",
         "views": 0,
         "ctr_proxy": null
       }
