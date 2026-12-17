@@ -506,12 +506,17 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-17T01:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-17T04:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 99,
+    "total_recorded": 100,
     "winning_font": "Lilita One",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
@@ -1556,6 +1561,16 @@
         "topic": "Gaming's coolest handheld officially gets rare price cut",
         "is_shorts": false,
         "uploaded_utc": "2026-12-16T20:02:34Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "A9n9K_9_gX0": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Hidden Gemini, ChatGPT, and Claude workflows anyone can use today",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-17T02:14:23Z",
         "views": 0,
         "ctr_proxy": null
       }
