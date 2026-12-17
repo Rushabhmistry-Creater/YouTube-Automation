@@ -518,6 +518,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-17T06:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-17T22:15:00Z"
       }
     ]
   },
@@ -581,16 +586,6 @@
       }
     },
     "records": {
-      "rb0izYGOOko": {
-        "font": "Poppins Black",
-        "layout": "youtube_clean_pro",
-        "accent": "gold",
-        "topic": "Grand Theft Boston AI Parody",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-27T00:06:07Z",
-        "views": 68,
-        "ctr_proxy": 0.571
-      },
       "4iMi3mW0qy8": {
         "font": "Oswald",
         "layout": "top_focus_frame",
@@ -1578,6 +1573,16 @@
         "topic": "I Accidentally Won a Minecraft Tournament #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-17T05:11:20Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "cZwpHlnJdig": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "senator moreno",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-17T17:11:44Z",
         "views": 0,
         "ctr_proxy": null
       }
