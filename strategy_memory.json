@@ -523,6 +523,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-17T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-18T01:15:00Z"
       }
     ]
   },
@@ -586,16 +591,6 @@
       }
     },
     "records": {
-      "4iMi3mW0qy8": {
-        "font": "Oswald",
-        "layout": "top_focus_frame",
-        "accent": "red",
-        "topic": "Trump Economic Claims & Nvidia China GPU Restrictions",
-        "is_shorts": false,
-        "uploaded_utc": "2026-11-27T02:09:31Z",
-        "views": 9,
-        "ctr_proxy": 1.017
-      },
       "vz_JK9KKjfU": {
         "font": "Bebas Neue",
         "layout": "split_left_editorial",
@@ -1583,6 +1578,16 @@
         "topic": "senator moreno",
         "is_shorts": true,
         "uploaded_utc": "2026-12-17T17:11:44Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "5LLmKmyawFc": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "vox machina fifth season preview",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-17T20:06:01Z",
         "views": 0,
         "ctr_proxy": null
       }
