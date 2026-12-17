@@ -512,6 +512,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-17T04:15:00Z"
       }
+    ],
+    "2026-12-17": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-17T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -574,16 +581,6 @@
       }
     },
     "records": {
-      "TDueM8_uOLE": {
-        "font": "Bangers",
-        "layout": "mrbeast_bottom_slam",
-        "accent": "red",
-        "topic": "Nvidia AI Chip Restrictions and AI Bubble Risks",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-26T22:04:23Z",
-        "views": 937,
-        "ctr_proxy": 6.051
-      },
       "rb0izYGOOko": {
         "font": "Poppins Black",
         "layout": "youtube_clean_pro",
@@ -1571,6 +1568,16 @@
         "topic": "Hidden Gemini, ChatGPT, and Claude workflows anyone can use today",
         "is_shorts": false,
         "uploaded_utc": "2026-12-17T02:14:23Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "kv7PMdoOhqY": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "I Accidentally Won a Minecraft Tournament #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-17T05:11:20Z",
         "views": 0,
         "ctr_proxy": null
       }

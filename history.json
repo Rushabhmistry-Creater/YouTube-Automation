@@ -1034,6 +1034,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "A9n9K_9_gX0",
       "published_at": "2026-12-17T02:14:23.909926+00:00"
+    },
+    {
+      "topic": "I Accidentally Won a Minecraft Tournament",
+      "title": "I Accidentally Won a Minecraft Tournament #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "kv7PMdoOhqY",
+      "published_at": "2026-12-17T05:11:20.986716+00:00",
+      "source_video_id": "CarEZ0aaTME",
+      "creator_handle": "@ludwig",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 11961.03,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
