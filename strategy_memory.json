@@ -545,6 +545,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-18T06:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-18T22:15:00Z"
       }
     ]
   },
@@ -608,16 +613,6 @@
       }
     },
     "records": {
-      "EtZKD_iKxKs": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "HasanAbi Hits Back at OhnePixel Over GTA 6 Mandy Comments & Tech Updat",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-27T23:46:53Z",
-        "views": 25,
-        "ctr_proxy": 0.23
-      },
       "bJp6KeMsY4A": {
         "font": "Poppins Black",
         "layout": "split_vs_drama",
@@ -1605,6 +1600,16 @@
         "topic": "Ludwig Actually Lost All His Money to Chat?! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-18T05:11:02Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "HkDVeofKwts": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Cook Islands travel trend",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-18T17:06:40Z",
         "views": 0,
         "ctr_proxy": null
       }
