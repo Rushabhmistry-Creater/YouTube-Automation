@@ -533,6 +533,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-18T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-18T04:15:00Z"
       }
     ]
   },
@@ -596,16 +601,6 @@
       }
     },
     "records": {
-      "6sg1g72WpBI": {
-        "font": "Anton",
-        "layout": "mrbeast_bottom_slam",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-27T13:14:09Z",
-        "views": 25,
-        "ctr_proxy": 0.253
-      },
       "ysi9Vb_ieE8": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
@@ -1593,6 +1588,16 @@
         "topic": "Ludwig actually breaks the Minecraft World Record?! \ud83e\udd2f #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-17T22:57:15Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Uyr81zeZhXw": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "8 best AI agents for SEO in 2026: What they do and cost",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-18T02:14:20Z",
         "views": 0,
         "ctr_proxy": null
       }
