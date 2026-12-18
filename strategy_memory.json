@@ -539,6 +539,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-18T04:15:00Z"
       }
+    ],
+    "2026-12-18": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-18T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -601,16 +608,6 @@
       }
     },
     "records": {
-      "ysi9Vb_ieE8": {
-        "font": "Lilita One",
-        "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "Nvidia Blackwell Chips & Trump AI Task Force",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-27T21:39:50Z",
-        "views": 33,
-        "ctr_proxy": 0.346
-      },
       "EtZKD_iKxKs": {
         "font": "Oswald",
         "layout": "minimal_big_stat",
@@ -1598,6 +1595,16 @@
         "topic": "8 best AI agents for SEO in 2026: What they do and cost",
         "is_shorts": false,
         "uploaded_utc": "2026-12-18T02:14:20Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "tgh8N0lSxmQ": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "green",
+        "topic": "Ludwig Actually Lost All His Money to Chat?! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-18T05:11:02Z",
         "views": 0,
         "ctr_proxy": null
       }
