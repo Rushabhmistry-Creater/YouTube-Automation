@@ -1127,6 +1127,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "YoCxJQyyOMY",
       "published_at": "2026-12-19T02:13:42.422458+00:00"
+    },
+    {
+      "topic": "irl stream in Hong Kong 🇭🇰 (English Subtitles)",
+      "title": "IShowSpeed Loses His Mind During Hong Kong IRL Stream! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "cK_R_evaBrI",
+      "published_at": "2026-12-19T05:04:08.783435+00:00",
+      "source_video_id": "LZEDt3dFEs8",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 22316.57,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }

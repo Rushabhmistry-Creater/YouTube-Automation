@@ -556,6 +556,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-19T04:15:00Z"
       }
+    ],
+    "2026-12-19": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-19T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -618,16 +625,6 @@
       }
     },
     "records": {
-      "5GIkCYSyTP0": {
-        "font": "Bangers",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Nvidia Chip Shipments Paused & GTA 6 Industry Impact",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-28T03:33:27Z",
-        "views": 22,
-        "ctr_proxy": 0.205
-      },
       "xUrIq5bk_4A": {
         "font": "Lilita One",
         "layout": "minimal_big_stat",
@@ -1615,6 +1612,16 @@
         "topic": "AI Automation Workflows & Agentic Efficiency Gains",
         "is_shorts": false,
         "uploaded_utc": "2026-12-19T02:13:42Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "cK_R_evaBrI": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed Loses His Mind During Hong Kong IRL Stream! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-19T05:04:08Z",
         "views": 0,
         "ctr_proxy": null
       }
