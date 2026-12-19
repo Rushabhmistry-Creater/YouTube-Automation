@@ -562,6 +562,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-19T06:15:00Z"
+      },
+      {
+        "hour_et": 10,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-19T15:15:00Z"
       }
     ]
   },
@@ -625,16 +630,6 @@
       }
     },
     "records": {
-      "xUrIq5bk_4A": {
-        "font": "Lilita One",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Semiconductor Bottlenecks & Market Real",
-        "is_shorts": false,
-        "uploaded_utc": "2026-11-28T08:33:49Z",
-        "views": 9,
-        "ctr_proxy": 1.153
-      },
       "VEzs8BkS5_0": {
         "font": "Anton",
         "layout": "upper_left_hero",
@@ -1622,6 +1617,16 @@
         "topic": "IShowSpeed Loses His Mind During Hong Kong IRL Stream! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-19T05:04:08Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Da5Tql0iR-g": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "MoistCr1TiKaL Destroys Avengers Doomsday #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-19T14:04:38Z",
         "views": 0,
         "ctr_proxy": null
       }

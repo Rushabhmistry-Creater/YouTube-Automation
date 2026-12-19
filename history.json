@@ -1142,6 +1142,21 @@
       "momentum_score": 22316.57,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "Avengers Doomsday is Horrible",
+      "title": "MoistCr1TiKaL Destroys Avengers Doomsday #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Da5Tql0iR-g",
+      "published_at": "2026-12-19T14:04:38.658463+00:00",
+      "source_video_id": "mqOUti4GRsE",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 23195.42,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
