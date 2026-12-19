@@ -572,6 +572,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-19T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-20T01:15:00Z"
       }
     ]
   },
@@ -635,16 +640,6 @@
       }
     },
     "records": {
-      "ZTMtdvXJP5E": {
-        "font": "Bebas Neue",
-        "layout": "mrbeast_top_boom",
-        "accent": "red",
-        "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-29T12:36:00Z",
-        "views": 71,
-        "ctr_proxy": 0.54
-      },
       "Smrckh59xK8": {
         "font": "Poppins Black",
         "layout": "split_vs_drama",
@@ -1632,6 +1627,16 @@
         "topic": "Liverpool vs Spurs Premier League Title Showdown Preview",
         "is_shorts": true,
         "uploaded_utc": "2026-12-19T17:04:52Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "5GUyZ-8TnEo": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "The security nightmare hiding inside OpenAI's Skydive infrastructure a",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-19T20:00:07Z",
         "views": 0,
         "ctr_proxy": null
       }

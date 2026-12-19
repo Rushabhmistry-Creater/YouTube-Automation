@@ -1165,6 +1165,14 @@
       "slot": "news_short",
       "video_id": "8c8lpDWpqV0",
       "published_at": "2026-12-19T17:04:52.306002+00:00"
+    },
+    {
+      "topic": "The security nightmare hiding inside OpenAI's Skydive infrastructure and the broader industry trend of AI search vulnerability.",
+      "title": "OpenAI's Secret Security Nightmare: Why Experts Are Panicking",
+      "category": "tech",
+      "slot": "news_long",
+      "video_id": "5GUyZ-8TnEo",
+      "published_at": "2026-12-19T20:00:07.191900+00:00"
     }
   ]
 }
