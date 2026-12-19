@@ -550,6 +550,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-18T22:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-19T04:15:00Z"
       }
     ]
   },
@@ -613,16 +618,6 @@
       }
     },
     "records": {
-      "bJp6KeMsY4A": {
-        "font": "Poppins Black",
-        "layout": "split_vs_drama",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Bubble Alert with GTA 6 Industry Impact",
-        "is_shorts": false,
-        "uploaded_utc": "2026-11-28T01:48:35Z",
-        "views": 9,
-        "ctr_proxy": 1.152
-      },
       "5GIkCYSyTP0": {
         "font": "Bangers",
         "layout": "mrbeast_top_boom",
@@ -1610,6 +1605,16 @@
         "topic": "Cook Islands travel trend",
         "is_shorts": true,
         "uploaded_utc": "2026-12-18T17:06:40Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "YoCxJQyyOMY": {
+        "font": "Bebas Neue",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "AI Automation Workflows & Agentic Efficiency Gains",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-19T02:13:42Z",
         "views": 0,
         "ctr_proxy": null
       }

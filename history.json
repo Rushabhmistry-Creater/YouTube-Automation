@@ -1119,6 +1119,14 @@
       "slot": "news_short",
       "video_id": "a9sQxFV5aD0",
       "published_at": "2026-12-19T01:24:21.763241+00:00"
+    },
+    {
+      "topic": "AI Automation Workflows & Agentic Efficiency Gains",
+      "title": "Build This AI Automation Workflow in 10 Minutes Flat",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "YoCxJQyyOMY",
+      "published_at": "2026-12-19T02:13:42.422458+00:00"
     }
   ]
 }
