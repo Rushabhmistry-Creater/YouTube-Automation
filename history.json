@@ -1173,6 +1173,21 @@
       "slot": "news_long",
       "video_id": "5GUyZ-8TnEo",
       "published_at": "2026-12-19T20:00:07.191900+00:00"
+    },
+    {
+      "topic": "Come On",
+      "title": "MoistCr1TiKaL's Wildest Stream Moment #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "SFkcoLQt0h8",
+      "published_at": "2026-12-19T22:54:23.799119+00:00",
+      "source_video_id": "wH-eein0PzY",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 14409.9,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
