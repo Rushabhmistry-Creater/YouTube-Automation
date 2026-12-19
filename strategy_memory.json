@@ -567,6 +567,11 @@
         "hour_et": 10,
         "format": "shorts",
         "publish_at_utc": "2026-12-19T15:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-19T22:15:00Z"
       }
     ]
   },
@@ -630,16 +635,6 @@
       }
     },
     "records": {
-      "VEzs8BkS5_0": {
-        "font": "Anton",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis 2026",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-28T12:20:34Z",
-        "views": 40,
-        "ctr_proxy": 0.303
-      },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
         "layout": "mrbeast_top_boom",
@@ -1627,6 +1622,16 @@
         "topic": "MoistCr1TiKaL Destroys Avengers Doomsday #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-19T14:04:38Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8c8lpDWpqV0": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Liverpool vs Spurs Premier League Title Showdown Preview",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-19T17:04:52Z",
         "views": 0,
         "ctr_proxy": null
       }
