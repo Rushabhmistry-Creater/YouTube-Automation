@@ -1188,6 +1188,14 @@
       "momentum_score": 14409.9,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "I stopped using AI chatbots after moving to an AI folder structure method",
+      "title": "I Stopped Using AI Chatbots After Moving To This Folder Structure",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "N3gT80fHRWk",
+      "published_at": "2026-12-20T02:07:22.015168+00:00"
     }
   ]
 }

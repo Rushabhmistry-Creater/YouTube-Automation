@@ -582,6 +582,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-20T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-20T04:15:00Z"
       }
     ]
   },
@@ -645,16 +650,6 @@
       }
     },
     "records": {
-      "qXLt3KBlrnM": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Bubble Alert",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-29T22:19:15Z",
-        "views": 2,
-        "ctr_proxy": 0.016
-      },
       "vrJjqMOFDDg": {
         "font": "Bangers",
         "layout": "mrbeast_top_boom",
@@ -1642,6 +1637,16 @@
         "topic": "MoistCr1TiKaL's Wildest Stream Moment #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-19T22:54:23Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "N3gT80fHRWk": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "I stopped using AI chatbots after moving to an AI folder structure met",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-20T02:07:22Z",
         "views": 0,
         "ctr_proxy": null
       }
