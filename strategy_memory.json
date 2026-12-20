@@ -594,6 +594,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-20T06:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-20T22:15:00Z"
       }
     ]
   },
@@ -657,16 +662,6 @@
       }
     },
     "records": {
-      "nOCipIXNA7I": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Bubble Alert",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-30T02:59:31Z",
-        "views": 2,
-        "ctr_proxy": 0.016
-      },
       "ePYZHC08sk0": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
@@ -1654,6 +1649,16 @@
         "topic": "MoistCr1TiKaL's Unhinged Take on Dune! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-20T05:04:02Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ljDG5HdMvpg": {
+        "font": "Anton",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "kc concepcion",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-20T17:25:39Z",
         "views": 0,
         "ctr_proxy": null
       }
