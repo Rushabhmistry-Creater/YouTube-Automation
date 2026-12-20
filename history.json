@@ -1196,6 +1196,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "N3gT80fHRWk",
       "published_at": "2026-12-20T02:07:22.015168+00:00"
+    },
+    {
+      "topic": "I Didn't Love Dune Part 3",
+      "title": "MoistCr1TiKaL's Unhinged Take on Dune! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "erckil_ICCw",
+      "published_at": "2026-12-20T05:04:02.187361+00:00",
+      "source_video_id": "-ghLm1MKsLk",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 11639.31,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
