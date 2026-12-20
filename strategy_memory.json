@@ -604,6 +604,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-21T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-21T03:15:00Z"
       }
     ]
   },
@@ -667,16 +672,6 @@
       }
     },
     "records": {
-      "1ka0J_1dVSI": {
-        "font": "Anton",
-        "layout": "minimal_big_stat",
-        "accent": "red",
-        "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
-        "is_shorts": true,
-        "uploaded_utc": "2026-11-30T14:26:20Z",
-        "views": 47,
-        "ctr_proxy": 0.364
-      },
       "BEfh4twWOEg": {
         "font": "Poppins Black",
         "layout": "upper_left_hero",
@@ -1664,6 +1659,16 @@
         "topic": "rockets raptors",
         "is_shorts": false,
         "uploaded_utc": "2026-12-20T20:08:09Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "zsp8nYT9Bx4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed's Craziest Japan IRL Moment! \ud83c\uddef\ud83c\uddf5 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-20T23:07:21Z",
         "views": 0,
         "ctr_proxy": null
       }
