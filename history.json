@@ -1296,6 +1296,21 @@
       "slot": "news_long",
       "video_id": "9iSEMB6oNyM",
       "published_at": "2026-12-21T20:11:03.438456+00:00"
+    },
+    {
+      "topic": "Whatever You Steal in GTA 6, You Keep!",
+      "title": "MrBeast Tries the Ultimate GTA 6 Challenge! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "eKpzo6yrXKg",
+      "published_at": "2026-12-21T23:05:25.139806+00:00",
+      "source_video_id": "QQV-0OUGxGs",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 213045.08,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
