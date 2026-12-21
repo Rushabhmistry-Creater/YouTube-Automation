@@ -36,6 +36,10 @@ TRENDING_FONTS = {
         "google_css": "Bangers",
         "github_raw": "https://raw.githubusercontent.com/google/fonts/main/ofl/bangers/Bangers-Regular.ttf",
     },
+    "Noto Sans Devanagari": {
+        "google_css": "Noto+Sans+Devanagari:900",
+        "github_raw": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansdevanagari/NotoSansDevanagari%5Bwdth%2Cwght%5D.ttf",
+    },
 }
 
 ACCENT_PALETTES = {
@@ -45,18 +49,15 @@ ACCENT_PALETTES = {
     "cyan":  ((0, 229, 255),   (0, 140, 255)),
 }
 
+# Only active, reliable models to avoid silent skips
 VISION_MODELS = [
     "gemini-2.5-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.6-flash",
     "gemini-2.0-flash",
     "gemini-flash-latest",
 ]
 
 IMAGE_GEN_MODELS = [
     "gemini-2.5-flash-image",
-    "gemini-3.1-flash-image",
-    "gemini-3.1-flash-lite-image",
     "gemini-2.0-flash-exp-image-generation",
 ]
 
@@ -102,7 +103,7 @@ def _get_slot_art_direction(topic_prompt, bulletin_badge=""):
 
 
 def _try_gemini_studio_bg(topic_prompt, gemini_api_key, bulletin_badge="", width=1280, height=720):
-    """Generates a clean, text-free, category-tailored MrBeast/high-end YouTuber backdrop via Gemini."""
+    """Generates a clean, text-free, category-tailored backdrop via Gemini with proper error logging."""
     if not topic_prompt or not gemini_api_key:
         return None
 
@@ -123,6 +124,7 @@ def _try_gemini_studio_bg(topic_prompt, gemini_api_key, bulletin_badge="", width
             }
             r = requests.post(url, json=payload, timeout=38)
             if r.status_code != 200:
+                print(f"[Thumbnail] {model} failed with status {r.status_code}: {r.text[:200]}")
                 continue
             parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
             for p in parts:
@@ -133,7 +135,8 @@ def _try_gemini_studio_bg(topic_prompt, gemini_api_key, bulletin_badge="", width
                     if im.width >= 512 and im.height >= 288:
                         print(f"[Thumbnail] Generated custom high-CTR backdrop via {model}!")
                         return im
-        except Exception:
+        except Exception as e:
+            print(f"[Thumbnail] Error with {model}: {e}")
             continue
     return None
 
@@ -142,7 +145,7 @@ def _gemini_vision_art_director(pil_img, headline, topic_prompt, category_tag, g
     """
     Uses Gemini Vision to inspect the actual thumbnail image and decide:
     - Best text corner ('top_left', 'top_right', or 'top_center') where no face/subject is blocked
-    - Exact (x, y) coordinates of the main focal subject for the pointing arrow & focus ring
+    - Exact (x, y) coordinates of the main focal subject
     - Punchiest 2-3 bold power words & high-contrast accent color
     """
     if not gemini_api_key or pil_img is None:
@@ -153,10 +156,11 @@ def _gemini_vision_art_director(pil_img, headline, topic_prompt, category_tag, g
         buf = io.BytesIO()
         preview.save(buf, format="JPEG", quality=82)
         b64_img = base64.b64encode(buf.getvalue()).decode("ascii")
-    except Exception:
+    except Exception as e:
+        print(f"[ThumbVision] Preview encode failed: {e}")
         return None
 
-    prompt = f"""You are MrBeast's Lead YouTube Thumbnail Designer. Inspect this 16:9 thumbnail background image.
+    prompt = f"""You are a Lead YouTube Thumbnail Designer. Inspect this 16:9 thumbnail background image.
 Video Topic: {topic_prompt}
 Draft Headline: {headline}
 Category Tag: {category_tag}
@@ -169,8 +173,8 @@ Analyze where the main subject/face/object is positioned in the image and return
   "accent_color": "gold" | "red" | "cyan" | "green",
   "subject_x_pct": 0.68,
   "subject_y_pct": 0.56,
-  "use_arrow": true,
-  "use_ring": true
+  "use_arrow": false,
+  "use_ring": false
 }}
 
 Strict Design Rules:
@@ -178,7 +182,8 @@ Strict Design Rules:
 2. "headline_words": 2 or 3 ULTRA-PUNCHY uppercase power words (max 15 characters combined) that trigger curiosity for this exact video.
 3. "kicker_badge": 1-2 short uppercase words (max 12 chars, e.g. "GTA 6 LEAK", "AI SECRET", "BREAKING", "NEW UPDATE").
 4. "accent_color": Pick the color ("gold", "red", "cyan", "green") that contrasts strongest against the background.
-5. "subject_x_pct" & "subject_y_pct": Normalized coordinates (0.20 to 0.82) of the most interesting visual detail/face in the photo so our arrow/ring points right at it."""
+5. "subject_x_pct" & "subject_y_pct": Normalized coordinates (0.20 to 0.82) of the main focal detail/face.
+6. Set "use_arrow" and "use_ring" to true ONLY if pointing at a specific hidden detail makes the thumbnail significantly clearer; otherwise keep them false for a clean modern look."""
 
     for model in VISION_MODELS:
         try:
@@ -196,6 +201,7 @@ Strict Design Rules:
             }
             resp = requests.post(url, json=payload, timeout=18)
             if resp.status_code != 200:
+                print(f"[ThumbVision] {model} failed with status {resp.status_code}")
                 continue
             raw_txt = (
                 resp.json()
@@ -214,9 +220,14 @@ Strict Design Rules:
                     f"-> {' '.join(data.get('headline_words', []))} | Target=({data.get('subject_x_pct')}, {data.get('subject_y_pct')})"
                 )
                 return data
-        except Exception:
+        except Exception as e:
+            print(f"[ThumbVision] Error with {model}: {e}")
             continue
     return None
+
+
+def _contains_devanagari(text):
+    return bool(re.search(r"[\u0900-\u097F]", str(text or "")))
 
 
 def _download_google_font(font_name):
@@ -308,10 +319,11 @@ def _prepare_base_image(pil_or_path, width=1280, height=720, focus_bias=0.50):
         img = img.crop((0, top, img.width, top + new_h))
 
     img = img.resize((width, height), LANCZOS)
-    img = ImageEnhance.Color(img).enhance(1.38)
-    img = ImageEnhance.Contrast(img).enhance(1.24)
-    img = ImageEnhance.Sharpness(img).enhance(1.52)
-    img = ImageEnhance.Brightness(img).enhance(1.05)
+    # Balanced, natural enhancement so faces and textures don't look crispy/over-processed
+    img = ImageEnhance.Color(img).enhance(1.18)
+    img = ImageEnhance.Contrast(img).enhance(1.12)
+    img = ImageEnhance.Sharpness(img).enhance(1.15)
+    img = ImageEnhance.Brightness(img).enhance(1.03)
     return img
 
 
@@ -325,345 +337,51 @@ def _apply_vignette(rgba, focus_x_frac=0.50, focus_y_frac=0.56):
     for step in range(18):
         frac = step / 18.0
         r_out = int(max_r * (1.0 - frac * 0.52))
-        alpha = int(112 * ((1.0 - frac) ** 1.8))
+        alpha = int(95 * ((1.0 - frac) ** 1.8))
         if alpha > 0 and r_out > 40:
             vd.ellipse([cx - r_out, cy - r_out, cx + r_out, cy + r_out], outline=(4, 6, 12, alpha), width=36)
-    vignette = vignette.filter(ImageFilter.GaussianBlur(radius=30))
+    vignette = vignette.filter(ImageFilter.GaussianBlur(radius=32))
     return Image.alpha_composite(rgba, vignette)
 
 
-def _add_scrim(rgba, direction="top", strength=220):
+def _add_scrim(rgba, direction="top", strength=210):
     w, h = rgba.size
     ov = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(ov)
     if direction == "top":
-        end_y = int(h * 0.48)
+        end_y = int(h * 0.45)
         for y in range(0, end_y):
             p = 1.0 - (y / max(1, end_y))
             draw.line([(0, y), (w, y)], fill=(5, 7, 13, int(strength * (p ** 1.35))))
     elif direction == "left":
-        end_x = int(w * 0.62)
+        end_x = int(w * 0.58)
         for x in range(0, end_x):
             p = 1.0 - (x / max(1, end_x))
-            draw.line([(x, 0), (x, h)], fill=(6, 8, 15, int(strength * (p ** 1.2))))
+            draw.line([(x, 0), (x, h)], fill=(6, 8, 15, int(strength * (p ** 1.25))))
     elif direction == "right":
-        start_x = int(w * 0.38)
+        start_x = int(w * 0.42)
         span = max(1, w - start_x)
         for x in range(start_x, w):
             p = (x - start_x) / span
-            draw.line([(x, 0), (x, h)], fill=(6, 8, 15, int(strength * (p ** 1.2))))
+            draw.line([(x, 0), (x, h)], fill=(6, 8, 15, int(strength * (p ** 1.25))))
     return Image.alpha_composite(rgba, ov)
 
 
-def _add_glow_spot(rgba, accent_rgb, cx, cy, rx=300, ry=240, alpha=64):
+def _add_glow_spot(rgba, accent_rgb, cx, cy, rx=300, ry=240, alpha=52):
     w, h = rgba.size
     glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     r, g, b = accent_rgb
     ImageDraw.Draw(glow).ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(r, g, b, alpha))
-    glow = glow.filter(ImageFilter.GaussianBlur(radius=85))
+    glow = glow.filter(ImageFilter.GaussianBlur(radius=90))
     return Image.alpha_composite(rgba, glow)
 
 
 def _draw_mrbeast_arrow(rgba, start_pt, end_pt, color_rgb=(255, 42, 60)):
-    """Draws a chunky, bold YouTube-creator pointing arrow with black outline."""
-    layer = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
+    """Draws a sleek pointing arrow with soft shadow and clean outline."""
+    shadow_layer = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shadow_layer)
     x0, y0 = start_pt
     x1, y1 = end_pt
     ang = math.atan2(y1 - y0, x1 - x0)
 
-    draw.line([(x0, y0), (x1, y1)], fill=(0, 0, 0, 240), width=26)
-    draw.line([(x0, y0), (x1, y1)], fill=(*color_rgb, 255), width=14)
-
-    head_len = 48
-    p1 = (x1 + int(math.cos(ang) * 10), y1 + int(math.sin(ang) * 10))
-    p2 = (x1 - int(math.cos(ang - 0.55) * head_len), y1 - int(math.sin(ang - 0.55) * head_len))
-    p3 = (x1 - int(math.cos(ang + 0.55) * head_len), y1 - int(math.sin(ang + 0.55) * head_len))
-
-    draw.polygon([p1, p2, p3], fill=(*color_rgb, 255), outline=(0, 0, 0, 245))
-    draw.line([p1, p2, p3, p1], fill=(0, 0, 0, 245), width=6)
-    return Image.alpha_composite(rgba, layer)
-
-
-def _draw_focus_ring(rgba, cx, cy, radius=112, color_rgb=(255, 42, 60)):
-    """Draws a glowing focal target ring around the key subject."""
-    glow = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
-    ImageDraw.Draw(glow).ellipse(
-        [cx - radius, cy - radius, cx + radius, cy + radius],
-        outline=(*color_rgb, 185),
-        width=18,
-    )
-    glow = glow.filter(ImageFilter.GaussianBlur(radius=14))
-    rgba = Image.alpha_composite(rgba, glow)
-
-    ring = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
-    ImageDraw.Draw(ring).ellipse(
-        [cx - radius, cy - radius, cx + radius, cy + radius],
-        outline=(*color_rgb, 248),
-        width=9,
-    )
-    return Image.alpha_composite(rgba, ring)
-
-
-def _draw_kicker_pill(rgba, badge_text, accent_rgb, align="left", x_anchor=46, y_top=24):
-    """Draws a crisp, bold category tag pill above the main headline (e.g. GTA 6 LEAK, AI HACK)."""
-    clean_badge = re.sub(r"[#*|`~\"']", "", str(badge_text or "")).strip().upper()[:16]
-    if not clean_badge:
-        return rgba
-
-    font = _load_font("Poppins Black", 30)
-    tmp = Image.new("RGBA", (600, 80), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tmp)
-    tw = int(td.textlength(clean_badge, font=font))
-    pad_x, pad_y = 22, 8
-    pill_w = tw + pad_x * 2
-    pill_h = 46
-
-    layer = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-
-    if align == "center":
-        px = (rgba.width - pill_w) // 2
-    elif align == "right":
-        px = rgba.width - pill_w - x_anchor
-    else:
-        px = x_anchor
-
-    # Contrasting text color inside bright badge pill
-    lum = 0.299 * accent_rgb[0] + 0.587 * accent_rgb[1] + 0.114 * accent_rgb[2]
-    txt_col = (10, 12, 18, 255) if lum > 145 else (255, 255, 255, 255)
-
-    draw.rounded_rectangle(
-        [px + 4, y_top + 4, px + pill_w + 4, y_top + pill_h + 4],
-        radius=12,
-        fill=(0, 0, 0, 210),
-    )
-    draw.rounded_rectangle(
-        [px, y_top, px + pill_w, y_top + pill_h],
-        radius=12,
-        fill=(*accent_rgb, 255),
-        outline=(0, 0, 0, 255),
-        width=4,
-    )
-    draw.text((px + pad_x, y_top + pad_y - 2), clean_badge, font=font, fill=txt_col)
-    return Image.alpha_composite(rgba, layer)
-
-
-def _punchy_words(headline, max_words=3):
-    clean = re.sub(r"[#*|`~\"']", "", str(headline or "BIG SHIFT")).strip().upper()
-    words = [w for w in clean.split() if w]
-    if not words:
-        return ["BIG", "SHIFT"]
-    return words[:max_words]
-
-
-def _pick_power_word_index(words):
-    for i, w in enumerate(words):
-        if re.search(r"[\d$%?]", w):
-            return i
-    return len(words) - 1
-
-
-def _render_tilted_3d_headline(
-    canvas_w,
-    lines,
-    font_name,
-    accent_rgb,
-    max_text_w=1120,
-    tilt_deg=-2.5,
-    start_sz=154,
-    align="center",
-):
-    """Renders massive, crisp 3D-extruded headline text onto a transparent RGBA layer."""
-    tmp = Image.new("RGBA", (canvas_w, 460), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tmp)
-
-    font, sz = _load_font(font_name, 74), 74
-    for try_sz in range(start_sz, 66, -4):
-        f = _load_font(font_name, try_sz)
-        widest = max(td.textlength(" ".join(ln), font=f) for ln in lines)
-        if widest <= max_text_w:
-            font, sz = f, try_sz
-            break
-
-    all_words = [w for ln in lines for w in ln]
-    power_global = _pick_power_word_index(all_words)
-    stroke_w = max(10, sz // 10)
-    line_h = int(sz * 1.10)
-    space_w = int(td.textlength(" ", font=font))
-
-    layer_h = line_h * len(lines) + 84
-    text_layer = Image.new("RGBA", (canvas_w, layer_h), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(text_layer)
-
-    offset = 0
-    for idx_l, ln in enumerate(lines):
-        full_w = int(draw.textlength(" ".join(ln), font=font))
-        if align == "center":
-            cur_x = (canvas_w - full_w) // 2
-        elif align == "right":
-            cur_x = max(24, canvas_w - full_w - 44)
-        else:
-            cur_x = 44
-        cur_y = 24 + idx_l * line_h
-
-        for j, word in enumerate(ln):
-            is_power = (offset + j == power_global)
-            fill_col = (*accent_rgb, 255) if is_power else (255, 255, 255, 255)
-
-            for depth in (11, 8, 4):
-                draw.text(
-                    (cur_x + depth, cur_y + depth),
-                    word,
-                    font=font,
-                    fill=(0, 0, 0, 220),
-                    stroke_width=stroke_w,
-                    stroke_fill=(0, 0, 0, 220),
-                )
-            draw.text(
-                (cur_x, cur_y),
-                word,
-                font=font,
-                fill=fill_col,
-                stroke_width=stroke_w,
-                stroke_fill=(8, 10, 16, 255),
-            )
-            cur_x += int(draw.textlength(word, font=font)) + space_w
-        offset += len(ln)
-
-    if abs(tilt_deg) > 0.1:
-        text_layer = text_layer.rotate(tilt_deg, resample=BICUBIC, expand=True)
-    return text_layer
-
-
-def create_thumbnail(
-    bg_image_path,
-    headline,
-    subtext="",
-    output_path="output/thumbnail.jpg",
-    bulletin_badge="DAILY BRIEF",
-    font_name="Anton",
-    layout="mrbeast_top_boom",
-    accent="gold",
-    topic_prompt="",
-    gemini_api_key="",
-):
-    """
-    AI-Directed High-End YouTuber / MrBeast-Style Thumbnail Engine:
-    1. Generates category-tailored backdrop (GTA 6 / Gaming, AI Tutorial, or Viral News) or polishes real image.
-    2. Uses Gemini Vision to inspect the actual image and auto-place massive bold 3D text in
-       top-left, top-right, or top-center so the main subject/character is never covered.
-    3. Points glowing arrows & focal rings straight at the detected subject.
-    """
-    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
-    width, height = 1280, 720
-    _, default_kicker, _ = _get_slot_art_direction(topic_prompt or headline, bulletin_badge)
-
-    # 1. Generate custom category-tailored backdrop via Gemini Image API or load/polish real photo
-    ai_bg = _try_gemini_studio_bg(
-        topic_prompt or headline,
-        gemini_api_key,
-        bulletin_badge=bulletin_badge,
-        width=width,
-        height=height,
-    )
-    bg_source = ai_bg if ai_bg is not None else bg_image_path
-    focus_bias = 0.30 if layout == "upper_left_hero" else 0.50
-    base_pil = _prepare_base_image(bg_source, width=width, height=height, focus_bias=focus_bias)
-
-    # 2. Ask Gemini Vision to analyze the image and pick optimal corner placement & focal target
-    vision_plan = _gemini_vision_art_director(
-        base_pil,
-        headline=headline,
-        topic_prompt=topic_prompt or headline,
-        category_tag=default_kicker,
-        gemini_api_key=gemini_api_key,
-    )
-
-    if vision_plan:
-        placement = vision_plan.get("placement", "top_left")
-        raw_words = [
-            re.sub(r"[#*|`~\"']", "", str(w)).strip().upper()
-            for w in (vision_plan.get("headline_words") or [])
-            if str(w).strip()
-        ]
-        words = raw_words[:3] if raw_words else _punchy_words(headline, max_words=3)
-        kicker_text = str(vision_plan.get("kicker_badge") or default_kicker).strip().upper()[:16]
-        chosen_accent = vision_plan.get("accent_color") if vision_plan.get("accent_color") in ACCENT_PALETTES else accent
-        subj_x = int(width * max(0.20, min(0.82, float(vision_plan.get("subject_x_pct", 0.66)))))
-        subj_y = int(height * max(0.28, min(0.80, float(vision_plan.get("subject_y_pct", 0.56)))))
-        use_arrow = bool(vision_plan.get("use_arrow", True))
-        use_ring = bool(vision_plan.get("use_ring", True))
-    else:
-        placement = "top_left" if layout == "upper_left_hero" else "top_center"
-        words = _punchy_words(headline, max_words=3)
-        kicker_text = default_kicker
-        chosen_accent = accent
-        subj_x = int(width * (0.70 if placement == "top_left" else 0.50))
-        subj_y = int(height * 0.58)
-        use_arrow = layout in ("mrbeast_top_boom", "upper_left_hero")
-        use_ring = layout in ("mrbeast_top_boom", "minimal_big_stat")
-
-    accent_rgb, _ = ACCENT_PALETTES.get(chosen_accent, ACCENT_PALETTES["gold"])
-    arrow_col = (255, 42, 60) if chosen_accent != "red" else (255, 230, 0)
-
-    rgba = base_pil.convert("RGBA")
-    rgba = _apply_vignette(rgba, focus_x_frac=subj_x / width, focus_y_frac=subj_y / height)
-    rgba = _add_glow_spot(rgba, accent_rgb, cx=subj_x, cy=subj_y, rx=340, ry=260, alpha=68)
-
-    if layout == "split_vs_drama":
-        tint = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-        td = ImageDraw.Draw(tint)
-        td.rectangle([0, 0, width // 2, height], fill=(0, 140, 255, 42))
-        td.rectangle([width // 2, 0, width, height], fill=(255, 45, 65, 46))
-        td.line([(width // 2, 0), (width // 2, height)], fill=(255, 230, 0, 220), width=8)
-        rgba = Image.alpha_composite(rgba, tint)
-
-    # 3. Render ultra-bold 3D headline in the Gemini-selected clear zone (Top-Left, Top-Right, or Top-Center)
-    if placement == "top_left":
-        lines = [[w] for w in words[:3]] if len(words) >= 2 else [words]
-        rgba = _add_scrim(rgba, direction="left", strength=230)
-        rgba = _draw_kicker_pill(rgba, kicker_text, accent_rgb, align="left", x_anchor=44, y_top=22)
-        txt_img = _render_tilted_3d_headline(
-            680, lines, font_name, accent_rgb, max_text_w=600, tilt_deg=-2.0, start_sz=142, align="left"
-        )
-        rgba.alpha_composite(txt_img, (16, 74))
-        arrow_start = (450, min(460, 110 + txt_img.height))
-
-    elif placement == "top_right":
-        lines = [[w] for w in words[:3]] if len(words) >= 2 else [words]
-        rgba = _add_scrim(rgba, direction="right", strength=230)
-        rgba = _draw_kicker_pill(rgba, kicker_text, accent_rgb, align="right", x_anchor=44, y_top=22)
-        txt_img = _render_tilted_3d_headline(
-            680, lines, font_name, accent_rgb, max_text_w=600, tilt_deg=2.0, start_sz=142, align="right"
-        )
-        rgba.alpha_composite(txt_img, (width - txt_img.width - 16, 74))
-        arrow_start = (width - 450, min(460, 110 + txt_img.height))
-
-    else:
-        lines = [words] if len(words) <= 3 else [words[:2], words[2:]]
-        rgba = _add_scrim(rgba, direction="top", strength=225)
-        rgba = _draw_kicker_pill(rgba, kicker_text, accent_rgb, align="center", y_top=18)
-        txt_img = _render_tilted_3d_headline(
-            width, lines, font_name, accent_rgb, max_text_w=1140, tilt_deg=-2.2, start_sz=152, align="center"
-        )
-        tx = (width - txt_img.width) // 2
-        rgba.alpha_composite(txt_img, (tx, 68))
-        arrow_start = (max(240, subj_x - 220), min(340, 74 + txt_img.height))
-
-    # 4. Draw MrBeast pointing arrow & glowing focus ring onto the exact subject
-    if use_arrow and math.hypot(subj_x - arrow_start[0], subj_y - arrow_start[1]) >= 130:
-        end_x = int(subj_x - math.copysign(65, subj_x - arrow_start[0]))
-        end_y = int(subj_y - 45)
-        rgba = _draw_mrbeast_arrow(rgba, arrow_start, (end_x, end_y), color_rgb=arrow_col)
-
-    if use_ring:
-        rgba = _draw_focus_ring(rgba, cx=subj_x, cy=subj_y, radius=114, color_rgb=arrow_col)
-
-    final_rgb = rgba.convert("RGB")
-    final_rgb.save(output_path, "JPEG", quality=94, optimize=True)
-    print(
-        f"[Thumbnail] Saved 1280x720 AI-Directed Thumbnail -> {output_path} | "
-        f"Zone: {placement.upper()} | Font: {font_name} | Accent: {chosen_accent}"
-    )
-    return output_path
+    sd.line([(x0 + 4, y0 + 6), (x1 + 4, y1 + 6)], fill=(
