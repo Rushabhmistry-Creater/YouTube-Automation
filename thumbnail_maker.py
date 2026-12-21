@@ -384,4 +384,24 @@ def _draw_mrbeast_arrow(rgba, start_pt, end_pt, color_rgb=(255, 42, 60)):
     x1, y1 = end_pt
     ang = math.atan2(y1 - y0, x1 - x0)
 
-    sd.line([(x0 + 4, y0 + 6), (x1 + 4, y1 + 6)], fill=(
+    head_len = 34
+    head_ang = math.radians(28)
+    hx1 = x1 - head_len * math.cos(ang - head_ang)
+    hy1 = y1 - head_len * math.sin(ang - head_ang)
+    hx2 = x1 - head_len * math.cos(ang + head_ang)
+    hy2 = y1 - head_len * math.sin(ang + head_ang)
+
+    # Soft shadow
+    sd.line([(x0 + 4, y0 + 6), (x1 + 4, y1 + 6)], fill=(0, 0, 0, 140), width=14)
+    sd.polygon([(x1 + 4, y1 + 6), (hx1 + 4, hy1 + 6), (hx2 + 4, hy2 + 6)], fill=(0, 0, 0, 140))
+    shadow_layer = shadow_layer.filter(ImageFilter.GaussianBlur(radius=5))
+    rgba = Image.alpha_composite(rgba, shadow_layer)
+
+    # Crisp arrow on top
+    ov = Image.new("RGBA", rgba.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    d.line([(x0, y0), (x1, y1)], fill=(255, 255, 255, 255), width=16)
+    d.polygon([(x1, y1), (hx1, hy1), (hx2, hy2)], fill=(255, 255, 255, 255))
+    d.line([(x0, y0), (x1, y1)], fill=(*color_rgb, 255), width=10)
+    d.polygon([(x1, y1), (hx1, hy1), (hx2, hy2)], fill=(*color_rgb, 255))
+    return Image.alpha_composite(rgba, ov)
