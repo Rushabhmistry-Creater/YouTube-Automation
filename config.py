@@ -10,7 +10,7 @@ except ImportError:
     pass
 
 PROJECT_NAME = "My automation YT"
-CHANNEL_NAME = "Quick Shift Creative"
+CHANNEL_NAME = "RM Spotlight 360"
 TARGET_REGION = "US"
 
 # 1. API KEYS & CREDENTIALS
@@ -72,14 +72,31 @@ CLIP_MAX_SEC = 84.0    # ~1.4 minutes (+ ~3.8s Like/Share/Subscribe outro = ~88s
 
 # Whitelisted Creators who permit fan clips / reactions (Add any @handle here)
 CLIP_CREATORS_WHITELIST = [
-    {"name": "Asmongold TV", "handle": "@AsmongoldTV", "channel_url": "https://www.youtube.com/@AsmongoldTV"},
-    {"name": "Ludwig", "handle": "@ludwig", "channel_url": "https://www.youtube.com/@ludwig"},
-    {"name": "MoistCr1TiKaL", "handle": "@penguinz0", "channel_url": "https://www.youtube.com/@penguinz0"},
-    {"name": "CaseOh", "handle": "@CaseOhGames", "channel_url": "https://www.youtube.com/@CaseOhGames"},
-    {"name": "IShowSpeed", "handle": "@IShowSpeed", "channel_url": "https://www.youtube.com/@IShowSpeed"},
-    {"name": "Valkyrae", "handle": "@Valkyrae", "channel_url": "https://www.youtube.com/@Valkyrae"},
-    {"name": "GTA Series Videos", "handle": "@GTASeriesVideos", "channel_url": "https://www.youtube.com/@GTASeriesVideos"},
-    {"name": "Shroud", "handle": "@shroud", "channel_url": "https://www.youtube.com/@shroud"},
+    "@IShowSpeed",
+    "@KaiCenatLive",
+    "@MrBeastGaming",
+    "@CaseOh_",
+    "@xQcOW",
+    "@SypherPK",
+    "@TypicalGamer",
+    "@NickEh30",
+    "@Shroud",
+    "@TimTheTatman",
+    "@Jynxzi",
+    "@LazarBeam",
+    "@Dream",
+    "@DanTDM",
+    "@CourageJD",
+    "@Clix",
+    "@Ninja",
+    "@Valkyrae",
+    "@DrLupo",
+    "@Fresh",
+    "@Markiplier",
+    "@Jacksepticeye",
+    "@CoryxKenshin",
+    "@Berleezy",
+    "@Agent00",
 ]
 
 APPROVED_GAMING_CREATORS = CLIP_CREATORS_WHITELIST
