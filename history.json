@@ -1265,6 +1265,21 @@
       "momentum_score": 13649.7,
       "clip_duration_sec": 74.0,
       "clip_rating": 86
+    },
+    {
+      "topic": "I Survived 100 Hours In GTA 6",
+      "title": "MrBeastGaming's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "CXtiz3wQ_Ho",
+      "published_at": "2026-12-21T14:42:28.309941+00:00",
+      "source_video_id": "ymCHX_Dcc-U",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 223791.87,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
