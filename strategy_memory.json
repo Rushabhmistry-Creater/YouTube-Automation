@@ -615,6 +615,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-21T04:15:00Z"
       }
+    ],
+    "2026-12-21": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-21T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -677,16 +684,6 @@
       }
     },
     "records": {
-      "UkqD6R2q9II": {
-        "font": "Oswald",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "GTA 6 Release Chaos and Real Driving Physics",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T06:08:35Z",
-        "views": 5,
-        "ctr_proxy": 0.038
-      },
       "Q2A0jsTLS3E": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1674,6 +1671,16 @@
         "topic": "AI Automation Workflows & Setup",
         "is_shorts": false,
         "uploaded_utc": "2026-12-21T02:32:26Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "jBXxGjkV48U": {
+        "font": "Poppins Black",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "MoistCr1TiKaL's Wildest Gaming Moment Caught Live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-21T05:29:08Z",
         "views": 0,
         "ctr_proxy": null
       }

@@ -1250,6 +1250,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "3DqAlZYg0U4",
       "published_at": "2026-12-21T02:32:26.369256+00:00"
+    },
+    {
+      "topic": "Horrible Commercial Disguised as a Movie",
+      "title": "MoistCr1TiKaL's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "jBXxGjkV48U",
+      "published_at": "2026-12-21T05:29:08.311169+00:00",
+      "source_video_id": "X94l_abu3as",
+      "creator_handle": "@penguinz0",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 13649.7,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
