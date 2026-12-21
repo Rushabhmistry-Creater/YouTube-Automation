@@ -621,6 +621,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-21T06:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-21T22:15:00Z"
       }
     ]
   },
@@ -684,16 +689,6 @@
       }
     },
     "records": {
-      "Q2A0jsTLS3E": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Bubble Alert",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-01T08:59:14Z",
-        "views": 4,
-        "ctr_proxy": 0.528
-      },
       "6BApYRltAkM": {
         "font": "Bangers",
         "layout": "mrbeast_top_boom",
@@ -1681,6 +1676,16 @@
         "topic": "MoistCr1TiKaL's Wildest Gaming Moment Caught Live! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-21T05:29:08Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ITtIscGk_aM": {
+        "font": "Bangers",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "capital one cars.com acquisition",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-21T17:14:57Z",
         "views": 0,
         "ctr_proxy": null
       }
