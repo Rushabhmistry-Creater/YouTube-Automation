@@ -1242,6 +1242,14 @@
       "momentum_score": 28399.97,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "AI Automation Workflows & Setup",
+      "title": "Stop Doing This Manual Work: The Ultimate AI Automation Tutorial 2026",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "3DqAlZYg0U4",
+      "published_at": "2026-12-21T02:32:26.369256+00:00"
     }
   ]
 }

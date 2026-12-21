@@ -609,6 +609,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-21T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-21T04:15:00Z"
       }
     ]
   },
@@ -672,16 +677,6 @@
       }
     },
     "records": {
-      "BEfh4twWOEg": {
-        "font": "Poppins Black",
-        "layout": "upper_left_hero",
-        "accent": "green",
-        "topic": "Nvidia CEO to Avoid Intelligence Committee Scrutiny & AI Bubble Deflat",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T03:08:41Z",
-        "views": 15,
-        "ctr_proxy": 0.122
-      },
       "UkqD6R2q9II": {
         "font": "Oswald",
         "layout": "split_vs_drama",
@@ -1669,6 +1664,16 @@
         "topic": "IShowSpeed's Craziest Japan IRL Moment! \ud83c\uddef\ud83c\uddf5 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-20T23:07:21Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "3DqAlZYg0U4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "AI Automation Workflows & Setup",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-21T02:32:26Z",
         "views": 0,
         "ctr_proxy": null
       }
