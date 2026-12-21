@@ -217,7 +217,7 @@ jobs:
             echo "CUSTOM_TOPIC=${IN_TOPIC}" >> $GITHUB_ENV
           fi
 
-      - name: Run My automation YT (RM Spotlight 360 - Daily 2 Long + 4 Shorts)
+      - name: Run My automation YT (RM Spotlight 360)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
