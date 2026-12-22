@@ -1319,6 +1319,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "44Dieq04-Lo",
       "published_at": "2026-12-22T02:29:16.831847+00:00"
+    },
+    {
+      "topic": "GTA 6 Without Breaking Any Laws!",
+      "title": "MrBeast Tries To Play GTA 6 Without Breaking ANY Laws! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Zt5p6Up0wBk",
+      "published_at": "2026-12-22T05:20:02.549600+00:00",
+      "source_video_id": "YJ6MBae2ODE",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 183944.13,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

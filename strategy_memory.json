@@ -642,6 +642,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-22T04:15:00Z"
       }
+    ],
+    "2026-12-22": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-22T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -704,16 +711,6 @@
       }
     },
     "records": {
-      "tNXreSGg6ls": {
-        "font": "Lilita One",
-        "layout": "minimal_big_stat",
-        "accent": "red",
-        "topic": "Nvidia's AI Chip Ban & China Diversion Scandal",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-02T11:20:12Z",
-        "views": 3,
-        "ctr_proxy": 0.026
-      },
       "0hl8Zs8c_wk": {
         "font": "Bebas Neue",
         "layout": "upper_left_hero",
@@ -1701,6 +1698,16 @@
         "topic": "How Gemini Helium Is Changing AI Research Efficiency",
         "is_shorts": false,
         "uploaded_utc": "2026-12-22T02:29:16Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Zt5p6Up0wBk": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "MrBeast Tries To Play GTA 6 Without Breaking ANY Laws! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-22T05:20:02Z",
         "views": 0,
         "ctr_proxy": null
       }
