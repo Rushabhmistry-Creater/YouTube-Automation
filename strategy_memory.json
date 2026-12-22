@@ -658,6 +658,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-22T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-23T01:15:00Z"
       }
     ]
   },
@@ -721,16 +726,6 @@
       }
     },
     "records": {
-      "6mEkaIKHwbw": {
-        "font": "Bangers",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick & Wall S",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-02T22:11:13Z",
-        "views": 2,
-        "ctr_proxy": 0.254
-      },
       "uPXCHaX6v3A": {
         "font": "Anton",
         "layout": "split_vs_drama",
@@ -1718,6 +1713,16 @@
         "topic": "brad idzik",
         "is_shorts": true,
         "uploaded_utc": "2026-12-22T17:19:50Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "OzhNjB0pWQQ": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "The Hidden Truth Behind Brian Wright's Latest Football Analysis and In",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-22T20:15:30Z",
         "views": 0,
         "ctr_proxy": null
       }
