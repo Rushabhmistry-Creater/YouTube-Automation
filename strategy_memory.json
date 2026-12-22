@@ -636,6 +636,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-22T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-22T04:15:00Z"
       }
     ]
   },
@@ -699,16 +704,6 @@
       }
     },
     "records": {
-      "KfuP_9HfjiI": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-01T21:59:40Z",
-        "views": 4,
-        "ctr_proxy": 0.031
-      },
       "tNXreSGg6ls": {
         "font": "Lilita One",
         "layout": "minimal_big_stat",
@@ -1696,6 +1691,16 @@
         "topic": "MrBeast Tries the Ultimate GTA 6 Challenge! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-21T23:05:25Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "44Dieq04-Lo": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "How Gemini Helium Is Changing AI Research Efficiency",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-22T02:29:16Z",
         "views": 0,
         "ctr_proxy": null
       }

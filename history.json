@@ -1311,6 +1311,14 @@
       "momentum_score": 213045.08,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How Gemini Helium Is Changing AI Research Efficiency",
+      "title": "What Is Gemini Helium? Google’s Fast AI Model Explained (Tutorial)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "44Dieq04-Lo",
+      "published_at": "2026-12-22T02:29:16.831847+00:00"
     }
   ]
 }
