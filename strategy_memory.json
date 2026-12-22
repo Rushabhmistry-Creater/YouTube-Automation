@@ -653,6 +653,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-22T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-22T22:15:00Z"
       }
     ]
   },
@@ -716,16 +721,6 @@
       }
     },
     "records": {
-      "Tr-xr0_dIoY": {
-        "font": "Poppins Black",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "Tales of Eternia Remastered Announcement & Retro Gaming Trends",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-02T17:04:07Z",
-        "views": 80,
-        "ctr_proxy": 0.632
-      },
       "6mEkaIKHwbw": {
         "font": "Bangers",
         "layout": "mrbeast_top_boom",
@@ -1713,6 +1708,16 @@
         "topic": "Can @MrBeastGaming Survive $10,000 Minecraft Challenge?! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-22T14:25:40Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "scSJyqvrxZA": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "brad idzik",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-22T17:19:50Z",
         "views": 0,
         "ctr_proxy": null
       }
