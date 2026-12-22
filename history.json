@@ -1365,6 +1365,21 @@
       "slot": "news_long",
       "video_id": "OzhNjB0pWQQ",
       "published_at": "2026-12-22T20:15:30.951603+00:00"
+    },
+    {
+      "topic": "If You Steal a Car in GTA 6, I’ll Pay For It!",
+      "title": "MrBeast Buys Everyone a Car in GTA 6?! 🚗💨 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Bkw8AlmLuPM",
+      "published_at": "2026-12-22T22:58:54.222278+00:00",
+      "source_video_id": "Ra6sNe8s2Hc",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 157648.64,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
