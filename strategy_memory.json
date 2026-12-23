@@ -685,6 +685,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-23T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-23T22:15:00Z"
       }
     ]
   },
@@ -748,16 +753,6 @@
       }
     },
     "records": {
-      "8VFUrSpEdmY": {
-        "font": "Oswald",
-        "layout": "mrbeast_top_boom",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Chip Smuggling Controversy",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T21:24:30Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
       "nNJ0j6s_c-Y": {
         "font": "Bangers",
         "layout": "upper_left_hero",
@@ -1745,6 +1740,16 @@
         "topic": "MrBeastGaming's Wildest Gaming Moment Caught Live! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-23T14:27:46Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "AZkkW-j_HVg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "david benedict mandolin and news update",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-23T17:18:04Z",
         "views": 0,
         "ctr_proxy": null
       }
