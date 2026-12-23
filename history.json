@@ -1388,6 +1388,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "KPuQkfVjS0s",
       "published_at": "2026-12-23T02:25:34.393270+00:00"
+    },
+    {
+      "topic": "I Found My 13 Year Old Minecraft World",
+      "title": "MrBeast Opens His 13-Year-Old Minecraft World! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "sPVCVLmoqgk",
+      "published_at": "2026-12-23T05:19:08.544876+00:00",
+      "source_video_id": "PyLGTmWz37U",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 150673.64,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

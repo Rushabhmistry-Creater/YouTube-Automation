@@ -674,6 +674,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-23T04:15:00Z"
       }
+    ],
+    "2026-12-23": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-23T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -736,16 +743,6 @@
       }
     },
     "records": {
-      "xfpE4vpyWes": {
-        "font": "Bebas Neue",
-        "layout": "mrbeast_top_boom",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Bubble Alert",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T17:32:49Z",
-        "views": 176,
-        "ctr_proxy": 1.418
-      },
       "L9GM1D3tZjE": {
         "font": "Bangers",
         "layout": "split_vs_drama",
@@ -1733,6 +1730,16 @@
         "topic": "AI Automation & Workflows: Build Practical Systems with Zero Coding",
         "is_shorts": false,
         "uploaded_utc": "2026-12-23T02:25:34Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "sPVCVLmoqgk": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "MrBeast Opens His 13-Year-Old Minecraft World! \ud83e\udd2f #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-23T05:19:08Z",
         "views": 0,
         "ctr_proxy": null
       }
