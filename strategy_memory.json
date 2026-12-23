@@ -668,6 +668,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-23T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-23T04:15:00Z"
       }
     ]
   },
@@ -731,16 +736,6 @@
       }
     },
     "records": {
-      "cH0ndex0eTM": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Nvidia CEO Senate Testimony & AI Crypto Fears",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-03T15:24:17Z",
-        "views": 176,
-        "ctr_proxy": 1.431
-      },
       "xfpE4vpyWes": {
         "font": "Bebas Neue",
         "layout": "mrbeast_top_boom",
@@ -1728,6 +1723,16 @@
         "topic": "MrBeast Buys Everyone a Car in GTA 6?! \ud83d\ude97\ud83d\udca8 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-22T22:58:54Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "KPuQkfVjS0s": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "AI Automation & Workflows: Build Practical Systems with Zero Coding",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-23T02:25:34Z",
         "views": 0,
         "ctr_proxy": null
       }

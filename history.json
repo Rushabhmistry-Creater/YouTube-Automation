@@ -1380,6 +1380,14 @@
       "momentum_score": 157648.64,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "AI Automation & Workflows: Build Practical Systems with Zero Coding",
+      "title": "Master AI Automation: Build Your First Workflow in 10 Minutes",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "KPuQkfVjS0s",
+      "published_at": "2026-12-23T02:25:34.393270+00:00"
     }
   ]
 }
