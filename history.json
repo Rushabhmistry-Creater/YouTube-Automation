@@ -1434,6 +1434,21 @@
       "slot": "news_long",
       "video_id": "ROULVBbpnLg",
       "published_at": "2026-12-23T20:13:14.389271+00:00"
+    },
+    {
+      "topic": "I Survived 100 Days on One Block",
+      "title": "MrBeastGaming Survives 100 Days On ONE Block! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "JDxYB8YQlt8",
+      "published_at": "2026-12-23T23:02:35.494075+00:00",
+      "source_video_id": "kJu5VMN3yow",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 131458.85,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

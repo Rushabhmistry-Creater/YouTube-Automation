@@ -695,6 +695,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-24T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-24T03:15:00Z"
       }
     ]
   },
@@ -758,16 +763,6 @@
       }
     },
     "records": {
-      "RKtHQ7yMBjg": {
-        "font": "Bangers",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Market Shift Analysis",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T04:50:45Z",
-        "views": 168,
-        "ctr_proxy": 1.375
-      },
       "oS81u5gjH-c": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1755,6 +1750,16 @@
         "topic": "Bears Injury Report & Key NFL Roster Shifts Ahead of Sunday",
         "is_shorts": false,
         "uploaded_utc": "2026-12-23T20:13:14Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "JDxYB8YQlt8": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "MrBeastGaming Survives 100 Days On ONE Block! \ud83e\udd2f #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-23T23:02:35Z",
         "views": 0,
         "ctr_proxy": null
       }
