@@ -690,6 +690,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-23T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-24T01:15:00Z"
       }
     ]
   },
@@ -753,16 +758,6 @@
       }
     },
     "records": {
-      "nNJ0j6s_c-Y": {
-        "font": "Bangers",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "Nvidia CEO Jensen Huang Senate Testimony & Global Memory Shortage Cris",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-04T01:37:52Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
       "RKtHQ7yMBjg": {
         "font": "Bangers",
         "layout": "upper_left_hero",
@@ -1750,6 +1745,16 @@
         "topic": "david benedict mandolin and news update",
         "is_shorts": true,
         "uploaded_utc": "2026-12-23T17:18:04Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ROULVBbpnLg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Bears Injury Report & Key NFL Roster Shifts Ahead of Sunday",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-23T20:13:14Z",
         "views": 0,
         "ctr_proxy": null
       }
