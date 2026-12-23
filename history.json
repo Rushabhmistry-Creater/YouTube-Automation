@@ -1403,6 +1403,21 @@
       "momentum_score": 150673.64,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "World's Largest Minecraft Build!",
+      "title": "MrBeastGaming's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "LaFtiNHdMgM",
+      "published_at": "2026-12-23T14:27:46.462193+00:00",
+      "source_video_id": "Dy06SXknr_g",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 136094.06,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
