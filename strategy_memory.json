@@ -717,6 +717,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-24T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-25T01:15:00Z"
       }
     ]
   },
@@ -780,16 +785,6 @@
       }
     },
     "records": {
-      "rlKYztRqPyc": {
-        "font": "Lilita One",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia's Capitol Hill Shock & The AI Bubble",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-05T01:35:35Z",
-        "views": 1,
-        "ctr_proxy": 0.132
-      },
       "eooh-CtH9Fk": {
         "font": "Bangers",
         "layout": "mrbeast_top_boom",
@@ -1777,6 +1772,16 @@
         "topic": "john wick star netflix thriller",
         "is_shorts": true,
         "uploaded_utc": "2026-12-24T17:14:37Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ou7haAARzIA": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "The weather outside is frightful: Christmas Eve travelers face delayed",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-24T20:11:30Z",
         "views": 0,
         "ctr_proxy": null
       }
