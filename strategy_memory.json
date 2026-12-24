@@ -706,6 +706,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-24T04:15:00Z"
       }
+    ],
+    "2026-12-24": [
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-24T17:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -768,16 +775,6 @@
       }
     },
     "records": {
-      "R6lTqv3sh0U": {
-        "font": "Poppins Black",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia CEO Jensen Huang Under Fire at Senate Hearing & Tech Stock Slid",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T21:13:29Z",
-        "views": 176,
-        "ctr_proxy": 1.477
-      },
       "eiH3s4wQODc": {
         "font": "Anton",
         "layout": "minimal_big_stat",
@@ -1765,6 +1762,16 @@
         "topic": "How AI is changing AI research and everyday automation",
         "is_shorts": false,
         "uploaded_utc": "2026-12-24T02:29:59Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "9XIxr4AuA44": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "@MrBeastGaming Survives 6 Stars Challenge! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-24T14:23:42Z",
         "views": 0,
         "ctr_proxy": null
       }

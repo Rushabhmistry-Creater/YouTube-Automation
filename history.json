@@ -1457,6 +1457,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "8QvV-0DLO_w",
       "published_at": "2026-12-24T02:29:59.356352+00:00"
+    },
+    {
+      "topic": "$100 Every Second You Survive 6 Stars",
+      "title": "@MrBeastGaming Survives 6 Stars Challenge! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "9XIxr4AuA44",
+      "published_at": "2026-12-24T14:23:42.691621+00:00",
+      "source_video_id": "LSKR1NUtAM4",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 84500.51,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
