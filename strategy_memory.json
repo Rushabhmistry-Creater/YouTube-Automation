@@ -712,6 +712,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-24T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-24T22:15:00Z"
       }
     ]
   },
@@ -775,16 +780,6 @@
       }
     },
     "records": {
-      "eiH3s4wQODc": {
-        "font": "Anton",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "CoD Streamers, GTA 6 Refunds, and Nvidia Congressional Testimony",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T22:46:33Z",
-        "views": 144,
-        "ctr_proxy": 1.216
-      },
       "rlKYztRqPyc": {
         "font": "Lilita One",
         "layout": "split_vs_drama",
@@ -1772,6 +1767,16 @@
         "topic": "@MrBeastGaming Survives 6 Stars Challenge! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-24T14:23:42Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "acIOikVJhZs": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "john wick star netflix thriller",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-24T17:14:37Z",
         "views": 0,
         "ctr_proxy": null
       }
