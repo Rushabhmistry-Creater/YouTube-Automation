@@ -1488,6 +1488,21 @@
       "slot": "news_long",
       "video_id": "ou7haAARzIA",
       "published_at": "2026-12-24T20:11:30.602629+00:00"
+    },
+    {
+      "topic": "Minecraft Speedrunner VS 6 Hunters",
+      "title": "Dream's Insane 6 Hunter Finale! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "gU7VisoX9UU",
+      "published_at": "2026-12-24T23:06:39.236756+00:00",
+      "source_video_id": "pvAJ6NnPdMA",
+      "creator_handle": "@Dream",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 83856.44,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

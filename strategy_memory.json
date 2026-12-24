@@ -722,6 +722,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-25T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-25T03:15:00Z"
       }
     ]
   },
@@ -785,16 +790,6 @@
       }
     },
     "records": {
-      "eooh-CtH9Fk": {
-        "font": "Bangers",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "CoD Streamers, GTA 6 Refunds, and Nvidia AI Probe",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T03:06:34Z",
-        "views": 157,
-        "ctr_proxy": 1.327
-      },
       "gt4VTEGe2fA": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
@@ -1782,6 +1777,16 @@
         "topic": "The weather outside is frightful: Christmas Eve travelers face delayed",
         "is_shorts": false,
         "uploaded_utc": "2026-12-24T20:11:30Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "gU7VisoX9UU": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Dream's Insane 6 Hunter Finale! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-24T23:06:39Z",
         "views": 0,
         "ctr_proxy": null
       }
