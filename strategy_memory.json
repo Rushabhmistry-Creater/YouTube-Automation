@@ -700,6 +700,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-24T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-24T04:15:00Z"
       }
     ]
   },
@@ -763,16 +768,6 @@
       }
     },
     "records": {
-      "oS81u5gjH-c": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Nvidia CEO Jensen Huang Testimony & OpenAI Revenue Panic",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-04T10:53:38Z",
-        "views": 170,
-        "ctr_proxy": 1.424
-      },
       "R6lTqv3sh0U": {
         "font": "Poppins Black",
         "layout": "minimal_big_stat",
@@ -1760,6 +1755,16 @@
         "topic": "MrBeastGaming Survives 100 Days On ONE Block! \ud83e\udd2f #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-23T23:02:35Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "8QvV-0DLO_w": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "How AI is changing AI research and everyday automation",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-24T02:29:59Z",
         "views": 0,
         "ctr_proxy": null
       }

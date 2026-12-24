@@ -1449,6 +1449,14 @@
       "momentum_score": 131458.85,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How AI is changing AI research and everyday automation",
+      "title": "How AI Is Changing AI Research: Step-by-Step Automation Workflow for 2026",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "8QvV-0DLO_w",
+      "published_at": "2026-12-24T02:29:59.356352+00:00"
     }
   ]
 }
