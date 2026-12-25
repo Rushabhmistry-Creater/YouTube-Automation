@@ -1526,6 +1526,21 @@
       "momentum_score": 72637.32,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "YO SOMEBODY TELL THIS GIRL SHE NOT MY TYPE (Horror Game)",
+      "title": "CoryxKenshin's Funniest Horror Game Reaction! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "HjBpFzi8p6E",
+      "published_at": "2026-12-25T14:19:14.846643+00:00",
+      "source_video_id": "EDbEf-SoX0M",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "HORROR GAME",
+      "was_live": false,
+      "momentum_score": 65159.12,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

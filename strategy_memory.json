@@ -739,6 +739,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-25T06:15:00Z"
+      },
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-25T17:15:00Z"
       }
     ]
   },
@@ -802,16 +807,6 @@
       }
     },
     "records": {
-      "sMhCLLLNC5M": {
-        "font": "Poppins Black",
-        "layout": "minimal_big_stat",
-        "accent": "red",
-        "topic": "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T20:55:01Z",
-        "views": 140,
-        "ctr_proxy": 1.217
-      },
       "PpP7uh_z2Ss": {
         "font": "Anton",
         "layout": "upper_left_hero",
@@ -1799,6 +1794,16 @@
         "topic": "CoryxKenshin's Epic Reaction to GTA 6! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-25T05:23:33Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "HjBpFzi8p6E": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin's Funniest Horror Game Reaction! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-25T14:19:14Z",
         "views": 0,
         "ctr_proxy": null
       }
