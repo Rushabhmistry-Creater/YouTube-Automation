@@ -727,6 +727,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-25T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-25T04:15:00Z"
       }
     ]
   },
@@ -790,16 +795,6 @@
       }
     },
     "records": {
-      "gt4VTEGe2fA": {
-        "font": "Lilita One",
-        "layout": "upper_left_hero",
-        "accent": "cyan",
-        "topic": "Nvidia's Capitol Hill Shock: Is The AI Bubble Finally Bursting?",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-05T08:31:15Z",
-        "views": 5,
-        "ctr_proxy": 0.664
-      },
       "SqOPd8sHCFw": {
         "font": "Bebas Neue",
         "layout": "split_vs_drama",
@@ -1787,6 +1782,16 @@
         "topic": "Dream's Insane 6 Hunter Finale! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-24T23:06:39Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "XlE0wMpJMeg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "AI Automation Tutorial: Build Your First Workflow Agent",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-25T02:28:38Z",
         "views": 0,
         "ctr_proxy": null
       }

@@ -1503,6 +1503,14 @@
       "momentum_score": 83856.44,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "AI Automation Tutorial: Build Your First Workflow Agent",
+      "title": "AI Automation Tutorial: Build Your First Workflow Agent",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "XlE0wMpJMeg",
+      "published_at": "2026-12-25T02:28:38.162790+00:00"
     }
   ]
 }
