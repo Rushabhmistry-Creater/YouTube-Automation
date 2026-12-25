@@ -1557,6 +1557,21 @@
       "slot": "news_long",
       "video_id": "MmU27xFjFaI",
       "published_at": "2026-12-25T20:06:58.506814+00:00"
+    },
+    {
+      "topic": "Minecraft Speedrunner VS 6 Hunters REMATCH",
+      "title": "Dream's Insane 200 IQ Play Against 6 Hunters! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "5p4Z4KzeQjY",
+      "published_at": "2026-12-25T23:01:23.936544+00:00",
+      "source_video_id": "10OJhIc_-vw",
+      "creator_handle": "@Dream",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 63620.27,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

@@ -754,6 +754,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-26T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-26T03:15:00Z"
       }
     ]
   },
@@ -817,16 +822,6 @@
       }
     },
     "records": {
-      "D2L6UvCEnU0": {
-        "font": "Lilita One",
-        "layout": "split_vs_drama",
-        "accent": "gold",
-        "topic": "Nvidia SEC Filing & AI Chip Boom Market Reality",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T02:47:51Z",
-        "views": 109,
-        "ctr_proxy": 0.956
-      },
       "_786MbN2A1E": {
         "font": "Poppins Black",
         "layout": "minimal_big_stat",
@@ -1814,6 +1809,16 @@
         "topic": "The 2026 Gaming Shift: Why Older Classics Claim 46% of Steam Playtime ",
         "is_shorts": false,
         "uploaded_utc": "2026-12-25T20:06:58Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "5p4Z4KzeQjY": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Dream's Insane 200 IQ Play Against 6 Hunters! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-25T23:01:23Z",
         "views": 0,
         "ctr_proxy": null
       }
