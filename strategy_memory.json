@@ -749,6 +749,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-25T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-26T01:15:00Z"
       }
     ]
   },
@@ -812,16 +817,6 @@
       }
     },
     "records": {
-      "3c-hiFzLEoc": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "red",
-        "topic": "Nvidia Probe & AI Crypto Security Warning Today",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-06T00:46:17Z",
-        "views": 2,
-        "ctr_proxy": 0.271
-      },
       "D2L6UvCEnU0": {
         "font": "Lilita One",
         "layout": "split_vs_drama",
@@ -1809,6 +1804,16 @@
         "topic": "benihana",
         "is_shorts": true,
         "uploaded_utc": "2026-12-25T17:09:11Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "MmU27xFjFaI": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "The 2026 Gaming Shift: Why Older Classics Claim 46% of Steam Playtime ",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-25T20:06:58Z",
         "views": 0,
         "ctr_proxy": null
       }
