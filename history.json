@@ -1511,6 +1511,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "XlE0wMpJMeg",
       "published_at": "2026-12-25T02:28:38.162790+00:00"
+    },
+    {
+      "topic": "GTA 6",
+      "title": "CoryxKenshin's Epic Reaction to GTA 6! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "MJYJ6L5ARWM",
+      "published_at": "2026-12-25T05:23:33.329191+00:00",
+      "source_video_id": "x9A8elqIyK8",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 72637.32,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

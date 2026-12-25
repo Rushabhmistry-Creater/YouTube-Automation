@@ -733,6 +733,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-25T04:15:00Z"
       }
+    ],
+    "2026-12-25": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-25T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -795,16 +802,6 @@
       }
     },
     "records": {
-      "SqOPd8sHCFw": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: TSMC Arizona Expansion & Nvidia SEC Fil",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T12:38:39Z",
-        "views": 211,
-        "ctr_proxy": 1.807
-      },
       "sMhCLLLNC5M": {
         "font": "Poppins Black",
         "layout": "minimal_big_stat",
@@ -1792,6 +1789,16 @@
         "topic": "AI Automation Tutorial: Build Your First Workflow Agent",
         "is_shorts": false,
         "uploaded_utc": "2026-12-25T02:28:38Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "MJYJ6L5ARWM": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin's Epic Reaction to GTA 6! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-25T05:23:33Z",
         "views": 0,
         "ctr_proxy": null
       }
