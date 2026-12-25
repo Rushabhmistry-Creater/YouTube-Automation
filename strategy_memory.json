@@ -744,6 +744,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-25T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-25T22:15:00Z"
       }
     ]
   },
@@ -807,16 +812,6 @@
       }
     },
     "records": {
-      "PpP7uh_z2Ss": {
-        "font": "Anton",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "Nvidia SEC Filing & AI Chip Ban Crisis Today",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-05T22:31:09Z",
-        "views": 177,
-        "ctr_proxy": 1.562
-      },
       "3c-hiFzLEoc": {
         "font": "Oswald",
         "layout": "minimal_big_stat",
@@ -1804,6 +1799,16 @@
         "topic": "CoryxKenshin's Funniest Horror Game Reaction! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-25T14:19:14Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "p-SIjuO1Xtk": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "benihana",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-25T17:09:11Z",
         "views": 0,
         "ctr_proxy": null
       }
