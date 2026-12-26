@@ -771,6 +771,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-26T06:15:00Z"
+      },
+      {
+        "hour_et": 10,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-26T15:15:00Z"
       }
     ]
   },
@@ -834,16 +839,6 @@
       }
     },
     "records": {
-      "gNW_8YFbauo": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia SEC Filing Shock & Jensen Huang Probe",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T20:56:49Z",
-        "views": 38,
-        "ctr_proxy": 0.357
-      },
       "syyjfNtywQU": {
         "font": "Anton",
         "layout": "minimal_big_stat",
@@ -1831,6 +1826,16 @@
         "topic": "Dream's Craziest 5 Hunters Escape Ever! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-26T05:12:25Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "UPflDdo1nx8": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Dream's Insane 6 Hunters Finale Clutch! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-26T14:07:46Z",
         "views": 0,
         "ctr_proxy": null
       }
