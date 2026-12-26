@@ -786,6 +786,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-27T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-27T03:15:00Z"
       }
     ]
   },
@@ -849,16 +854,6 @@
       }
     },
     "records": {
-      "gotFG5EQ-Fk": {
-        "font": "Bebas Neue",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia SEC Filing Shock & AI Market Shift",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-07T02:56:13Z",
-        "views": 76,
-        "ctr_proxy": 0.716
-      },
       "ctijROxskI8": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1846,6 +1841,16 @@
         "topic": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Flori",
         "is_shorts": false,
         "uploaded_utc": "2026-12-26T20:04:27Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "eAAPz0cbks8": {
+        "font": "Anton",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "CoryxKenshin LOSES IT at Outlast 2 Ending! \ud83d\ude31 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-26T22:57:25Z",
         "views": 0,
         "ctr_proxy": null
       }

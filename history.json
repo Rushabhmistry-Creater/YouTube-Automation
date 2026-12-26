@@ -1626,6 +1626,21 @@
       "slot": "news_long",
       "video_id": "xxhX0xtfNl4",
       "published_at": "2026-12-26T20:04:27.513692+00:00"
+    },
+    {
+      "topic": "BOI! IF YOU DON'T SIT YO BIG OLE'... | Outlast 2 (ENDING)",
+      "title": "CoryxKenshin LOSES IT at Outlast 2 Ending! 😱 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "eAAPz0cbks8",
+      "published_at": "2026-12-26T22:57:25.129588+00:00",
+      "source_video_id": "-l27S1AN1AI",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "OUTLAST 2",
+      "was_live": false,
+      "momentum_score": 60970.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
