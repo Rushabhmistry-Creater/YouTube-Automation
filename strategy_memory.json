@@ -781,6 +781,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-26T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-27T01:15:00Z"
       }
     ]
   },
@@ -844,16 +849,6 @@
       }
     },
     "records": {
-      "5XyBhlWkbIQ": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia SEC Filing Shock and Stock Markets Shift",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-07T00:55:02Z",
-        "views": 4,
-        "ctr_proxy": 0.632
-      },
       "gotFG5EQ-Fk": {
         "font": "Bebas Neue",
         "layout": "minimal_big_stat",
@@ -1841,6 +1836,16 @@
         "topic": "hull vs liverpool match breakdown",
         "is_shorts": true,
         "uploaded_utc": "2026-12-26T17:03:15Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "xxhX0xtfNl4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Flori",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-26T20:04:27Z",
         "views": 0,
         "ctr_proxy": null
       }
