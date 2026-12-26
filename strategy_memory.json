@@ -765,6 +765,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-26T04:15:00Z"
       }
+    ],
+    "2026-12-26": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-26T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -827,16 +834,6 @@
       }
     },
     "records": {
-      "ISO3ghvL4A8": {
-        "font": "Oswald",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia, TSMC, and the AI Chip Supply Chain 2026",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T12:38:19Z",
-        "views": 67,
-        "ctr_proxy": 0.615
-      },
       "gNW_8YFbauo": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1824,6 +1821,16 @@
         "topic": "The age of agentic AI teammates requires new governance models",
         "is_shorts": false,
         "uploaded_utc": "2026-12-26T02:21:59Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "GF16cLDhHYo": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Dream's Craziest 5 Hunters Escape Ever! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-26T05:12:25Z",
         "views": 0,
         "ctr_proxy": null
       }
