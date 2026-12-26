@@ -776,6 +776,11 @@
         "hour_et": 10,
         "format": "shorts",
         "publish_at_utc": "2026-12-26T15:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-26T22:15:00Z"
       }
     ]
   },
@@ -839,16 +844,6 @@
       }
     },
     "records": {
-      "syyjfNtywQU": {
-        "font": "Anton",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia SEC Filing Shock: The Truth About AI Stocks \ud83d\udea8",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-06T22:31:24Z",
-        "views": 24,
-        "ctr_proxy": 0.223
-      },
       "5XyBhlWkbIQ": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1836,6 +1831,16 @@
         "topic": "Dream's Insane 6 Hunters Finale Clutch! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-26T14:07:46Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ji6RERoGGGA": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "hull vs liverpool match breakdown",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-26T17:03:15Z",
         "views": 0,
         "ctr_proxy": null
       }
