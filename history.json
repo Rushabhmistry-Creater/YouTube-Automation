@@ -1572,6 +1572,14 @@
       "momentum_score": 63620.27,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "The age of agentic AI teammates requires new governance models",
+      "title": "Build Your First AI Agent Workflow: Step-by-Step AI Automation Tutorial",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "D4oblkIn9OM",
+      "published_at": "2026-12-26T02:21:59.616644+00:00"
     }
   ]
 }

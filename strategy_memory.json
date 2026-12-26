@@ -759,6 +759,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-26T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-26T04:15:00Z"
       }
     ]
   },
@@ -822,16 +827,6 @@
       }
     },
     "records": {
-      "_786MbN2A1E": {
-        "font": "Poppins Black",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia & TSMC's Massive AI Play: The Next Trillion-Dollar Bottleneck",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-06T08:17:50Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
       "ISO3ghvL4A8": {
         "font": "Oswald",
         "layout": "minimal_big_stat",
@@ -1819,6 +1814,16 @@
         "topic": "Dream's Insane 200 IQ Play Against 6 Hunters! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-25T23:01:23Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "D4oblkIn9OM": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "The age of agentic AI teammates requires new governance models",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-26T02:21:59Z",
         "views": 0,
         "ctr_proxy": null
       }
