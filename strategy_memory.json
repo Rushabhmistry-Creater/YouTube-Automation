@@ -791,6 +791,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-27T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-27T04:15:00Z"
       }
     ]
   },
@@ -854,16 +859,6 @@
       }
     },
     "records": {
-      "ctijROxskI8": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "The Best AI Stocks to Buy Now: Wall Street Earnings and Chip Realities",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-07T09:04:00Z",
-        "views": 0,
-        "ctr_proxy": 0.0
-      },
       "s4WF1L3dDQg": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1851,6 +1846,16 @@
         "topic": "CoryxKenshin LOSES IT at Outlast 2 Ending! \ud83d\ude31 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-26T22:57:25Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "4IRntYsoF4s": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "[AI Automation & Workflows] Top 12 Non-Human Identity Platforms & AI A",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-27T02:23:25Z",
         "views": 0,
         "ctr_proxy": null
       }
