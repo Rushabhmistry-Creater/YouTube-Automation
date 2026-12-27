@@ -813,6 +813,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-28T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-28T03:15:00Z"
       }
     ]
   },
@@ -876,16 +881,6 @@
       }
     },
     "records": {
-      "NU81jbrzjyk": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "[AI Workflow Guide] Free AI tools that replace expensive software step",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-09T12:08:26Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "8C-4fpMK_WM": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
@@ -1873,6 +1868,16 @@
         "topic": "The Patriots' Playoff Hopes and the NFL Dynasty Shift",
         "is_shorts": false,
         "uploaded_utc": "2026-12-27T20:00:51Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "eEe2dZAprXc": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin's CRAZIEST GTA 6 Moment EVER! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-27T23:00:50Z",
         "views": 0,
         "ctr_proxy": null
       }

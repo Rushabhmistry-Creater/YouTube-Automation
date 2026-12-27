@@ -1680,6 +1680,21 @@
       "slot": "news_long",
       "video_id": "5M4ABRHZeO0",
       "published_at": "2026-12-27T20:00:51.724658+00:00"
+    },
+    {
+      "topic": "GTA 6 #2",
+      "title": "CoryxKenshin's CRAZIEST GTA 6 Moment EVER! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "eEe2dZAprXc",
+      "published_at": "2026-12-27T23:00:50.909610+00:00",
+      "source_video_id": "umDq3LY7sFA",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 48042.5,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
