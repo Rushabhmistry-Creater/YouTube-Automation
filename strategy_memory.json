@@ -808,6 +808,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-27T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-28T01:15:00Z"
       }
     ]
   },
@@ -871,16 +876,6 @@
       }
     },
     "records": {
-      "3MnzVz3zxgU": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "IShowSpeed Reacts to the CRAZIEST GTA 6 Moment EVER! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-09T06:14:46Z",
-        "views": 398,
-        "ctr_proxy": 9.131
-      },
       "NU81jbrzjyk": {
         "font": "Bangers",
         "layout": "minimal_big_stat",
@@ -1868,6 +1863,16 @@
         "topic": "chicago bears football game today",
         "is_shorts": true,
         "uploaded_utc": "2026-12-27T17:02:51Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "5M4ABRHZeO0": {
+        "font": "Poppins Black",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "The Patriots' Playoff Hopes and the NFL Dynasty Shift",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-27T20:00:51Z",
         "views": 0,
         "ctr_proxy": null
       }
