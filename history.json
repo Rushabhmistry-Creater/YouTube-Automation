@@ -1649,6 +1649,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "4IRntYsoF4s",
       "published_at": "2026-12-27T02:23:25.080375+00:00"
+    },
+    {
+      "topic": "Testing Everything In GTA 6",
+      "title": "LazarBeam's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "-3AQoP8TDZU",
+      "published_at": "2026-12-27T05:17:08.682639+00:00",
+      "source_video_id": "NwQKirh2dxE",
+      "creator_handle": "@LazarBeam",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 57920.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }

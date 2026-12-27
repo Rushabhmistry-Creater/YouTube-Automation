@@ -797,6 +797,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-27T04:15:00Z"
       }
+    ],
+    "2026-12-27": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-27T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -859,16 +866,6 @@
       }
     },
     "records": {
-      "s4WF1L3dDQg": {
-        "font": "Bangers",
-        "layout": "minimal_big_stat",
-        "accent": "green",
-        "topic": "Nvidia's Capitol Hill Shock & AI Stock Market Shift",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-07T14:14:09Z",
-        "views": 4,
-        "ctr_proxy": 0.04
-      },
       "FccCJDqckkk": {
         "font": "Bebas Neue",
         "layout": "minimal_big_stat",
@@ -1856,6 +1853,16 @@
         "topic": "[AI Automation & Workflows] Top 12 Non-Human Identity Platforms & AI A",
         "is_shorts": false,
         "uploaded_utc": "2026-12-27T02:23:25Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "-3AQoP8TDZU": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "LazarBeam's Wildest Gaming Moment Caught Live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-27T05:17:08Z",
         "views": 0,
         "ctr_proxy": null
       }
