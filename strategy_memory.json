@@ -803,6 +803,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-27T06:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-27T22:15:00Z"
       }
     ]
   },
@@ -866,16 +871,6 @@
       }
     },
     "records": {
-      "FccCJDqckkk": {
-        "font": "Bebas Neue",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "cam spencer",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-09T04:07:46Z",
-        "views": 1,
-        "ctr_proxy": 0.297
-      },
       "3MnzVz3zxgU": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1863,6 +1858,16 @@
         "topic": "LazarBeam's Wildest Gaming Moment Caught Live! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-27T05:17:08Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "O7TeaYz6IVE": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "chicago bears football game today",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-27T17:02:51Z",
         "views": 0,
         "ctr_proxy": null
       }
