@@ -1734,6 +1734,21 @@
       "slot": "news_long",
       "video_id": "CPXY_B5Fp1c",
       "published_at": "2026-12-28T20:19:29.565440+00:00"
+    },
+    {
+      "topic": "I Tried Every GTA 6 Cheat",
+      "title": "LazarBeam Tries Every GTA 6 Cheat! 💀 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Sgk7ocUT5dc",
+      "published_at": "2026-12-28T23:04:05.684790+00:00",
+      "source_video_id": "x5tBMkJJyL4",
+      "creator_handle": "@LazarBeam",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 45935.62,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

@@ -840,6 +840,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-29T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-29T03:15:00Z"
       }
     ]
   },
@@ -903,16 +908,6 @@
       }
     },
     "records": {
-      "clTijua_Dbs": {
-        "font": "Bebas Neue",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "IShowSpeed's CRAZY IRL Stream Moment in China! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-10T06:16:20Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "9C0iq9PsM5M": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1900,6 +1895,16 @@
         "topic": "Demar Derozan and the NBA Mid-Season Shift",
         "is_shorts": false,
         "uploaded_utc": "2026-12-28T20:19:29Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Sgk7ocUT5dc": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "LazarBeam Tries Every GTA 6 Cheat! \ud83d\udc80 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-28T23:04:05Z",
         "views": 0,
         "ctr_proxy": null
       }
