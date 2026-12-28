@@ -835,6 +835,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-28T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-29T01:15:00Z"
       }
     ]
   },
@@ -898,16 +903,6 @@
       }
     },
     "records": {
-      "Ce5Khwd7Ntg": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "[AI Workflow Guide] Real things you can automate with AI right now to ",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-10T03:21:30Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "clTijua_Dbs": {
         "font": "Bebas Neue",
         "layout": "minimal_big_stat",
@@ -1895,6 +1890,16 @@
         "topic": "aeropuerto internacional de miami",
         "is_shorts": true,
         "uploaded_utc": "2026-12-28T17:19:18Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "CPXY_B5Fp1c": {
+        "font": "Anton",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Demar Derozan and the NBA Mid-Season Shift",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-28T20:19:29Z",
         "views": 0,
         "ctr_proxy": null
       }
