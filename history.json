@@ -1703,6 +1703,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "ceMVRFSw640",
       "published_at": "2026-12-28T02:28:33.942788+00:00"
+    },
+    {
+      "topic": "yes. i literally beat the game. in this video. pls watch.",
+      "title": "CoryxKenshin actually beat the game live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "V5k-6EcUSe8",
+      "published_at": "2026-12-28T14:31:39.611899+00:00",
+      "source_video_id": "2ITzIazwh3Y",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 46180.57,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

@@ -824,6 +824,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-28T04:15:00Z"
       }
+    ],
+    "2026-12-28": [
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-28T17:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -886,16 +893,6 @@
       }
     },
     "records": {
-      "lFFhKLVpLkk": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "The latest Champions League standings and intense European football ra",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-09T21:00:02Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "8-6nPuDlebg": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1883,6 +1880,16 @@
         "topic": "23 AI agent examples for real-world projects",
         "is_shorts": false,
         "uploaded_utc": "2026-12-28T02:28:33Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "V5k-6EcUSe8": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin actually beat the game live! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-28T14:31:39Z",
         "views": 0,
         "ctr_proxy": null
       }
