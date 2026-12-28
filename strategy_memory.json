@@ -818,6 +818,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-28T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-28T04:15:00Z"
       }
     ]
   },
@@ -881,16 +886,6 @@
       }
     },
     "records": {
-      "8C-4fpMK_WM": {
-        "font": "Lilita One",
-        "layout": "upper_left_hero",
-        "accent": "red",
-        "topic": "Pokemon Legends ZA and TCG trends",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-09T18:00:45Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "lFFhKLVpLkk": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1878,6 +1873,16 @@
         "topic": "CoryxKenshin's CRAZIEST GTA 6 Moment EVER! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-27T23:00:50Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ceMVRFSw640": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "23 AI agent examples for real-world projects",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-28T02:28:33Z",
         "views": 0,
         "ctr_proxy": null
       }
