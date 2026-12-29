@@ -845,6 +845,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-29T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-29T04:15:00Z"
       }
     ]
   },
@@ -908,16 +913,6 @@
       }
     },
     "records": {
-      "9C0iq9PsM5M": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "green",
-        "topic": "IShowSpeed Beats Kai Cenat To $1 Million In GTA 6! \ud83d\udcb0 #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-10T15:23:11Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "K-xqHEn81_Y": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1905,6 +1900,16 @@
         "topic": "LazarBeam Tries Every GTA 6 Cheat! \ud83d\udc80 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-28T23:04:05Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "FQOmfN0HrYs": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "From Chatbots to Personal Assistants: How AI Is Taking on Everyday Tas",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-29T03:22:18Z",
         "views": 0,
         "ctr_proxy": null
       }

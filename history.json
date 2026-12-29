@@ -1749,6 +1749,14 @@
       "momentum_score": 45935.62,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "From Chatbots to Personal Assistants: How AI Is Taking on Everyday Tasks",
+      "title": "From Chatbots to Personal Assistants: How AI Is Taking on Everyday Tasks",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "FQOmfN0HrYs",
+      "published_at": "2026-12-29T03:22:18.185358+00:00"
     }
   ]
 }
