@@ -1757,6 +1757,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "FQOmfN0HrYs",
       "published_at": "2026-12-29T03:22:18.185358+00:00"
+    },
+    {
+      "topic": "Trapped Until I Get Every Minecraft Advancement",
+      "title": "LazarBeam's Ultimate Minecraft Survival Nightmare! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "7Hu0mDXsAfg",
+      "published_at": "2026-12-29T06:10:45.570194+00:00",
+      "source_video_id": "y2O0NXVHjSg",
+      "creator_handle": "@LazarBeam",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 45676.27,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

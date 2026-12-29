@@ -851,6 +851,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-29T04:15:00Z"
       }
+    ],
+    "2026-12-29": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-29T06:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -913,16 +920,6 @@
       }
     },
     "records": {
-      "K-xqHEn81_Y": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "cahills crossing",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-10T18:06:07Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "kRU7wZbbvus": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1910,6 +1907,16 @@
         "topic": "From Chatbots to Personal Assistants: How AI Is Taking on Everyday Tas",
         "is_shorts": false,
         "uploaded_utc": "2026-12-29T03:22:18Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "7Hu0mDXsAfg": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "LazarBeam's Ultimate Minecraft Survival Nightmare! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-29T06:10:45Z",
         "views": 0,
         "ctr_proxy": null
       }
