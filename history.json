@@ -1788,6 +1788,21 @@
       "slot": "news_long",
       "video_id": "1mPIYxwbwcM",
       "published_at": "2026-12-29T20:22:03.310632+00:00"
+    },
+    {
+      "topic": "I CHEATED In Roblox Most Popular Games",
+      "title": "LazarBeam Actually Got Caught Cheating in Roblox! 😱 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "QLXvS-ADFu8",
+      "published_at": "2026-12-29T23:02:42.262289+00:00",
+      "source_video_id": "XUP23K1I8Xk",
+      "creator_handle": "@LazarBeam",
+      "detected_game": "ROBLOX",
+      "was_live": false,
+      "momentum_score": 42932.42,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

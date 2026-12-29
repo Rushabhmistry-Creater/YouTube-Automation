@@ -867,6 +867,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2026-12-30T01:15:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-30T03:15:00Z"
       }
     ]
   },
@@ -930,16 +935,6 @@
       }
     },
     "records": {
-      "qIthIjOJjdc": {
-        "font": "Bebas Neue",
-        "layout": "minimal_big_stat",
-        "accent": "cyan",
-        "topic": "How to build automated AI agents for daily work with zero coding",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-11T03:20:24Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "skS3KTRScv8": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1927,6 +1922,16 @@
         "topic": "PlayStation Has Been Training AI on Your Personal Data for Months + Mo",
         "is_shorts": false,
         "uploaded_utc": "2026-12-29T20:22:03Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "QLXvS-ADFu8": {
+        "font": "Bebas Neue",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "LazarBeam Actually Got Caught Cheating in Roblox! \ud83d\ude31 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-29T23:02:42Z",
         "views": 0,
         "ctr_proxy": null
       }
