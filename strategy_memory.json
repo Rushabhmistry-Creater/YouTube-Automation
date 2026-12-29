@@ -862,6 +862,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-29T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-30T01:15:00Z"
       }
     ]
   },
@@ -925,16 +930,6 @@
       }
     },
     "records": {
-      "lbBggeVtl6k": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "IShowSpeed'0s CRAZY Reaction in Shanghai! \ud83c\udde8\ud83c\uddf3 #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-10T23:47:53Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "qIthIjOJjdc": {
         "font": "Bebas Neue",
         "layout": "minimal_big_stat",
@@ -1922,6 +1917,16 @@
         "topic": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6",
         "is_shorts": true,
         "uploaded_utc": "2026-12-29T17:17:36Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "1mPIYxwbwcM": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "PlayStation Has Been Training AI on Your Personal Data for Months + Mo",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-29T20:22:03Z",
         "views": 0,
         "ctr_proxy": null
       }
