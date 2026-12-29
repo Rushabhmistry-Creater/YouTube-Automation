@@ -857,6 +857,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-29T06:45:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-29T22:15:00Z"
       }
     ]
   },
@@ -920,16 +925,6 @@
       }
     },
     "records": {
-      "kRU7wZbbvus": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "rob ezell",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-10T20:56:24Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "lbBggeVtl6k": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1917,6 +1912,16 @@
         "topic": "LazarBeam's Ultimate Minecraft Survival Nightmare! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-29T06:10:45Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "hoh-sCqaNiw": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-29T17:17:36Z",
         "views": 0,
         "ctr_proxy": null
       }
