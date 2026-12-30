@@ -894,6 +894,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-30T22:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-31T01:15:00Z"
       }
     ]
   },
@@ -957,16 +962,6 @@
       }
     },
     "records": {
-      "W2HtWm04Nr0": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "Ludwig Tries Steam's Most Refunded Game! \ud83d\udc80 #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-11T23:35:56Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "-vkIm8hF43Q": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1954,6 +1949,16 @@
         "topic": "kate middleton ring stack change",
         "is_shorts": true,
         "uploaded_utc": "2026-12-30T17:16:08Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "KJtZpMdixC4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "Microsoft Developer Quits Software Due to AI & The New Tech Landscape",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-30T20:19:30Z",
         "views": 0,
         "ctr_proxy": null
       }
