@@ -1811,6 +1811,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "kBOdzn-8EZQ",
       "published_at": "2026-12-30T02:26:30.442275+00:00"
+    },
+    {
+      "topic": "GTA 6 #3",
+      "title": "CoryxKenshin's Unbelievable GTA 6 Reaction! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "QRBuB3mZwzY",
+      "published_at": "2026-12-30T05:25:50.278456+00:00",
+      "source_video_id": "YqDI8mOYZ5E",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 43042.44,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

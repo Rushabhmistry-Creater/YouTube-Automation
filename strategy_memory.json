@@ -878,6 +878,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-30T04:15:00Z"
       }
+    ],
+    "2026-12-30": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-30T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -940,16 +947,6 @@
       }
     },
     "records": {
-      "Vy5hMCQqeWQ": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "IShowSpeed's CRAZY IRL Stream in China! \ud83c\udde8\ud83c\uddf3 #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-11T15:13:41Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "7v4QOrnfMJQ": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1937,6 +1934,16 @@
         "topic": "Titan Cloud AI Automation Workflows for Modern Operations",
         "is_shorts": false,
         "uploaded_utc": "2026-12-30T02:26:30Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "QRBuB3mZwzY": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin's Unbelievable GTA 6 Reaction! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-30T05:25:50Z",
         "views": 0,
         "ctr_proxy": null
       }
