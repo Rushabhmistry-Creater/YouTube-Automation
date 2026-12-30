@@ -1857,6 +1857,21 @@
       "slot": "news_long",
       "video_id": "KJtZpMdixC4",
       "published_at": "2026-12-30T20:19:30.692710+00:00"
+    },
+    {
+      "topic": "At Dead of Night SPECIAL FINALE",
+      "title": "CoryxKenshin's terrifying encounter in At Dead of Night! 😱 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "dtJ0EEFYTig",
+      "published_at": "2026-12-30T23:02:56.278676+00:00",
+      "source_video_id": "i8rHcYHCi0Q",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "AT DEAD OF NIGHT",
+      "was_live": false,
+      "momentum_score": 42078.78,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
