@@ -872,6 +872,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-30T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-30T04:15:00Z"
       }
     ]
   },
@@ -935,16 +940,6 @@
       }
     },
     "records": {
-      "skS3KTRScv8": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "IShowSpeed's CRAZY IRL Stream Moment in China! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-11T06:07:35Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "Vy5hMCQqeWQ": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1932,6 +1927,16 @@
         "topic": "LazarBeam Actually Got Caught Cheating in Roblox! \ud83d\ude31 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-29T23:02:42Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "kBOdzn-8EZQ": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Titan Cloud AI Automation Workflows for Modern Operations",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-30T02:26:30Z",
         "views": 0,
         "ctr_proxy": null
       }
