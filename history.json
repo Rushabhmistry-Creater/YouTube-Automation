@@ -1826,6 +1826,21 @@
       "momentum_score": 43042.44,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "I Got UNREAL Without Dying",
+      "title": "LazarBeam's Insane Unseen Unreal Ranked Moment! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "f2sRIuVb2Cc",
+      "published_at": "2026-12-30T14:26:47.623949+00:00",
+      "source_video_id": "t6EiOpE-jQI",
+      "creator_handle": "@LazarBeam",
+      "detected_game": "FORTNITE",
+      "was_live": false,
+      "momentum_score": 42078.78,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

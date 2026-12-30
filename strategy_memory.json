@@ -884,6 +884,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-30T06:15:00Z"
+      },
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-30T17:15:00Z"
       }
     ]
   },
@@ -947,16 +952,6 @@
       }
     },
     "records": {
-      "7v4QOrnfMJQ": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "green",
-        "topic": "wisconsin volleyball winter surge and team updates",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-11T18:01:13Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "JdMGPx1v3s0": {
         "font": "Lilita One",
         "layout": "upper_left_hero",
@@ -1944,6 +1939,16 @@
         "topic": "CoryxKenshin's Unbelievable GTA 6 Reaction! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-30T05:25:50Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "f2sRIuVb2Cc": {
+        "font": "Bangers",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "LazarBeam's Insane Unseen Unreal Ranked Moment! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-30T14:26:47Z",
         "views": 0,
         "ctr_proxy": null
       }
