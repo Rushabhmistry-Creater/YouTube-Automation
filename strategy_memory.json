@@ -889,6 +889,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2026-12-30T17:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-30T22:15:00Z"
       }
     ]
   },
@@ -952,16 +957,6 @@
       }
     },
     "records": {
-      "JdMGPx1v3s0": {
-        "font": "Lilita One",
-        "layout": "upper_left_hero",
-        "accent": "gold",
-        "topic": "The Hidden Queen Elizabeth II Connection in The Game Awards 2026 Revea",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-11T20:56:37Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "W2HtWm04Nr0": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1949,6 +1944,16 @@
         "topic": "LazarBeam's Insane Unseen Unreal Ranked Moment! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-30T14:26:47Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "O7qolpy0gOw": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "kate middleton ring stack change",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-30T17:16:08Z",
         "views": 0,
         "ctr_proxy": null
       }
