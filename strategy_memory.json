@@ -904,6 +904,11 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-31T03:15:00Z"
+      },
+      {
+        "hour_et": 23,
+        "format": "long",
+        "publish_at_utc": "2026-12-31T04:15:00Z"
       }
     ]
   },
@@ -967,16 +972,6 @@
       }
     },
     "records": {
-      "pBGSMxRtYro": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "IShowSpeed tries to return a 120 MPH serve! \ud83c\udfbe\ud83d\udd25 #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-12T06:00:36Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "jenwQIv74_A": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1964,6 +1959,16 @@
         "topic": "CoryxKenshin's terrifying encounter in At Dead of Night! \ud83d\ude31 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-30T23:02:56Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Ow321ux4hCo": {
+        "font": "Anton",
+        "layout": "minimal_big_stat",
+        "accent": "cyan",
+        "topic": "How to Build an AI SEO Agent Step-by-Step",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-31T02:26:06Z",
         "views": 0,
         "ctr_proxy": null
       }

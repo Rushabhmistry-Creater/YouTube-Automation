@@ -1872,6 +1872,14 @@
       "momentum_score": 42078.78,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "How to Build an AI SEO Agent Step-by-Step",
+      "title": "How to Build an AI SEO Agent Step-by-Step (AI Automation Tutorial)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "Ow321ux4hCo",
+      "published_at": "2026-12-31T02:26:06.329462+00:00"
     }
   ]
 }
