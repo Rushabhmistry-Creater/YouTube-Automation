@@ -921,6 +921,11 @@
         "hour_et": 20,
         "format": "shorts",
         "publish_at_utc": "2027-01-01T01:15:00Z"
+      },
+      {
+        "hour_et": 17,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-31T22:45:00Z"
       }
     ]
   },
@@ -984,16 +989,6 @@
       }
     },
     "records": {
-      "8eNZGY0uz8M": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "red",
-        "topic": "Freeze Warning Nationwide Emergency and Energy Grid Strain",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-12T20:52:10Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "02KWHJQ9Z8Y": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1981,6 +1976,16 @@
         "topic": "LazarBeam Enters The GTA 6 Meme Olympics! \ud83d\udc80 #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-31T20:44:57Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "6AsLx33OfN4": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "Trump signs bill banning Chinese autos from US for at least 15 years",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-31T22:05:32Z",
         "views": 0,
         "ctr_proxy": null
       }

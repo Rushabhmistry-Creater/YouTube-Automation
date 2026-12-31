@@ -1910,6 +1910,14 @@
       "momentum_score": 41179.96,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "Trump signs bill banning Chinese autos from US for at least 15 years",
+      "title": "Trump Bans Chinese Autos for 15 Years: What It Means Now | abc world news tonight #Shorts",
+      "category": "tech",
+      "slot": "news_short",
+      "video_id": "6AsLx33OfN4",
+      "published_at": "2026-12-31T22:05:32.748121+00:00"
     }
   ]
 }
