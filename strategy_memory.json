@@ -916,6 +916,11 @@
         "hour_et": 1,
         "format": "shorts",
         "publish_at_utc": "2026-12-31T06:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "shorts",
+        "publish_at_utc": "2027-01-01T01:15:00Z"
       }
     ]
   },
@@ -979,16 +984,6 @@
       }
     },
     "records": {
-      "8KAizYPWm9w": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "devils vs bruins",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-12T17:35:47Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "8eNZGY0uz8M": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1976,6 +1971,16 @@
         "topic": "Dream's Insane Final Escape! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2026-12-31T05:25:29Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "AJ62Y4oPAQs": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "LazarBeam Enters The GTA 6 Meme Olympics! \ud83d\udc80 #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-31T20:44:57Z",
         "views": 0,
         "ctr_proxy": null
       }
