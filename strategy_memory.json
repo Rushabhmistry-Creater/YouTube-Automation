@@ -910,6 +910,13 @@
         "format": "long",
         "publish_at_utc": "2026-12-31T04:15:00Z"
       }
+    ],
+    "2026-12-31": [
+      {
+        "hour_et": 1,
+        "format": "shorts",
+        "publish_at_utc": "2026-12-31T06:15:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -972,16 +979,6 @@
       }
     },
     "records": {
-      "jenwQIv74_A": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "IShowSpeed Loses His Mind Live! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-12T14:46:04Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "8KAizYPWm9w": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1969,6 +1966,16 @@
         "topic": "How to Build an AI SEO Agent Step-by-Step",
         "is_shorts": false,
         "uploaded_utc": "2026-12-31T02:26:06Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Gy_nRX4qlGc": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "Dream's Insane Final Escape! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-31T05:25:29Z",
         "views": 0,
         "ctr_proxy": null
       }

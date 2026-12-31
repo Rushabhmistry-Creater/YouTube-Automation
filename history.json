@@ -1880,6 +1880,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "Ow321ux4hCo",
       "published_at": "2026-12-31T02:26:06.329462+00:00"
+    },
+    {
+      "topic": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "title": "Dream's Insane Final Escape! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Gy_nRX4qlGc",
+      "published_at": "2026-12-31T05:25:29.195021+00:00",
+      "source_video_id": "lD4hM0P7hBI",
+      "creator_handle": "@Dream",
+      "detected_game": "MINECRAFT",
+      "was_live": false,
+      "momentum_score": 42078.61,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
