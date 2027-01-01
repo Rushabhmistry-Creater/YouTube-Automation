@@ -1941,6 +1941,14 @@
       "momentum_score": 40802.03,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "AI automation tutorial for beginners using workflow pipelines",
+      "title": "ai automation tutorial: Stop doing boring tasks manually today",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "ObPoR31FVZY",
+      "published_at": "2027-01-01T08:45:00.813501+00:00"
     }
   ]
 }

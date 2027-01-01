@@ -937,6 +937,13 @@
         "format": "shorts",
         "publish_at_utc": "2027-01-01T03:45:00Z"
       }
+    ],
+    "2027-01-01": [
+      {
+        "hour_et": 4,
+        "format": "long",
+        "publish_at_utc": "2027-01-01T09:45:00Z"
+      }
     ]
   },
   "thumbnail_experiments": {
@@ -999,16 +1006,6 @@
       }
     },
     "records": {
-      "ilCqI4bNt9Y": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "IShowSpeed's Crazy IRL Stream Reaction in China! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-13T14:47:46Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "WE_6w0qTyp4": {
         "font": "Anton",
         "layout": "minimal_big_stat",
@@ -1996,6 +1993,16 @@
         "topic": "CoryxKenshin Reacts to Absolute Chaos in GTA 6! #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2027-01-01T02:59:33Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "ObPoR31FVZY": {
+        "font": "Bebas Neue",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "AI automation tutorial for beginners using workflow pipelines",
+        "is_shorts": false,
+        "uploaded_utc": "2027-01-01T08:45:00Z",
         "views": 0,
         "ctr_proxy": null
       }
