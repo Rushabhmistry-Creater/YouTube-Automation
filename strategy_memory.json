@@ -931,6 +931,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2027-01-01T01:45:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2027-01-01T03:45:00Z"
       }
     ]
   },
@@ -994,16 +999,6 @@
       }
     },
     "records": {
-      "qb-Ezfqa_8c": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "How to Build an AI Agent Workflow using Rockwell Automation Studio 500",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-13T03:17:26Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "ilCqI4bNt9Y": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1991,6 +1986,16 @@
         "topic": "From Season 5 & Prime Fantasy Successor Streaming Hits",
         "is_shorts": false,
         "uploaded_utc": "2027-01-01T00:59:58Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "hhZAoOwPSpE": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "CoryxKenshin Reacts to Absolute Chaos in GTA 6! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2027-01-01T02:59:33Z",
         "views": 0,
         "ctr_proxy": null
       }

@@ -1926,6 +1926,21 @@
       "slot": "news_long",
       "video_id": "jDYAsu80hLQ",
       "published_at": "2027-01-01T00:59:58.674847+00:00"
+    },
+    {
+      "topic": "UTTER CHAOS | GTA 6 #4",
+      "title": "CoryxKenshin Reacts to Absolute Chaos in GTA 6! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "hhZAoOwPSpE",
+      "published_at": "2027-01-01T02:59:33.506498+00:00",
+      "source_video_id": "UzF-FHo1JdQ",
+      "creator_handle": "@CoryxKenshin",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 40802.03,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
