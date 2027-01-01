@@ -948,6 +948,11 @@
         "hour_et": 12,
         "format": "shorts",
         "publish_at_utc": "2027-01-01T17:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "shorts",
+        "publish_at_utc": "2027-01-02T01:15:00Z"
       }
     ]
   },
@@ -1011,16 +1016,6 @@
       }
     },
     "records": {
-      "tXHPwLwmXZM": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Cyrus Allen Preseason Highlights and Chiefs Training Camp Buzz",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-13T20:40:34Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "B3F2BTOeQBI": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -2008,6 +2003,16 @@
         "topic": "IShowSpeed loses his mind in Malaysia! \ud83c\uddf2\ud83c\uddfe #Shorts",
         "is_shorts": true,
         "uploaded_utc": "2027-01-01T13:05:46Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "LNE8EFcc9-M": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "kristaps porzingis",
+        "is_shorts": true,
+        "uploaded_utc": "2027-01-01T22:27:13Z",
         "views": 0,
         "ctr_proxy": null
       }
