@@ -926,6 +926,11 @@
         "hour_et": 17,
         "format": "shorts",
         "publish_at_utc": "2026-12-31T22:45:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2027-01-01T01:45:00Z"
       }
     ]
   },
@@ -989,16 +994,6 @@
       }
     },
     "records": {
-      "02KWHJQ9Z8Y": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "gold",
-        "topic": "IShowSpeed Meets Baseball Legend Derek Jeter! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-12T23:27:37Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "qb-Ezfqa_8c": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -1986,6 +1981,16 @@
         "topic": "Trump signs bill banning Chinese autos from US for at least 15 years",
         "is_shorts": true,
         "uploaded_utc": "2026-12-31T22:05:32Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "jDYAsu80hLQ": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "From Season 5 & Prime Fantasy Successor Streaming Hits",
+        "is_shorts": false,
+        "uploaded_utc": "2027-01-01T00:59:58Z",
         "views": 0,
         "ctr_proxy": null
       }
