@@ -1949,6 +1949,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "ObPoR31FVZY",
       "published_at": "2027-01-01T08:45:00.813501+00:00"
+    },
+    {
+      "topic": "irl stream in Malaysia 🇲🇾",
+      "title": "IShowSpeed loses his mind in Malaysia! 🇲🇾 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "TbWwVvN0gb0",
+      "published_at": "2027-01-01T13:05:46.268833+00:00",
+      "source_video_id": "QmMJgqAf_vk",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 37748.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }

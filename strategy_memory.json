@@ -943,6 +943,11 @@
         "hour_et": 4,
         "format": "long",
         "publish_at_utc": "2027-01-01T09:45:00Z"
+      },
+      {
+        "hour_et": 12,
+        "format": "shorts",
+        "publish_at_utc": "2027-01-01T17:15:00Z"
       }
     ]
   },
@@ -1006,16 +1011,6 @@
       }
     },
     "records": {
-      "WE_6w0qTyp4": {
-        "font": "Anton",
-        "layout": "minimal_big_stat",
-        "accent": "gold",
-        "topic": "Bruins vs Hurricanes Rivalry Analysis",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-13T17:36:17Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "tXHPwLwmXZM": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -2003,6 +1998,16 @@
         "topic": "AI automation tutorial for beginners using workflow pipelines",
         "is_shorts": false,
         "uploaded_utc": "2027-01-01T08:45:00Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "TbWwVvN0gb0": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "cyan",
+        "topic": "IShowSpeed loses his mind in Malaysia! \ud83c\uddf2\ud83c\uddfe #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2027-01-01T13:05:46Z",
         "views": 0,
         "ctr_proxy": null
       }
