@@ -1980,6 +1980,21 @@
       "slot": "news_long",
       "video_id": "Vxc3rneJDWk",
       "published_at": "2027-01-02T00:59:52.242183+00:00"
+    },
+    {
+      "topic": "$10,000 Every Bank You Rob",
+      "title": "MrBeast Steals Millions in $10,000 Bank Challenge! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "TvAtZckgx9g",
+      "published_at": "2027-01-02T02:50:19.047432+00:00",
+      "source_video_id": "GJCMYGD3Spk",
+      "creator_handle": "@MrBeastGaming",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 46180.57,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }

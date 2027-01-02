@@ -958,6 +958,11 @@
         "hour_et": 20,
         "format": "long",
         "publish_at_utc": "2027-01-02T01:45:00Z"
+      },
+      {
+        "hour_et": 22,
+        "format": "shorts",
+        "publish_at_utc": "2027-01-02T03:45:00Z"
       }
     ]
   },
@@ -1021,16 +1026,6 @@
       }
     },
     "records": {
-      "OspCLRySumk": {
-        "font": "Bebas Neue",
-        "layout": "split_vs_drama",
-        "accent": "cyan",
-        "topic": "How to Build Practical AI Workflows for Content Creators and Professio",
-        "is_shorts": false,
-        "uploaded_utc": "2026-12-14T03:16:34Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "ayy_egtLWek": {
         "font": "Lilita One",
         "layout": "mrbeast_top_boom",
@@ -2018,6 +2013,16 @@
         "topic": "cfp bracket projections and college football landscape shifts heading ",
         "is_shorts": false,
         "uploaded_utc": "2027-01-02T00:59:52Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "TvAtZckgx9g": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "red",
+        "topic": "MrBeast Steals Millions in $10,000 Bank Challenge! #Shorts",
+        "is_shorts": true,
+        "uploaded_utc": "2027-01-02T02:50:19Z",
         "views": 0,
         "ctr_proxy": null
       }
