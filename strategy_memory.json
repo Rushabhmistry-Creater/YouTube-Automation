@@ -953,6 +953,11 @@
         "hour_et": 20,
         "format": "shorts",
         "publish_at_utc": "2027-01-02T01:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2027-01-02T01:45:00Z"
       }
     ]
   },
@@ -1016,16 +1021,6 @@
       }
     },
     "records": {
-      "B3F2BTOeQBI": {
-        "font": "Lilita One",
-        "layout": "mrbeast_top_boom",
-        "accent": "cyan",
-        "topic": "Ludwig Let Chat Decorate An Apartment For $10,000! #Shorts",
-        "is_shorts": true,
-        "uploaded_utc": "2026-12-13T23:29:49Z",
-        "views": 0,
-        "ctr_proxy": null
-      },
       "OspCLRySumk": {
         "font": "Bebas Neue",
         "layout": "split_vs_drama",
@@ -2013,6 +2008,16 @@
         "topic": "kristaps porzingis",
         "is_shorts": true,
         "uploaded_utc": "2027-01-01T22:27:13Z",
+        "views": 0,
+        "ctr_proxy": null
+      },
+      "Vxc3rneJDWk": {
+        "font": "Lilita One",
+        "layout": "mrbeast_top_boom",
+        "accent": "gold",
+        "topic": "cfp bracket projections and college football landscape shifts heading ",
+        "is_shorts": false,
+        "uploaded_utc": "2027-01-02T00:59:52Z",
         "views": 0,
         "ctr_proxy": null
       }
