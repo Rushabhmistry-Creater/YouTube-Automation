@@ -1995,6 +1995,14 @@
       "momentum_score": 46180.57,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "AI Automation Workflows & Executive Insights",
+      "title": "Master AI Automations & Executive Workflows in Minutes",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "HwyiHZ0e42s",
+      "published_at": "2027-01-02T08:07:40.293939+00:00"
     }
   ]
 }
